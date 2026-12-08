@@ -13,7 +13,7 @@
 - Top-level folders: `__tests__/`, `app/`, `components/`, `core/`, `data/`, `design-system/`, `docs/`, `i18n/`, `lib/`, `messages/`, `public/`, `scripts/`, `test-results/`, `types/`, `utils/`
 - Code style for this repo: [`docs/code-style.md`](docs/code-style.md)
 - See [`docs/vision.md`](docs/vision.md)
-- See [`docs/backlog.md`](docs/backlog.md)
+- See [`docs/backlog.md`](docs/backlog.md) (one ranked register) and [`docs/roadmap.md`](docs/roadmap.md) (releases R0–R4)
 
 <!-- dhi:begin (managed by nyaya-pramanas/dhi; edit there, not here) -->
 ## Workspace rules (Dhi)
