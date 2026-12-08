@@ -9,8 +9,14 @@ import { migrateToNVF } from './nvf';
 const isProd = process.env.NODE_ENV === 'production';
 const keySource = process.env.LAKE_KEY || process.env.LAKE_SECRET_KEY || '';
 
-if (isProd && !keySource) {
-  throw new Error('Missing LAKE_KEY or LAKE_SECRET_KEY environment variable in production');
+// Fail closed without breaking `next build`: decrypt() refuses to return content in production
+// without a key; the missing key is reported loudly on first database use instead of at import time.
+let missingKeyReported = false;
+function reportMissingKey(): void {
+  if (isProd && !keySource && !missingKeyReported) {
+    missingKeyReported = true;
+    console.error('[ServerLake] Missing LAKE_KEY or LAKE_SECRET_KEY in production: encrypted content will not be served.');
+  }
 }
 
 const devKeySource = keySource || crypto.randomBytes(32).toString('hex');
@@ -49,6 +55,7 @@ function decrypt(encryptedText: string): string {
 let cachedClient: Client | null = null;
 
 function getClient(lakeFile: string): Client {
+  reportMissingKey();
   if (cachedClient) return cachedClient;
 
   // DB-001: Connect to Turso if environment variables are provided

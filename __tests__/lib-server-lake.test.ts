@@ -152,9 +152,12 @@ describe('Server Lake', () => {
 
     const consoleErrorSpy = jest.spyOn(console, 'error').mockImplementation(() => {})
 
-    expect(() => {
-      require('@/lib/server-lake')
-    }).toThrow('Missing LAKE_KEY or LAKE_SECRET_KEY environment variable in production');
+    // importing must not throw (next build imports this module in production mode)
+    const { getVersesFromLakeServer } = require('@/lib/server-lake')
+    // ...but encrypted rows are never served without the key
+    const verses = await getVersesFromLakeServer('gita', 1)
+    expect(verses).toHaveLength(0)
+    expect(consoleErrorSpy).toHaveBeenCalledWith(expect.stringContaining('Missing LAKE_KEY or LAKE_SECRET_KEY in production'))
 
     Object.defineProperty(process.env, 'NODE_ENV', { value: originalEnv, configurable: true })
     consoleErrorSpy.mockRestore()
