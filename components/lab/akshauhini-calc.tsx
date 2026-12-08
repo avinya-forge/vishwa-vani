@@ -5,9 +5,9 @@ import VedicAppTemplate from './vedic-app-template'
 
 // Historical comparative data for contextualisation (LAB-807)
 const HISTORICAL_COMPARISONS = [
-  { label: 'Battle of Gaugamela (331 BCE)', total: 100_000, description: "Alexander's combined force" },
-  { label: 'Battle of Cannae (216 BCE)', total: 86_400, description: "Hannibal's forces" },
-  { label: 'Battle of Waterloo (1815 CE)', total: 280_000, description: 'Allied + French combined' },
+  { label: 'Battle of Gaugamela (331 BCE)', total: 47_000, description: "Alexander's army (ancient sources give the Persian side far more)" },
+  { label: 'Battle of Cannae (216 BCE)', total: 86_000, description: 'Roman army (Hannibal had about 50,000)' },
+  { label: 'Battle of Waterloo (1815 CE)', total: 190_000, description: 'Anglo-allied, Prussian and French armies combined' },
   { label: 'D-Day (1944 CE)', total: 156_000, description: 'Allied landing force, Day 1' },
 ]
 
