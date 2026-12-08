@@ -1134,15 +1134,15 @@ export default function StudyClient({
                       <div className="text-sm font-bold text-stone-800 dark:text-stone-200 mb-0.5">Grammar &amp; Etymology Lab</div>
                       <div className="text-xs text-stone-500 dark:text-stone-400">Explore Sanskrit roots (dhātu), compound breakdown, and grammatical derivations.</div>
                     </Link>
-                    <Link href={`/lab?tool=chanting-trainer`} className="block p-3.5 bg-stone-50/70 dark:bg-stone-800/40 hover:bg-rose-50/50 dark:hover:bg-rose-950/20 rounded-2xl border border-stone-100 dark:border-stone-800/60 hover:border-rose-200 dark:hover:border-rose-900/40 transition-all">
-                      <div className="text-sm font-bold text-stone-800 dark:text-stone-200 mb-0.5">Recitation &amp; Chanting Trainer</div>
-                      <div className="text-xs text-stone-500 dark:text-stone-400">Audio meter visualization, Vedic accents (svara), and phonetics.</div>
+                    <Link href={`/lab?tool=chhanda-analyzer`} className="block p-3.5 bg-stone-50/70 dark:bg-stone-800/40 hover:bg-rose-50/50 dark:hover:bg-rose-950/20 rounded-2xl border border-stone-100 dark:border-stone-800/60 hover:border-rose-200 dark:hover:border-rose-900/40 transition-all">
+                      <div className="text-sm font-bold text-stone-800 dark:text-stone-200 mb-0.5">Meter (Chhanda) Analyzer</div>
+                      <div className="text-xs text-stone-500 dark:text-stone-400">Mark light and heavy syllables and check classical meters such as Anushtubh.</div>
                     </Link>
                   </div>
                 </div>
                 <div className="mt-5 pt-4 border-t border-stone-100 dark:border-stone-800 text-center">
                   <Link href="/lab" className="text-xs font-bold text-orange-600 hover:text-orange-700 transition-colors">
-                    Explore All 36 Vedic Studio Labs &rarr;
+                    Explore all Vedic Studio labs &rarr;
                   </Link>
                 </div>
               </div>

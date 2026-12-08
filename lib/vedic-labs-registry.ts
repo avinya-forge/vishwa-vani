@@ -40,16 +40,6 @@ export const VEDIC_LABS_REGISTRY: LabAppEntry[] = [
     isPrototype: false,
   },
   {
-    id: 'moksha-path-navigator',
-    name: 'Moksha Path Navigator',
-    description: 'Interactive journey through liberation paths from Gita Chapters 8, 12, and 13.',
-    path: '/lab?tool=moksha-path-navigator',
-    books: ['bhagavad-gita'],
-    chapters: [8, 12, 13],
-    topics: ['moksha', 'liberation', 'yoga', 'devotion'],
-    available: true,
-  },
-  {
     id: 'chhanda-analyzer',
     name: 'Meter Analyzer',
     description: 'Detect Sanskrit verse meter (Anushtubh, Gayatri, Trishtubh) from Devanagari input.',

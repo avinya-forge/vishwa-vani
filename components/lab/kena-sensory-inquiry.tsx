@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import VedicAppTemplate from './vedic-app-template';
-import { Eye, Ear, Mic, Brain, Sparkles, RefreshCcw, BookOpen } from 'lucide-react';
+import { Eye, Ear, Mic, Brain, Wind, Sparkles, RefreshCcw, BookOpen } from 'lucide-react';
 
 export default function KenaSensoryInquiry() {
   const [stage, setStage] = useState<'intro' | 'inquiry' | 'revelation'>('intro');
@@ -13,7 +13,9 @@ export default function KenaSensoryInquiry() {
       icon: <Brain size={32} className="text-purple-500" />,
       question: "By whose will does the mind function and desire?",
       inquiry: "Observe your next thought. Did you create it, or did it simply appear? Who is the witness of this thought?",
-      upanishadInsight: "That which one cannot think with the mind, but by which they say the mind is thought — know That alone as Brahman."
+      upanishadInsight: "That which one cannot think with the mind, but by which they say the mind is thought — know That alone as Brahman.",
+      verse: 'यन्मनसा न मनुते येनाहुर्मनो मतम्। तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते॥',
+      verseRef: 'Kena 1.6'
     },
     {
       id: 'speech',
@@ -21,7 +23,9 @@ export default function KenaSensoryInquiry() {
       icon: <Mic size={32} className="text-blue-500" />,
       question: "Who directs the tongue to speak?",
       inquiry: "Speak a word aloud. Before the sound was made, where did the intention to speak come from? What power activates the vocal cords?",
-      upanishadInsight: "That which cannot be expressed by speech, but by which speech is expressed — know That alone as Brahman."
+      upanishadInsight: "That which cannot be expressed by speech, but by which speech is expressed — know That alone as Brahman.",
+      verse: 'यद्वाचाऽनभ्युदितं येन वागभ्युद्यते। तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते॥',
+      verseRef: 'Kena 1.5'
     },
     {
       id: 'sight',
@@ -29,7 +33,9 @@ export default function KenaSensoryInquiry() {
       icon: <Eye size={32} className="text-emerald-500" />,
       question: "Who is the unseen seer behind the eye?",
       inquiry: "Look at an object in front of you. The eye acts as a lens, but who is actually perceiving the image? What is the 'Eye of the eye'?",
-      upanishadInsight: "That which one cannot see with the eye, but by which the eyes see — know That alone as Brahman."
+      upanishadInsight: "That which one cannot see with the eye, but by which the eyes see — know That alone as Brahman.",
+      verse: 'यच्चक्षुषा न पश्यति येन चक्षूंषि पश्यति। तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते॥',
+      verseRef: 'Kena 1.7'
     },
     {
       id: 'hearing',
@@ -37,7 +43,19 @@ export default function KenaSensoryInquiry() {
       icon: <Ear size={32} className="text-amber-500" />,
       question: "Who is the true hearer behind the ear?",
       inquiry: "Listen to the sounds around you. Sound waves hit the eardrum, but who translates this into the experience of hearing? What is the 'Ear of the ear'?",
-      upanishadInsight: "That which one cannot hear with the ear, but by which the ear hears — know That alone as Brahman."
+      upanishadInsight: "That which one cannot hear with the ear, but by which the ear hears — know That alone as Brahman.",
+      verse: 'यच्छ्रोत्रेण न शृणोति येन श्रोत्रमिदं श्रुतम्। तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते॥',
+      verseRef: 'Kena 1.8'
+    },
+    {
+      id: 'breath',
+      name: 'Breath (Prāṇa)',
+      icon: <Wind size={32} className="text-sky-500" />,
+      question: "By whom is the first breath set in motion?",
+      inquiry: "Notice your breathing without controlling it. Who keeps it going while you sleep? What enlivens the breath itself?",
+      upanishadInsight: "That which does not breathe by the breath, but by which the breath is led — know That alone as Brahman.",
+      verse: 'यत्प्राणेन न प्राणिति येन प्राणः प्रणीयते। तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते॥',
+      verseRef: 'Kena 1.9'
     }
   ];
 
@@ -126,6 +144,8 @@ export default function KenaSensoryInquiry() {
           <p className="text-lg font-serif italic text-stone-800 dark:text-stone-200 leading-relaxed">
             "{sense.upanishadInsight}"
           </p>
+          <p lang="sa" className="mt-3 font-serif text-base text-stone-700 dark:text-stone-300 leading-relaxed">{sense.verse}</p>
+          <p className="mt-1 text-xs font-bold uppercase tracking-widest text-stone-500 dark:text-stone-400">{sense.verseRef}</p>
         </div>
 
         <div className="flex justify-center pt-4">
