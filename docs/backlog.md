@@ -9,14 +9,14 @@ One register of every open item, ranked. **Roadmap:** [`docs/roadmap.md`](./road
 - A new item gets a row here first, with a "Done when" in its detail section. IDs are permanent (code comments cite them, e.g. `BUG-066`).
 - Regenerate the table after editing details: `python3 -I vv_register.py .` (script in `nyaya-pramanas/plans` → `avinya-forge/vishwa-vani/scripts/`).
 
-## Register (9 Dec 2026, 90 items)
+## Register (9 Dec 2026, 92 items)
 
 | ID | Item | Pri | Status | Target | Evidence |
 |---|---|---|---|---|---|
 | `SEC-017` | Lock operator endpoints | P0 | Fix ready: branch `fix/sec-lock-admin-endpoints` | R0 Stabilise | see NOW details below |
 | `SEC-017a` | Subscriber data lives in a public file | P0 | Not started | R0 Stabilise | see NOW details below |
 | `BUG-089` | Newsletter signups probably do not persist in production | P0 | Not started | R0 Stabilise | see NOW details below |
-| `SEC-018` | Upgrade Next.js 16.3.8 → ≥ 16.4.5 (9 advisories, 2 RCE) | P0 | Not started | R0 Stabilise | see NOW details below |
+| `SEC-018` | Upgrade Next.js 16.3.8 → ≥ 16.4.5 | P0 | Not started | R0 Stabilise | see NOW details below |
 | `OPS-001` | Bare domain serves the wrong TLS certificate | P0 | Not started | R0 Stabilise | see NOW details below |
 | `CONT-001` | Bhagavad Gita translations do not match their verses | P0 | Not started | R0 Stabilise | see NOW details below |
 | `CONT-002` | Make the GOLD gate catch content errors, and run it in CI | P0 | Not started | R0 Stabilise | see NOW details below |
@@ -27,6 +27,8 @@ One register of every open item, ranked. **Roadmap:** [`docs/roadmap.md`](./road
 | `SEC-019` | Rate limiting does not work on Vercel | P1 | Not started | R1 Trust | see NOW details below |
 | `SEC-020` | Harden CI and turn on GitHub secret scanning | P1 | Not started | R1 Trust | see NOW details below |
 | `UX-304` | Mobile tap targets and page titles | P1 | Not started | R1 Trust | see NOW details below |
+| `UX-305` | Saffron text fails contrast; design docs disagree with code | P1 | Not started | R1 Trust | see NOW details below |
+| `UX-306` | Devanagari and IAST lack `lang` attributes | P1 | Not started | R1 Trust | see NOW details below |
 | `OPS-002` | Continuous live verification | P1 | Not started | R1 Trust | see NOW details below |
 | `SEC-021` | Allow-list scripture slugs against the manifest before building file paths | P3 | Not started | R2 Depth | `lib/data-service.ts:183` |
 | `CONT-003` | Re-baseline GOLD: set per-book depth targets (shards hold 1,388 verses vs ~291,000 in the vision) | P1 | Not started | R2 Depth | `scripts/content_audit.py` in plans repo |
@@ -128,6 +130,8 @@ One register of every open item, ranked. **Roadmap:** [`docs/roadmap.md`](./road
 - [ ] **`SEC-019` Rate limiting does not work on Vercel.** `lib/api-guard.ts` keeps counters in memory per serverless instance, so `/api/synthesize` (Gemini, paid) and `/api/newsletter/subscribe` are effectively unthrottled. **Done when:** limits live in shared storage (Upstash/Vercel KV) or a Vercel Firewall rule, verified with a burst test against a preview deploy.
 - [ ] **`SEC-020` Harden CI and turn on GitHub secret scanning.** zizmor: 4 unpinned actions, 2 checkouts without `persist-credentials: false`; `npm install --global vercel@latest` is unpinned; `--token=${{ secrets.VERCEL_TOKEN }}` puts the token in argv (use the `VERCEL_TOKEN` env var). Add the shared security workflow (gitleaks + zizmor + osv-scanner; see the org scan matrix). Turn on secret scanning and push protection (free; the repo is public). **Done when:** zizmor reports 0 high findings and the security job is required on `main`.
 - [ ] **`UX-304` Mobile tap targets and page titles.** On an iPhone 13 viewport, 245 links or buttons on `/bhagavad-gita/1` (and 9–31 per page elsewhere) are smaller than 24×24 px (WCAG 2.2 SC 2.5.8). 18 of 42 audited pages share the generic title "Vishwa-Vani | The Universal Voice of Vedic Wisdom". Scripture pages need their own title and description. **Done when:** 0 undersized targets on audited pages, and each scripture, chapter and verse page has a unique title.
+- [ ] **`UX-305` Saffron text fails contrast; design docs disagree with code.** Saffron `#EA580C` on parchment `#FDFBF7` is 3.44:1 and `#F97316` is 2.71:1, below the WCAG AA 4.5:1 minimum for normal text. `design-system/MASTER.md` specifies an amber accent while the code uses orange/saffron (503 `orange-*` vs 152 `amber-*` class uses) and the shared `.card-premium`/`.btn-primary` classes are used 6 and 4 times. **Done when:** small text uses `#C2410C` (5.01:1) or darker; `MASTER.md` matches `app/globals.css`; the draft `vishwa-vani-ui` skill (plans repo) is adopted.
+- [ ] **`UX-306` Devanagari and IAST lack `lang` attributes.** Only one element in `app/` and `components/` sets `lang="sa"`; `<html lang="en">` is fixed, so screen readers read Sanskrit, Hindi and Marathi with English rules. **Done when:** every scripture element sets `lang` (`sa`, `hi`, `mr`, `sa-Latn` for IAST) and the page `lang` follows the UI locale.
 - [ ] **`OPS-002` Continuous live verification.** Add the Playwright smoke audit (status, console errors, internal 404s, horizontal overflow, tap targets) as a CI job against each Vercel preview, plus a weekly scheduled run against production. **Done when:** a broken internal link fails the preview check.
 
 ### P3: hardening

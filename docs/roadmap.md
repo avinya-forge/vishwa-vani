@@ -1,6 +1,6 @@
 # 🗺️ Vishwa-Vani: Roadmap
 
-*Re-baselined 9 Dec 2026 after a production audit. The plan before this (12 months of 70–90-point ingestion sprints, ~8,500 verses a month) is kept in [`backlog-archive.md`](./backlog-archive.md). Every item named here is a row in the [backlog register](./backlog.md#register-9-dec-2026-90-items).*
+*Re-baselined 9 Dec 2026 after a production audit. The plan before this (12 months of 70–90-point ingestion sprints, ~8,500 verses a month) is kept in [`backlog-archive.md`](./backlog-archive.md). Every item named here is a row in the [backlog register](./backlog.md#register-9-dec-2026-92-items).*
 
 ## Where we are (9 Dec 2026)
 
@@ -20,7 +20,7 @@ The vision promises "zero hallucinations". Today the most-read book shows the wr
 | Release | Goal | Exit criteria (all must be true) | Items |
 |---|---|---|---|
 | **R0 Stabilise** (now, ~1 week) | Nobody can misuse the live site and nobody sees content we know is wrong | Admin/export/engine URLs 404; Next.js ≥ 16.4.5; bare domain serves a valid certificate; wrong Gita translations hidden or replaced; subscriber table out of `public/` | SEC-017, SEC-017a, BUG-089, SEC-018, OPS-001, CONT-001, CONT-002, BUG-002 |
-| **R1 Trust** (Jan 2027) | Every feature that looks like it works does work, and CI proves it | Feedback reaches GitHub; 0 internal 404s; tests leave `git status` clean; rate limits hold on Vercel; security workflow required on `main`; Playwright smoke test runs on every preview | BUG-086, BUG-087, BUG-088, SEC-019, SEC-020, UX-304, OPS-002, BUG-001, DOC-001, TEST-COV-* |
+| **R1 Trust** (Jan 2027) | Every feature that looks like it works does work, and CI proves it | Feedback reaches GitHub; 0 internal 404s; tests leave `git status` clean; rate limits hold on Vercel; security workflow required on `main`; Playwright smoke test runs on every preview | BUG-086, BUG-087, BUG-088, SEC-019, SEC-020, UX-304, UX-305, UX-306, OPS-002, BUG-001, DOC-001, TEST-COV-* |
 | **R2 Depth** (Feb–Mar 2027) | "GOLD" means a complete, verified book | Written per-book depth targets; duplicate shards removed; subscriber/user data in Turso or KV; Vedic accent rendering decided | CONT-003, CONT-004, SPIKE-TURSO-SHARDING, TURSO-SHARD-001, SPIKE-VEDIC-SVARAS, SPIKE-RAMAYANA-CRITICAL-ED, SEC-021 |
 | **R3 Experience** (Q2 2027) | Features from Tier 1, built on verified content | Each epic ships behind a flag with tests; podcast items marked "Done? (verify)" checked in production first | EPIC-LOCAL-LLM-CHAT-SEARCH, EPIC-BEDTIME-PODCAST-AND-VOICE-SAMVADA (POD-*), EPIC-VEDIC-LABS-STUDIO-REFACTOR, EPIC-SPEED-READER-TATTVA-SAMGRAHA, EPIC-AUTH-ZERO-PII-2FA, PWA-001 |
 | **R4 Expansion** (H2 2027 onward) | Add books, one at a time, each passing the CONT-002 gate before it is listed | A book is listed only when the gate passes; one book in flight at a time | RAM-*, BHAG-*, MAHA-*, VEDA-*, UPA-*, DAR-*, DHARMA-*, BHAKTI-*, AYUR-*, JYOT-*, AI-VEC-001 |
