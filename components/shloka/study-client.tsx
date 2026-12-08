@@ -59,13 +59,16 @@ export default function StudyClient({
   chapter,
   verses,
   adhyayaList = [],
-  currentAdhyaya
+  currentAdhyaya,
+  hasEssence = false
 }: {
   textSlug: string,
   chapter: number,
   verses: unknown[],
   adhyayaList?: { num: number, id: string }[],
-  currentAdhyaya?: number
+  currentAdhyaya?: number,
+  /** True when /essence/<textSlug> exists; hides the speed-read banner otherwise. */
+  hasEssence?: boolean
 }) {
   const router = useRouter()
 
@@ -1095,6 +1098,7 @@ export default function StudyClient({
             </div>
 
             {/* ⚡ 1-Hour Speed Reader (Tattva Samgraha) banner */}
+            {hasEssence && (
             <div className="p-6 sm:p-7 rounded-3xl bg-gradient-to-r from-orange-500/10 via-amber-500/10 to-orange-500/10 border border-orange-200/80 dark:border-orange-800/60 flex flex-col sm:flex-row items-center justify-between gap-4">
               <div className="space-y-1 text-center sm:text-left">
                 <div className="flex items-center justify-center sm:justify-start gap-2">
@@ -1114,6 +1118,7 @@ export default function StudyClient({
                 Open 1-Hour Read &rarr;
               </Link>
             </div>
+            )}
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {/* Card 1: Vedic Labs */}
