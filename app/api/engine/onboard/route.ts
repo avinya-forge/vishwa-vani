@@ -4,8 +4,12 @@ import fs from 'fs';
 import { VishwaVaniEngine } from '@/lib/engine/orchestrator';
 import type { BookSpec, RawVerseInput, PipelineResult } from '@/lib/engine/types';
 import { COMPLETED_BOOKS_SLUGS, VEDIC_LIBRARY } from '@/lib/texts';
+import { requireAdmin } from '@/lib/admin-guard';
 
-export async function GET() {
+export async function GET(request: Request) {
+  const denied = requireAdmin(request);
+  if (denied) return denied;
+
   try {
     const specsDir = path.join(process.cwd(), 'data', 'specs');
     let candidateSpecs: Array<{ slug: string; name: string; category: string; chapters: number; existsInGold: boolean }> = [];
@@ -59,6 +63,9 @@ export async function GET() {
 }
 
 export async function POST(request: Request) {
+  const denied = requireAdmin(request);
+  if (denied) return denied;
+
   const terminalLogs: string[] = [];
   const log = (msg: string) => {
     const timestamp = new Date().toISOString().substring(11, 23);
