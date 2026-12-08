@@ -1,9 +1,0 @@
-{
-    "project_name": "Vishwa-Vani",
-    "preferred_models": {
-        "planning": "gemini-2.0-pro-exp",
-        "execution": "gemini-2.0-flash",
-        "qa_audit": "gemini-2.0-pro-exp"
-    },
-    "terminal_policy": "auto"
-}
