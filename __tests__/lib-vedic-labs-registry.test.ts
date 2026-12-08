@@ -200,7 +200,6 @@ describe('LAB-GITA-003: MokshaPathwaysEngine registry entry', () => {
 })
 
 describe('verse-page lab links resolve to real studio labs', () => {
-  // eslint-disable-next-line @typescript-eslint/no-require-imports
   const fs = require('fs') as typeof import('fs')
   const studio = fs.readFileSync(require('path').join(process.cwd(), 'app/lab/page.tsx'), 'utf8')
   const studioIds = new Set([...studio.matchAll(/id: '([a-z0-9-]+)',\n\s+name:/g)].map((m) => m[1]))

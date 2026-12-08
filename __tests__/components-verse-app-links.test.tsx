@@ -25,10 +25,10 @@ describe('VerseAppLinks', () => {
     expect(screen.getByText('No specific tools available for this chapter yet.')).toBeInTheDocument()
   })
 
-  it('links point to the correct /labs path', () => {
+  it('links point to the lab studio', () => {
     render(<VerseAppLinks bookSlug="bhagavad-gita" chapter={3} />)
     const link = screen.getByText('Karma Yoga Simulator').closest('a')
-    expect(link?.getAttribute('href')).toBe('/labs/karma-yoga')
+    expect(link?.getAttribute('href')).toBe('/lab?tool=karma-yoga-simulator')
   })
 
   it('does not render prototype apps', () => {
