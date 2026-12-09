@@ -18,14 +18,14 @@ describe('YogaMindControl', () => {
 
     // Abhyasa (3 questions)
     expect(screen.getByText('Abhyāsa')).toBeInTheDocument();
-    const abhyasaButtons = screen.getAllByRole('button');
+    const abhyasaButtons = screen.getAllByRole('button').filter((b) => !/^Collapse /.test(b.getAttribute('aria-label') ?? ''));
     fireEvent.click(abhyasaButtons[0]);
     fireEvent.click(abhyasaButtons[3]);
     fireEvent.click(abhyasaButtons[6]);
 
     // Vairagya (3 questions)
     expect(screen.getByText('Vairāgya')).toBeInTheDocument();
-    const vairagyaButtons = screen.getAllByRole('button');
+    const vairagyaButtons = screen.getAllByRole('button').filter((b) => !/^Collapse /.test(b.getAttribute('aria-label') ?? ''));
     fireEvent.click(vairagyaButtons[0]);
     fireEvent.click(vairagyaButtons[3]);
     fireEvent.click(vairagyaButtons[6]);
@@ -41,13 +41,13 @@ describe('YogaMindControl', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Begin Exploration' }));
 
     // Abhyasa (3 questions)
-    const abhyasaButtons = screen.getAllByRole('button');
+    const abhyasaButtons = screen.getAllByRole('button').filter((b) => !/^Collapse /.test(b.getAttribute('aria-label') ?? ''));
     fireEvent.click(abhyasaButtons[0]);
     fireEvent.click(abhyasaButtons[3]);
     fireEvent.click(abhyasaButtons[6]);
 
     // Vairagya (3 questions)
-    const vairagyaButtons = screen.getAllByRole('button');
+    const vairagyaButtons = screen.getAllByRole('button').filter((b) => !/^Collapse /.test(b.getAttribute('aria-label') ?? ''));
     fireEvent.click(vairagyaButtons[0]);
     fireEvent.click(vairagyaButtons[3]);
     fireEvent.click(vairagyaButtons[6]);
