@@ -106,7 +106,12 @@ export default function CharacterRelationshipMap() {
                 key={char.id}
                 transform={`translate(${char.x}, ${char.y})`}
                 onClick={() => setSelectedNode(isSelected ? null : char.id)}
-                className={`cursor-pointer transition-all duration-500 ${isFaded ? 'opacity-10 scale-90' : 'opacity-100'}`}
+                onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setSelectedNode(isSelected ? null : char.id) } }}
+                role="button"
+                tabIndex={0}
+                aria-pressed={isSelected}
+                aria-label={char.name}
+                className={`cursor-pointer focus:outline-none focus-visible:[&>circle]:stroke-orange-500 transition-all duration-500 ${isFaded ? 'opacity-10 scale-90' : 'opacity-100'}`}
                 data-testid={`node-${char.id}`}
               >
                 <circle
