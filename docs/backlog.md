@@ -9,21 +9,25 @@ One register of every open item, ranked. **Roadmap:** [`docs/roadmap.md`](./road
 - A new item gets a row here first, with a "Done when" in its detail section. IDs are permanent (code comments cite them, e.g. `BUG-066`).
 - Regenerate the table after editing details: `python3 -I vv_register.py .` (script in `nyaya-pramanas/plans` → `avinya-forge/vishwa-vani/scripts/`).
 
-## Register (9 Dec 2026, 92 items)
+## Register (9 Dec 2026, 96 items)
 
 | ID | Item | Pri | Status | Target | Evidence |
 |---|---|---|---|---|---|
 | `SEC-017` | Lock operator endpoints | P0 | Fix ready: branch `fix/sec-lock-admin-endpoints` | R0 Stabilise | see NOW details below |
 | `SEC-017a` | Subscriber data lives in a public file | P0 | Not started | R0 Stabilise | see NOW details below |
 | `BUG-089` | Newsletter signups probably do not persist in production | P0 | Not started | R0 Stabilise | see NOW details below |
-| `SEC-018` | Upgrade Next.js 16.3.8 → ≥ 16.4.5 | P0 | Not started | R0 Stabilise | see NOW details below |
+| `SEC-018` | Upgrade Next.js 16.3.8 → ≥ 16.4.5 | P0 | Fix ready: branch `fix/sec-next-16.4.5` | R0 Stabilise | see NOW details below |
 | `OPS-001` | Bare domain serves the wrong TLS certificate | P0 | Not started | R0 Stabilise | see NOW details below |
 | `CONT-001` | Bhagavad Gita translations do not match their verses | P0 | Not started | R0 Stabilise | see NOW details below |
+| `CONT-005` | Copyrighted text, wrongly attributed, in Gita commentaries | P0 | Not started | R0 Stabilise | see NOW details below |
 | `CONT-002` | Make the GOLD gate catch content errors, and run it in CI | P0 | Not started | R0 Stabilise | see NOW details below |
 | `BUG-086` | Feedback and commentary ratings never arrive | P1 | Not started | R1 Trust | see NOW details below |
-| `BUG-087` | Every `/essence/<book>` and `/tattvas/<book>` page returns 404 | P1 | Not started | R1 Trust | see NOW details below |
+| `BUG-087` | Every `/essence/<book>` and `/tattvas/<book>` page returns 404 | P1 | Partly fixed: `/essence` on `fix/ui-labs-books-audit` | R1 Trust | see NOW details below |
 | `BUG-002` | Engine tests rewrite `data/manifest.json` | P1 | Fix ready: branch `fix/sec-lock-admin-endpoints` | R0 Stabilise | see NOW details below |
 | `BUG-088` | Newsletter tests insert fake subscribers into the shipped DB | P1 | Not started | R1 Trust | see NOW details below |
+| `BUG-090` | Unknown book or chapter URLs return 200 with a wrong title | P1 | Not started | R1 Trust | see NOW details below |
+| `LAB-007` | Decide the three overlapping lab pairs | P1 | Not started | R1 Trust | see NOW details below |
+| `UX-307` | Header verse counter shows 0 without JavaScript | P1 | Not started | R1 Trust | see NOW details below |
 | `SEC-019` | Rate limiting does not work on Vercel | P1 | Not started | R1 Trust | see NOW details below |
 | `SEC-020` | Harden CI and turn on GitHub secret scanning | P1 | Not started | R1 Trust | see NOW details below |
 | `UX-304` | Mobile tap targets and page titles | P1 | Not started | R1 Trust | see NOW details below |
@@ -31,8 +35,8 @@ One register of every open item, ranked. **Roadmap:** [`docs/roadmap.md`](./road
 | `UX-306` | Devanagari and IAST lack `lang` attributes | P1 | Not started | R1 Trust | see NOW details below |
 | `OPS-002` | Continuous live verification | P1 | Not started | R1 Trust | see NOW details below |
 | `SEC-021` | Allow-list scripture slugs against the manifest before building file paths | P3 | Not started | R2 Depth | `lib/data-service.ts:183` |
-| `CONT-003` | Re-baseline GOLD: set per-book depth targets (shards hold 1,388 verses vs ~291,000 in the vision) | P1 | Not started | R2 Depth | `scripts/content_audit.py` in plans repo |
-| `CONT-004` | Remove duplicate shard files (dasbodh 40 vs 20, skanda-purana 14 vs 7) and fix manifest counts | P2 | Not started | R2 Depth | content audit 9 Dec 2026 |
+| `CONT-003` | Re-baseline GOLD: 4 of 33 books are complete, 29 are samples labelled 100%; record real completeness per edition | P1 | Not started | R2 Depth | `scripts/content_audit.py` in plans repo |
+| `CONT-004` | Orphan and mis-numbered shards: garuda 1-2.json, bhagavata canto-* placeholders, chapterless shards, Gita manifest 701 (duplicate copies removed on `fix/ui-labs-books-audit`) | P2 | Not started | R2 Depth | audit 9 Dec 2026 |
 | `DOC-001` | One version number: README badge v1.3.0, package.json 1.1.0, release notes 1.9.0 | P3 | Not started | R1 Trust | `README.md`, `package.json` |
 | `BUG-001` | Content-integrity audit pipeline is dead: `scripts/audit_gold.js`, `audit_multilang.js`,… | P1 | Not started (folded into CONT-002) | R1 Trust | `scripts/audit_gold.js` missing; `audit_multilang.js` missing; `audit_standards.js` missing |
 | `TEST-COV-001` | Unit Test Coverage: `components/shloka/study-client.tsx` | P2 (was P0) | Not started | R1 Trust | `components/shloka/study-client.tsx` exists |
@@ -106,8 +110,6 @@ One register of every open item, ranked. **Roadmap:** [`docs/roadmap.md`](./road
 | `TTS-001` | Multilingual Metrical Sanskrit Text-to-Speech Engine | P3 (was P2) | Not started | Later |  |
 | `COMM-001` | Distributed Scholar Peer Review & Community Annotation Framework | P3 (was P2) | Not started | Later |  |
 
----
-
 # Item details
 ## 🎯 NOW: Curated Priority List (9 Dec 2026)
 *Ranked by risk to users of the live site (https://www.vishwa-vani.co.uk). Every item below was observed on production or in a clean checkout of `main` on 9 Dec 2026; evidence is quoted. Work this list top to bottom before any item in Tiers 1–5. Priorities are AI-suggested: please confirm. Full audit: `nyaya-pramanas/plans` → `avinya-forge/vishwa-vani/2026-12-09-backlog-curation.md`.*
@@ -120,13 +122,17 @@ One register of every open item, ranked. **Roadmap:** [`docs/roadmap.md`](./road
 - [ ] **`SEC-018` Upgrade Next.js 16.3.8 → ≥ 16.4.5.** osv-scanner lists 9 advisories: two are unauthenticated RCE fixed in 16.4.1 (GHSA-2464-fhr4-w9xw in the Image Optimization API, CVSS 9.5, and `/_next/image` answers 200 in production; GHSA-673q-mjm6-r5xr, 9.5), plus GHSA-p3m5-59mp-jv5r (DoS, 16.4.1) and six fixed in 16.4.5 (SVG bypass, cookie exposure, cache disclosure). Also bump `handlebars` → 4.7.10 (9.8), `undici`, `ws`, `sharp` (`npm audit fix`). Bump `zod` → 4.6.6 in the same PR. **Done when:** `osv-scanner scan source -r .` shows no critical advisories in runtime dependencies.
 - [ ] **`OPS-001` Bare domain serves the wrong TLS certificate.** `https://vishwa-vani.co.uk` presents a certificate for `www.vishwa-vani.co.uk` only, so browsers show a security warning. `sitemap.xml`, `robots.txt`, `og:url` and `NEXT_PUBLIC_SITE_URL` all point at the bare domain. **Done when:** the bare domain is added in Vercel (certificate issued) with a 308 redirect to `www`, or the canonical URL changes to `www`; `curl https://vishwa-vani.co.uk/` succeeds without `-k`.
 - [ ] **`CONT-001` Bhagavad Gita translations do not match their verses.** In `data/3-gold/bhagavad-gita`, 654 of 700 verses (93%) share 53 translation strings. One sentence ("Therefore, at all times remember Me and fight…") is attached to 105 verses. Live: 1.9 shows that sentence; 13.1 is Arjuna's question but shows "The Blessed Lord said: Renunciation of action…" (5.2). This breaks the vision's "zero hallucinations" promise. **Done when:** every misaligned translation is replaced from a verified public-domain source, or hidden behind a "translation pending" label, and there are 0 duplicate translations across different verses.
+- [ ] **`CONT-005` Copyrighted text, wrongly attributed, in Gita commentaries.** 95 commentary layers labelled Sant Dnyaneshwar (37 hi, 37 mr, 21 en) quote the *Bhagavad-gita As It Is* translation and word glosses ("śrī-bhagavān uvāca — the Supreme Personality of Godhead said; idam — this"); the `verse-guna-analyzer` lab paraphrases the same translation. **Done when:** these layers are removed or replaced with public-domain or own text, and a CI check rejects the phrases. Evidence: `plans/avinya-forge/vishwa-vani/2026-12-09-ui-labs-books-audit.md`.
 - [ ] **`CONT-002` Make the GOLD gate catch content errors, and run it in CI.** `npm run audit:engine` reports "33/33 meet Gold" despite CONT-001. Add checks for duplicate translations, speaker mismatch, placeholder text, empty `original`, and shard count vs manifest. Current hits: 12 placeholder texts (bhagavata-purana 1.1), 2 empty originals (garuda-purana, chapter `None`), 5 count mismatches (bhagavad-gita 700 vs 701, bhagavata-purana 19 vs 13, garuda-purana 28 vs 20, dasbodh 40 vs 20 and skanda-purana 14 vs 7, both from duplicate shards). Point the dead `audit:*` scripts at the engine (closes **BUG-001**). **Done when:** CI fails on any of these checks.
 
 ### P1: broken features and test hygiene (next sprint)
 
 - [ ] **`BUG-086` Feedback and commentary ratings never arrive.** `app/api/feedback/route.ts:24` and `app/api/commentary-rating/route.ts:28` test `if (githubToken)` where they mean `if (!githubToken)`. With the token set, production returns 503; without it, they post with `Bearer undefined`. **Done when:** the condition is inverted, a test covers both paths, and one real submission creates an issue.
-- [ ] **`BUG-087` Every `/essence/<book>` and `/tattvas/<book>` page returns 404.** 11 broken links on `/essence` and the verse study page. Cause: `app/essence/[slug]/page.tsx` and `app/tattvas/[slug]/page.tsx` read `params.slug` without `await` (Next 15+ passes `params` as a Promise; `app/[text]/[chapter]` already awaits it). Also fix `/labs` (should be `/lab`) and the missing `/resume.pdf` linked from `/developer`. **Done when:** a link check of the live site finds 0 internal 404s.
+- [ ] **`BUG-087` (fixed for `/essence` on `fix/ui-labs-books-audit`; `/tattvas` to re-check) Every `/essence/<book>` and `/tattvas/<book>` page returns 404.** 11 broken links on `/essence` and the verse study page. Cause: `app/essence/[slug]/page.tsx` and `app/tattvas/[slug]/page.tsx` read `params.slug` without `await` (Next 15+ passes `params` as a Promise; `app/[text]/[chapter]` already awaits it). Also fix `/labs` (should be `/lab`) and the missing `/resume.pdf` linked from `/developer`. **Done when:** a link check of the live site finds 0 internal 404s.
 - [ ] **`BUG-002` (fixed on `fix/sec-lock-admin-endpoints`) and `BUG-088` Tests write to real data.** BUG-002 also had a second source, `__tests__/engine-orchestrator.test.ts` (now uses a temp `rootDir`). Still open: `__tests__/api-newsletter-subscribe.test.ts` and `__tests__/newsletter.test.ts` insert fake subscribers (`seeker_*@vedic.org`) into the committed and deployed `public/vedic-lake.db`. **Done when:** `npm test` leaves `git status` clean, and the production subscriber table has no `@vedic.org` test rows.
+- [ ] **`BUG-090` Unknown book or chapter URLs return 200 with a wrong title.** `/bhagavad-gita/99` is titled "Bhagavad Gita - Chapter 99" and `/nonexistent-book/1` "Chapter 1" (soft 404, `noindex`). **Done when:** `generateMetadata` checks the book and chapter range and these URLs return 404.
+- [ ] **`LAB-007` Decide the three overlapping lab pairs.** dharma-decision-matrix vs dharmic-conflict-resolver; meditation-state-tracker vs yoga-mind-control; time-consciousness-wheel vs vishnu-purana-cosmic-explorer. Five labs were already retired on `fix/ui-labs-books-audit`. **Done when:** each pair is merged or given a distinct purpose in its description.
+- [ ] **`UX-307` Header verse counter shows 0 without JavaScript.** `components/ui/animated-stat.tsx` starts at 0, so search engines and no-JS readers see "0 Gold Verses". **Done when:** the server render shows the real number and the animation respects `prefers-reduced-motion`.
 - [ ] **`SEC-019` Rate limiting does not work on Vercel.** `lib/api-guard.ts` keeps counters in memory per serverless instance, so `/api/synthesize` (Gemini, paid) and `/api/newsletter/subscribe` are effectively unthrottled. **Done when:** limits live in shared storage (Upstash/Vercel KV) or a Vercel Firewall rule, verified with a burst test against a preview deploy.
 - [ ] **`SEC-020` Harden CI and turn on GitHub secret scanning.** zizmor: 4 unpinned actions, 2 checkouts without `persist-credentials: false`; `npm install --global vercel@latest` is unpinned; `--token=${{ secrets.VERCEL_TOKEN }}` puts the token in argv (use the `VERCEL_TOKEN` env var). Add the shared security workflow (gitleaks + zizmor + osv-scanner; see the org scan matrix). Turn on secret scanning and push protection (free; the repo is public). **Done when:** zizmor reports 0 high findings and the security job is required on `main`.
 - [ ] **`UX-304` Mobile tap targets and page titles.** On an iPhone 13 viewport, 245 links or buttons on `/bhagavad-gita/1` (and 9–31 per page elsewhere) are smaller than 24×24 px (WCAG 2.2 SC 2.5.8). 18 of 42 audited pages share the generic title "Vishwa-Vani | The Universal Voice of Vedic Wisdom". Scripture pages need their own title and description. **Done when:** 0 undersized targets on audited pages, and each scripture, chapter and verse page has a unique title.
