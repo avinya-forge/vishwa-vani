@@ -198,3 +198,18 @@ describe('LAB-GITA-003: MokshaPathwaysEngine registry entry', () => {
     expect(app?.topics).toContain('dhyana')
   })
 })
+
+describe('verse-page lab links resolve to real studio labs', () => {
+  const fs = require('fs') as typeof import('fs')
+  const studio = fs.readFileSync(require('path').join(process.cwd(), 'app/lab/page.tsx'), 'utf8')
+  const studioIds = new Set([...studio.matchAll(/id: '([a-z0-9-]+)',\n\s+name:/g)].map((m) => m[1]))
+
+  it('finds the studio registry', () => {
+    expect(studioIds.size).toBeGreaterThan(20)
+  })
+
+  it.each(VEDIC_LABS_REGISTRY.map((a) => [a.id, a.path]))('%s links to /lab?tool=<existing id>', (id, p) => {
+    expect(p).toBe(`/lab?tool=${id}`)
+    expect(studioIds.has(id as string)).toBe(true)
+  })
+})

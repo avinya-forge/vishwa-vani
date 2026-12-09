@@ -3,11 +3,13 @@
 import React, { useState } from 'react'
 import VedicAppTemplate from './vedic-app-template'
 
-// Historical comparative data for contextualisation (LAB-807)
+// Historical comparative data for contextualisation (LAB-807). Round figures from standard modern estimates:
+// Gaugamela: Alexander's army ~47,000 (Arrian, Anabasis 3.12). Cannae: Roman army ~86,000 (Polybius 3.107-113;
+// Hannibal ~50,000). Waterloo: Anglo-allied ~68,000 + Prussian ~50,000 engaged + French ~73,000. D-Day: ~156,000 landed on 6 June 1944.
 const HISTORICAL_COMPARISONS = [
-  { label: 'Battle of Gaugamela (331 BCE)', total: 100_000, description: "Alexander's combined force" },
-  { label: 'Battle of Cannae (216 BCE)', total: 86_400, description: "Hannibal's forces" },
-  { label: 'Battle of Waterloo (1815 CE)', total: 280_000, description: 'Allied + French combined' },
+  { label: 'Battle of Gaugamela (331 BCE)', total: 47_000, description: "Alexander's army (ancient sources give the Persian side far more)" },
+  { label: 'Battle of Cannae (216 BCE)', total: 86_000, description: 'Roman army (Hannibal had about 50,000)' },
+  { label: 'Battle of Waterloo (1815 CE)', total: 190_000, description: 'Anglo-allied, Prussian and French armies combined' },
   { label: 'D-Day (1944 CE)', total: 156_000, description: 'Allied landing force, Day 1' },
 ]
 

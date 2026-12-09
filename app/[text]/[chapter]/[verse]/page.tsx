@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
+import { getTattvaDigestBySlug } from '@/lib/speed-reader'
 import { absoluteUrl } from '@/lib/site'
 import StudyClient from '@/components/shloka/study-client'
 import { getTextBySlug, } from '@/lib/texts'
@@ -75,7 +76,8 @@ export default async function StudyVersePage({ params }: { params: Promise<{ tex
 
   return (
     <main className="min-h-screen bg-[#FDFBF7] selection:bg-orange-100/60 pb-20">
-      <StudyClient 
+      <StudyClient
+        hasEssence={getTattvaDigestBySlug(textSlug) !== null} 
         verses={[verseData]} 
         textSlug={textSlug}
         chapter={parseInt(chapterNumber)}

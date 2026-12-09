@@ -30,6 +30,12 @@ describe('KenaSensoryInquiry', () => {
 
     // Hearing
     expect(screen.getByText('Hearing (Śrotra)')).toBeInTheDocument();
+    expect(screen.getByText('Kena 1.8')).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Contemplate the Next Sense' }));
+
+    // Breath
+    expect(screen.getByText('Breath (Prāṇa)')).toBeInTheDocument();
+    expect(screen.getByText('Kena 1.9')).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Realize the Source' }));
 
     // Revelation
@@ -43,7 +49,7 @@ describe('KenaSensoryInquiry', () => {
     fireEvent.click(screen.getByRole('button', { name: /Begin the Inquiry/ }));
 
     // Click through all senses
-    for (let i = 0; i < 4; i++) {
+    for (let i = 0; i < 5; i++) {
       const btn = screen.getByRole('button', { name: /Contemplate the Next Sense|Realize the Source/ });
       fireEvent.click(btn);
     }

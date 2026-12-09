@@ -10,15 +10,16 @@ export async function generateStaticParams() {
   return digests.map(d => ({ slug: d.slug }))
 }
 
-export default async function TattvaDetailPage({ params }: { params: { slug: string } }) {
-  const digest = getTattvaDigestBySlug(params.slug)
+export default async function TattvaDetailPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params
+  const digest = getTattvaDigestBySlug(slug)
 
   if (!digest) {
     notFound()
   }
 
-  const chapterSummaries = getChapterSummariesBySlug(params.slug)
-  const knowledgeTokens = getKnowledgeTokensByScripture(params.slug)
+  const chapterSummaries = getChapterSummariesBySlug(slug)
+  const knowledgeTokens = getKnowledgeTokensByScripture(slug)
 
   return (
     <main className="min-h-screen bg-[#FDFBF7] text-stone-900 selection:bg-orange-500/30 pb-32 pt-16 relative overflow-hidden">

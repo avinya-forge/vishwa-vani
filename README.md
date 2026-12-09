@@ -1,39 +1,43 @@
 ﻿# 🕉️ Vishwa-Vani: The Universal Voice of Vedic Wisdom
 
-[![Version](https://img.shields.io/badge/version-v1.3.0-orange.svg)](./docs/release-notes.md)
+[![Version](https://img.shields.io/badge/version-v1.9.0-orange.svg)](./docs/release-notes.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Build Status](https://github.com/avinya-forge/vishwa-vani/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/avinya-forge/vishwa-vani/actions)
 
 **Vishwa-Vani** is a high-performance, open-source digital sanctuary for exploring the vast depth of Vedic literature. Built with an unwavering focus on accessibility, clean UI, and performance, it combines ancient wisdom with Next.js 16 (Turbopack), React Server Components, and embedded AI.
 
+> **Status (10 Dec 2026):** Alpha · v1.0 43% · MVP 42% · verdict Focus. See [docs/roadmap.md](docs/roadmap.md).
+
 ---
 
 ## 🚀 Core Capabilities
 
-- **📚 The Universal Library (100% Complete)**: Fully structured, searchable, and translated texts for the Chaturvedas, Upanishads, Itihasas (Gita, Mahabharata), Puranas, Yoga Sutras, and Samskaras.
-- **⚙️ Autonomous Data Engine**: A local data pipeline that systematically ingests, cleanses, and maps multi-author translations into a strict JSON schema and SQLite database.
-- **🧠 AI Semantic Search**: An embedded @xenova/transformers model that intercepts natural language queries and provides accurate philosophical answers with exact scripture citations.
-- **🔬 Vedic Labs & Daily Upliftment**: Interactive experiential modules featuring Chanting Trainers, Cosmic Timelines, and a localized Daily Upliftment widget.
-- **🌐 Multilingual & Multi-Author**: English, Hindi, and Marathi translations mapped intricately to renowned public domain commentaries.
-- **⚡ High-Performance Architecture**: SSR-first routing, Apple Glassmorphism UI aesthetics, strict TypeScript integration, and local SQLite optimizations.
+- **📚 The Library**: 33 books can be read and searched. 4 are complete by verse count (Bhagavad Gita, Yoga Sutras, Isha and Kena Upanishads); the other 29 are excerpts of 2–60 verses. Most Gita translations and most commentary layers are reused or templated text and are being replaced (see [Status](#-status)).
+- **⚙️ Autonomous Data Engine**: A local data pipeline that systematically ingests, cleanses, and maps multi-author translations into a strict JSON schema and SQLite database. Its quality gate does not yet catch content errors such as reused translations (`CONT-002`).
+- **🔎 Search**: Keyword search across all verses (`app/api/lake/route.ts`). Semantic search is not built yet (`SEARCH-001`, `AI-VEC-001` in the [backlog](./docs/backlog.md)). An optional Gemini summary on the verse page needs an API key (`app/api/synthesize/route.ts`).
+- **🔬 Vedic Labs & Daily Verse**: Interactive study tools (`components/lab/`) and a daily verse on the home page. Lab fixes and the retirement of 5 labs are on a branch that is not yet deployed (`REL-001`, `LAB-008`).
+- **🌐 Multilingual**: The interface is in English, Hindi and Marathi (`messages/`). Verse translations are in English only today; Hindi and Marathi appear in commentary layers (`LANG-001`).
+- **⚡ Architecture**: Server-rendered Next.js App Router, strict TypeScript, and a bundled SQLite database (`public/vedic-lake.db`).
 
 ---
 
 ## 🛠️ Getting Started
 
 ### Prerequisites
-- **Node.js**: v18.17.x or higher
+- **Node.js**: v20.9 or higher (Next.js 16 requires it; CI uses Node 22)
 - **npm**: v10.x or higher
 
 ### Local Installation
-\\\ash
+```bash
 git clone https://github.com/avinya-forge/vishwa-vani.git
 cd vishwa-vani
 npm install
 npm run dev
-\\\
-*Note: We recommend using 
-pm run verify to run the strict verification suite (Lint, TSC, Jest) locally before pushing.*
+```
+*Run `npm run verify` (lint, type check, Jest) before pushing; the pre-push hook runs it too.*
+
+### Deploying
+Production is https://www.vishwa-vani.co.uk on Vercel. Merging to `main` does **not** deploy. Run the CI/CD workflow with `deploy_to_vercel=true` (`gh workflow run ci-cd.yml -f deploy_to_vercel=true`), or put `[deploy]` in the commit message.
 
 ---
 
@@ -41,12 +45,22 @@ pm run verify to run the strict verification suite (Lint, TSC, Jest) locally bef
 
 Vishwa-Vani maintains a strictly organized, single-source-of-truth documentation folder.
 
-1. **[Global Project Backlog](./docs/backlog.md)**: Strict Agile priorities mapping critical security fixes, UI changes, and book onboarding.
+1. **[Backlog](./docs/backlog.md)** and **[Roadmap](./docs/roadmap.md)**: one ranked register of every open item, grouped into releases R0–R4. Retired items are in the [archive](./docs/backlog-archive.md).
 2. **[Architecture Blueprint](./docs/architecture.md)**: The technical blueprint explaining how the Brain, Data Engine, and UI layers interact.
 3. **[Massive Data Architecture (ADR-004)](./docs/ADR-004-Massive-Data-Architecture.md)**: Decisions on handling the 10GB dataset scaling via Oracle/Turso/CDN decoupling.
 4. **[Data Pipeline Guide](./docs/data-pipeline.md)**: Instructions on how books are processed from raw text (Bronze) to SQLite (Gold).
-5. **[Project Status](./docs/project-status.md)** & **[Release Notes](./docs/release-notes.md)**: High-level metrics, progress tracking, and semantic versioning history.
-6. **[AI Prompts & Guidelines](./docs/prompts/)**: Developer loop and architect planner prompts for AI agents. Note: Core model instructions (JULES.md, CLAUDE.md, GEMINI.md, AGENTS.md) remain at the repository root.
+5. **[Project Status](./docs/PROJECT_STATUS.md)** (generated by `scripts/project_status_audit.py`) and **[Release Notes](./docs/release-notes.md)**.
+6. **AI agent rules**: [`AGENTS.md`](./AGENTS.md) (loaded by `CLAUDE.md`).
+
+---
+
+## 🚦 Status
+
+As of 10 Dec 2026 the site is live, but open P0 items remain: security fixes for operator endpoints and the Next.js version (ready on branches, not deployed), a TLS certificate gap on the bare domain, Bhagavad Gita translations that do not match their verses, and commentary layers that repeat templated text under real scholars' names. See the [vision](./docs/vision.md) and the [roadmap](./docs/roadmap.md) for the plan.
+
+## 🔐 Security
+
+Report vulnerabilities privately through GitHub's **Security → Report a vulnerability** on this repository, not in public issues.
 
 ---
 

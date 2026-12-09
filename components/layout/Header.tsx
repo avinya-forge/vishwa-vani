@@ -277,7 +277,7 @@ export default function Header({ stats }: { stats?: HeaderStatsProp }) {
         </div>
       </div>
 
-// Mobile menu — rendered via React Portal directly into body to completely escape nav glass containing block
+{/* Mobile menu — rendered via React Portal directly into body to completely escape nav glass containing block */}
       {mounted && showMobileMenu && typeof document !== 'undefined' && createPortal(
         <div className="lg:hidden">
           {/* Backdrop overlay */}

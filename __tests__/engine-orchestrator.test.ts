@@ -3,9 +3,21 @@ import type { BookSpec, RawVerseInput } from '../lib/engine/types';
 import { isTextCompleted, getTextBySlug } from '../lib/texts';
 import { getChapterSummariesBySlug } from '../lib/chapter-summaries';
 import { getKnowledgeTokensByScripture } from '../lib/vedic-science';
+import fs from 'fs';
+import os from 'os';
+import path from 'path';
 
 describe('VishwaVaniEngine (Autonomous Scripture Orchestrator)', () => {
-  const engine = new VishwaVaniEngine();
+  // Run the engine in a throwaway root so promotion never rewrites the real
+  // data/manifest.json or data/3-gold shards (BUG-002).
+  const tmpRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'vv-engine-'));
+  fs.mkdirSync(path.join(tmpRoot, 'data'), { recursive: true });
+  fs.copyFileSync(path.join(process.cwd(), 'data', 'manifest.json'), path.join(tmpRoot, 'data', 'manifest.json'));
+  const engine = new VishwaVaniEngine({ rootDir: tmpRoot });
+
+  afterAll(() => {
+    fs.rmSync(tmpRoot, { recursive: true, force: true });
+  });
 
   const mockSpec: BookSpec = {
     slug: 'mandukya-upanishad',

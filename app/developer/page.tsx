@@ -1,7 +1,7 @@
 'use client'
 
 import React, { useState } from 'react'
-import { Code, Mail, Send, Terminal, Cpu, Users, HeartHandshake, Briefcase, FileText, User } from 'lucide-react'
+import { Code, Mail, Send, Terminal, Cpu, Users, HeartHandshake, User } from 'lucide-react'
 
 export default function DeveloperPage() {
   const [feedback, setFeedback] = useState('')
@@ -57,15 +57,7 @@ export default function DeveloperPage() {
               I am a software engineer passionate about preserving ancient knowledge through modern, scalable, and resilient architecture. I specialize in highly autonomous AI agent workflows, Next.js, and creating hack-proof, zero-CLS web applications.
             </p>
             <div className="flex flex-wrap items-center gap-4">
-              <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noreferrer" className="flex items-center gap-2 px-4 py-2 bg-[#0A66C2] text-white rounded-xl text-xs font-bold hover:bg-[#004182] transition-colors shadow-sm">
-                <Briefcase className="w-4 h-4" />
-                LinkedIn
-              </a>
-              <a href="/resume.pdf" target="_blank" rel="noreferrer" className="flex items-center gap-2 px-4 py-2 bg-stone-800 dark:bg-stone-700 text-white rounded-xl text-xs font-bold hover:bg-stone-700 dark:hover:bg-stone-600 transition-colors shadow-sm">
-                <FileText className="w-4 h-4" />
-                Resume / CV
-              </a>
-              <a href="https://github.com/vishwa-vani" target="_blank" rel="noreferrer" className="flex items-center gap-2 px-4 py-2 bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300 rounded-xl text-xs font-bold hover:bg-stone-200 dark:hover:bg-stone-700 transition-colors border border-stone-200 dark:border-stone-700 shadow-sm">
+              <a href="https://github.com/avinya-forge/vishwa-vani" target="_blank" rel="noreferrer" className="flex items-center gap-2 px-4 py-2 bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300 rounded-xl text-xs font-bold hover:bg-stone-200 dark:hover:bg-stone-700 transition-colors border border-stone-200 dark:border-stone-700 shadow-sm">
                 <Code className="w-4 h-4" />
                 GitHub
               </a>
@@ -101,7 +93,7 @@ export default function DeveloperPage() {
               Interested in contributing, reporting a bug, or suggesting a new scripture for integration? We rely on community support to curate and verify these ancient texts.
             </p>
             <div className="space-y-4">
-              <a href="https://github.com/vishwa-vani" target="_blank" rel="noreferrer" className="flex items-center gap-3 text-sm font-bold text-stone-700 dark:text-stone-300 hover:text-orange-600 dark:hover:text-orange-400 transition-colors">
+              <a href="https://github.com/avinya-forge/vishwa-vani" target="_blank" rel="noreferrer" className="flex items-center gap-3 text-sm font-bold text-stone-700 dark:text-stone-300 hover:text-orange-600 dark:hover:text-orange-400 transition-colors">
                 <Code className="w-5 h-5" />
                 View Repository on GitHub
               </a>

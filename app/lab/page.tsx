@@ -21,12 +21,9 @@ const ChhandaAnalyzer = dynamic(() => import('@/components/lab/chhanda-analyzer'
 const CharacterRelationshipMap = dynamic(() => import('@/components/lab/character-relationship-map'), { ssr: false, loading: () => <LabSkeleton /> })
 const GrammarTokenizer = dynamic(() => import('@/components/lab/grammar-tokenizer'), { ssr: false, loading: () => <LabSkeleton /> })
 const IshaContemplationGuide = dynamic(() => import('@/components/lab/isha-contemplation-guide'), { ssr: false, loading: () => <LabSkeleton /> })
-const InteractiveTattvaMap = dynamic(() => import('@/components/lab/interactive-tattva-map'), { ssr: false, loading: () => <LabSkeleton /> })
-const ChantingTrainer = dynamic(() => import('@/components/lab/chanting-trainer'), { ssr: false, loading: () => <LabSkeleton /> })
 const ArjunasCrisisCounselor = dynamic(() => import('@/components/lab/arjunas-crisis-counselor'), { ssr: false, loading: () => <LabSkeleton /> })
 const GunaBalancingSimulator = dynamic(() => import('@/components/lab/guna-balancing-simulator'), { ssr: false, loading: () => <LabSkeleton /> })
 const MokshaPathwaysEngine = dynamic(() => import('@/components/lab/moksha-pathways-engine'), { ssr: false, loading: () => <LabSkeleton /> })
-const MokshaPathNavigator = dynamic(() => import('@/components/lab/moksha-path-navigator'), { ssr: false, loading: () => <LabSkeleton /> })
 const YogaMindControl = dynamic(() => import('@/components/lab/yoga-mind-control'), { ssr: false, loading: () => <LabSkeleton /> })
 const BhagavataBhaktiFlow = dynamic(() => import('@/components/lab/bhagavata-bhakti-flow'), { ssr: false, loading: () => <LabSkeleton /> })
 const KenaSensoryInquiry = dynamic(() => import('@/components/lab/kena-sensory-inquiry'), { ssr: false, loading: () => <LabSkeleton /> })
@@ -39,7 +36,6 @@ const DharmicConflictResolver = dynamic(() => import('@/components/lab/dharmic-c
 const VerseGunaAnalyzer = dynamic(() => import('@/components/lab/verse-guna-analyzer'), { ssr: false, loading: () => <LabSkeleton /> })
 const CommentaryComparisonTool = dynamic(() => import('@/components/lab/commentary-comparison-tool'), { ssr: false, loading: () => <LabSkeleton /> })
 const MarathiHeritageExplorer = dynamic(() => import('@/components/lab/marathi-heritage-explorer'), { ssr: false, loading: () => <LabSkeleton /> })
-const KenaInquiryLab = dynamic(() => import('@/components/lab/kena-inquiry-lab'), { ssr: false, loading: () => <LabSkeleton /> })
 const ConsciousnessStateMapper = dynamic(() => import('@/components/lab/consciousness-state-mapper'), { ssr: false, loading: () => <LabSkeleton /> })
 const VishnuPuranaCosmicExplorer = dynamic(() => import('@/components/lab/vishnu-purana-cosmic-explorer'), { ssr: false, loading: () => <LabSkeleton /> })
 
@@ -53,6 +49,13 @@ export interface LabToolMeta {
   icon: string
   tags: string[]
   component: React.ComponentType
+}
+
+/** Labs that were merged into another lab: old shared links open the replacement. */
+const RETIRED_LAB_ALIASES: Record<string, string> = {
+  'kena-inquiry-lab': 'kena-sensory-inquiry',
+  'moksha-path-navigator': 'moksha-pathways-engine',
+  'chanting-trainer': 'chhanda-analyzer',
 }
 
 export const LAB_STUDIO_REGISTRY: LabToolMeta[] = [
@@ -201,17 +204,6 @@ export const LAB_STUDIO_REGISTRY: LabToolMeta[] = [
     component: KenaSensoryInquiry
   },
   {
-    id: 'kena-inquiry-lab',
-    name: 'Kena Epistemology Lab',
-    sanskritName: 'ज्ञान मीमांसा पीठिका',
-    category: 'scripture',
-    scripture: 'Kena Upanishad',
-    description: 'Interactive epistemological inquiry contrasting mental concepts with pure awareness.',
-    icon: '💡',
-    tags: ['upanishad', 'kena', 'epistemology', 'brahman'],
-    component: KenaInquiryLab
-  },
-  {
     id: 'consciousness-state-mapper',
     name: 'Mandukya States Mapper',
     sanskritName: 'माण्डूक्य चतुष्पाद मानचित्र',
@@ -302,28 +294,6 @@ export const LAB_STUDIO_REGISTRY: LabToolMeta[] = [
     component: GunaBalancingSimulator
   },
   {
-    id: 'interactive-tattva-map',
-    name: 'Sankhya 24 Tattvas Map',
-    sanskritName: 'सांख्य चतुर्विंशति तत्त्व',
-    category: 'philosophy',
-    scripture: 'Sankhya Darshana',
-    description: 'Interactive visual taxonomy mapping Purusha, Prakriti, Mahat, Ahamkara, Tanmatras, and Mahabhutas.',
-    icon: '🗺️',
-    tags: ['sankhya', 'tattvas', 'elements', 'cosmology'],
-    component: InteractiveTattvaMap
-  },
-  {
-    id: 'moksha-path-navigator',
-    name: 'Moksha Path Navigator',
-    sanskritName: 'मोक्ष मार्ग दिग्दर्शन',
-    category: 'philosophy',
-    scripture: 'Vedanta & Yoga',
-    description: 'Discover your philosophical affinity across Jnana, Bhakti, Karma, and Raja Yoga paths.',
-    icon: '🧭',
-    tags: ['moksha', 'liberation', 'paths', 'yoga'],
-    component: MokshaPathNavigator
-  },
-  {
     id: 'moksha-pathways-engine',
     name: 'Moksha Pathways Engine',
     sanskritName: 'मोक्ष साधन प्रविधि',
@@ -351,7 +321,7 @@ export const LAB_STUDIO_REGISTRY: LabToolMeta[] = [
     sanskritName: 'दैवी आसुरी सम्पद् मापन',
     category: 'philosophy',
     scripture: 'Bhagavad Gita 16',
-    description: 'Evaluate the 26 Daivi (Divine) versus 6 Asuri (Demonic) dispositions that influence spiritual growth.',
+    description: 'Rate yourself on a selection of the divine (daivi) qualities of Gita 16.1–3 and the demonic (asuri) traits of 16.4.',
     icon: '✨',
     tags: ['daivi', 'asuri', 'virtues', 'character'],
     component: DivineQualitiesAssessment
@@ -380,17 +350,6 @@ export const LAB_STUDIO_REGISTRY: LabToolMeta[] = [
   },
 
   // 🎼 CLASSICAL LINGUISTICS & INSTRUMENTS
-  {
-    id: 'chanting-trainer',
-    name: 'Sanskrit Chanting Trainer',
-    sanskritName: 'संस्कृत उच्चारण अभ्यास',
-    category: 'linguistics',
-    scripture: 'Shiksha Vedanga',
-    description: 'Master Sanskrit phonetics, mouth positions (Sthana), breath effort (Prayatna), and meter rhythm.',
-    icon: '🗣️',
-    tags: ['chanting', 'phonetics', 'shiksha', 'pronunciation'],
-    component: ChantingTrainer
-  },
   {
     id: 'chhanda-analyzer',
     name: 'Chhanda Metrical Analyzer',
@@ -462,7 +421,8 @@ export const LAB_STUDIO_REGISTRY: LabToolMeta[] = [
 function VedicLabContent() {
   const searchParams = useSearchParams()
   const router = useRouter()
-  const initialToolId = searchParams.get('tool') || null
+  const requestedToolId = searchParams.get('tool')
+  const initialToolId = requestedToolId ? (RETIRED_LAB_ALIASES[requestedToolId] ?? requestedToolId) : null
   const initialCategory = searchParams.get('category') || 'all'
 
   const [selectedLabId, setSelectedLabId] = useState<string | null>(initialToolId)

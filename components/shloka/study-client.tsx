@@ -59,13 +59,16 @@ export default function StudyClient({
   chapter,
   verses,
   adhyayaList = [],
-  currentAdhyaya
+  currentAdhyaya,
+  hasEssence = false
 }: {
   textSlug: string,
   chapter: number,
   verses: unknown[],
   adhyayaList?: { num: number, id: string }[],
-  currentAdhyaya?: number
+  currentAdhyaya?: number,
+  /** True when /essence/<textSlug> exists; hides the speed-read banner otherwise. */
+  hasEssence?: boolean
 }) {
   const router = useRouter()
 
@@ -1095,6 +1098,7 @@ export default function StudyClient({
             </div>
 
             {/* ⚡ 1-Hour Speed Reader (Tattva Samgraha) banner */}
+            {hasEssence && (
             <div className="p-6 sm:p-7 rounded-3xl bg-gradient-to-r from-orange-500/10 via-amber-500/10 to-orange-500/10 border border-orange-200/80 dark:border-orange-800/60 flex flex-col sm:flex-row items-center justify-between gap-4">
               <div className="space-y-1 text-center sm:text-left">
                 <div className="flex items-center justify-center sm:justify-start gap-2">
@@ -1114,6 +1118,7 @@ export default function StudyClient({
                 Open 1-Hour Read &rarr;
               </Link>
             </div>
+            )}
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {/* Card 1: Vedic Labs */}
@@ -1134,15 +1139,15 @@ export default function StudyClient({
                       <div className="text-sm font-bold text-stone-800 dark:text-stone-200 mb-0.5">Grammar &amp; Etymology Lab</div>
                       <div className="text-xs text-stone-500 dark:text-stone-400">Explore Sanskrit roots (dhātu), compound breakdown, and grammatical derivations.</div>
                     </Link>
-                    <Link href={`/lab?tool=chanting-trainer`} className="block p-3.5 bg-stone-50/70 dark:bg-stone-800/40 hover:bg-rose-50/50 dark:hover:bg-rose-950/20 rounded-2xl border border-stone-100 dark:border-stone-800/60 hover:border-rose-200 dark:hover:border-rose-900/40 transition-all">
-                      <div className="text-sm font-bold text-stone-800 dark:text-stone-200 mb-0.5">Recitation &amp; Chanting Trainer</div>
-                      <div className="text-xs text-stone-500 dark:text-stone-400">Audio meter visualization, Vedic accents (svara), and phonetics.</div>
+                    <Link href={`/lab?tool=chhanda-analyzer`} className="block p-3.5 bg-stone-50/70 dark:bg-stone-800/40 hover:bg-rose-50/50 dark:hover:bg-rose-950/20 rounded-2xl border border-stone-100 dark:border-stone-800/60 hover:border-rose-200 dark:hover:border-rose-900/40 transition-all">
+                      <div className="text-sm font-bold text-stone-800 dark:text-stone-200 mb-0.5">Meter (Chhanda) Analyzer</div>
+                      <div className="text-xs text-stone-500 dark:text-stone-400">Mark light and heavy syllables and check classical meters such as Anushtubh.</div>
                     </Link>
                   </div>
                 </div>
                 <div className="mt-5 pt-4 border-t border-stone-100 dark:border-stone-800 text-center">
                   <Link href="/lab" className="text-xs font-bold text-orange-600 hover:text-orange-700 transition-colors">
-                    Explore All 36 Vedic Studio Labs &rarr;
+                    Explore all Vedic Studio labs &rarr;
                   </Link>
                 </div>
               </div>

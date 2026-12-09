@@ -12,6 +12,36 @@ import { VEDIC_LIBRARY } from './texts';
 import { getVersesFromLakeServer } from './server-lake';
 import type { NVFLayer, NVFVerse } from '../types/nvf';
 
+const BRACKET_LABEL = /^\[([^\]]+)\]\s*/;
+
+/**
+ * Accepts verse layers in either shape found in GOLD shards and returns the array form:
+ * - array of layer objects (NVF 1.x), returned as is (non-objects dropped);
+ * - object keyed by author, then language: `{ "adi-shankara": { "en": "[Label] text", ... } }`.
+ */
+export function normalizeLayers(raw: unknown): NVFLayer[] {
+  if (Array.isArray(raw)) {
+    return raw.filter((l): l is NVFLayer => !!l && typeof l === 'object');
+  }
+  if (!raw || typeof raw !== 'object') return [];
+  const out: NVFLayer[] = [];
+  for (const [author, byLang] of Object.entries(raw as Record<string, unknown>)) {
+    if (!byLang || typeof byLang !== 'object') continue;
+    for (const [lang, value] of Object.entries(byLang as Record<string, unknown>)) {
+      if (typeof value !== 'string' || !value.trim()) continue;
+      const match = value.match(BRACKET_LABEL);
+      out.push({
+        author,
+        type: 'commentary',
+        lang,
+        content: match ? value.slice(match[0].length) : value,
+        ...(match ? { author_name: match[1] } : {}),
+      });
+    }
+  }
+  return out;
+}
+
 export interface EnrichedVerse extends Omit<NVFVerse, 'layers'> {
   layers: NVFLayer[];
   // AI-enriched fields
@@ -207,6 +237,8 @@ export class VedicDataService {
   private async enrichVerses(verses: unknown[], includeAI: boolean = false): Promise<EnrichedVerse[]> {
     return verses.map(verse => {
       const v = verse as Record<string, unknown>;
+      const fromLayers = normalizeLayers(v.layers);
+      const layers = fromLayers.length > 0 ? fromLayers : normalizeLayers(v.commentaries);
       const enriched: EnrichedVerse = {
         id: (v.id || v.verse_id) as string,
         text_slug: (v.text_slug as string) || '',
@@ -214,13 +246,13 @@ export class VedicDataService {
         verse: (v.verse !== undefined ? v.verse : v.verse_num) as string | number,
         original: (v.original || v.original_sanskrit || v.sanskrit) as string,
         transliteration: (v.transliteration || v.iast) as string | undefined,
-        translation: (v.translation || v.meaning || ((v.layers as Record<string, unknown>[]) || []).find((l: unknown) => (l as Record<string, unknown>).type === 'translation')?.content) as string | undefined,
-        layers: this.pruneLayersToTwoAuthors((v.layers as Record<string, unknown>[]) || (v.commentaries as Record<string, unknown>[]) || []),
+        translation: (v.translation || v.meaning || layers.find((l) => l.type === 'translation')?.content) as string | undefined,
+        layers: this.pruneLayersToTwoAuthors(layers as unknown as Record<string, unknown>[]),
         uiMetadata: {
           readingTime: this.calculateReadingTime(verse as Record<string, unknown>),
           complexityScore: this.calculateComplexity(verse as Record<string, unknown>),
-          hasCommentary: (Array.isArray(v.layers) ? v.layers : []).some((l: unknown) => (l as Record<string, unknown>)?.type === 'commentary'),
-          languageCount: this.countLanguages(Array.isArray(v.layers) ? v.layers : [])
+          hasCommentary: layers.some((l) => l.type === 'commentary'),
+          languageCount: this.countLanguages(layers)
         }
       };
 

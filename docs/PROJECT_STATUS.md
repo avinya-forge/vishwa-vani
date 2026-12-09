@@ -1,5 +1,7 @@
 # 🚀 Vishwa-Vani: Global Project Master Status
 
+> **Note (10 Dec 2026):** the readiness scores below count chapters and layers that exist, not verses against a full edition or whether the text is correct. 4 of 33 books are complete by verse count; 29 are excerpts. Most Gita translations and most commentary layers are reused or templated text. Use the scorecard in [`roadmap.md`](./roadmap.md). Fixing the generator is `DOC-002`.
+
 *Last Updated: 2026-10-18 19:46:56*
 
 **Overall Health:** 33 Gold Books | 33 Integrated with UI

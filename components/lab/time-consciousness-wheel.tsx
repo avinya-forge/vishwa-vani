@@ -70,10 +70,10 @@ const TIME_SCALES: TimeScale[] = [
 
 const QUIZ_QUESTIONS = [
   {
-    question: 'According to Gita 8.17, one day of Brahma equals how many human years?',
+    question: 'Gita 8.17 says a day of Brahma lasts a thousand yugas. In Puranic reckoning, how many human years is that?',
     options: ['432,000 years', '4.32 million years', '4.32 billion years', '432 trillion years'],
     correct: 2,
-    explanation: 'One Kalpa (day of Brahma) = 1,000 Maha Yugas = 4.32 billion human years. At night, all manifest creation dissolves.',
+    explanation: 'The Gita gives the span as a thousand yugas; the Puranas count one Maha Yuga as 4,320,000 years, so one Kalpa = 1,000 Maha Yugas = 4.32 billion human years.',
   },
   {
     question: 'Gita 8.16 says "all worlds up to Brahmaloka are subject to..." what?',

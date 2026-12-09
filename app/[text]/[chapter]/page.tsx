@@ -3,6 +3,7 @@ import { absoluteUrl } from '@/lib/site'
 import path from 'path'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
+import { getTattvaDigestBySlug } from '@/lib/speed-reader'
 import StudyClient from '@/components/shloka/study-client'
 import { getTextBySlug, getAllTextChapterPaths } from '@/lib/texts'
 import { vedicDataService } from '@/lib/data-service'
@@ -152,6 +153,7 @@ function StudyWrapper({ chapterData, textSlug, chapterNumber, adhyayaParam, adhy
   return (
     <>
       <StudyClient
+        hasEssence={getTattvaDigestBySlug(String(textSlug)) !== null}
         verses={verses as unknown[]}
         textSlug={(metadata as Record<string, unknown>)?.slug as string}
         chapter={chapterNumberNum}
