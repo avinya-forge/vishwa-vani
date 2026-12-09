@@ -8,6 +8,8 @@ interface VedicAppTemplateProps {
   icon: string;
   footerNote?: string;
   pocMode?: boolean;
+  /** Labs render in the single-lab view, so they open expanded unless a caller asks otherwise. */
+  defaultExpanded?: boolean;
   children: React.ReactNode;
 }
 
@@ -17,9 +19,10 @@ export default function VedicAppTemplate({
   icon,
   footerNote,
   pocMode = false,
+  defaultExpanded = true,
   children,
 }: VedicAppTemplateProps) {
-  const [expanded, setExpanded] = useState(false);
+  const [expanded, setExpanded] = useState(defaultExpanded);
 
   return (
     <div className={`relative group rounded-[2.5rem] p-5 sm:p-8 border border-stone-200/50 dark:border-stone-800/50 bg-white/40 dark:bg-stone-950/40 backdrop-blur-3xl shadow-sm dark:shadow-none hover:shadow-2xl hover:shadow-orange-500/10 transition-all duration-700 flex flex-col overflow-hidden ${expanded ? 'h-auto z-50' : 'h-full'}`}>
@@ -28,10 +31,7 @@ export default function VedicAppTemplate({
       
       {pocMode && <PrototypeBadge variant="banner" />}
       
-      <div 
-        className="relative z-10 flex items-center gap-5 mb-6 cursor-pointer"
-        onClick={() => setExpanded(!expanded)}
-      >
+      <div className="relative z-10 flex items-center gap-5 mb-6">
         <div className="w-14 h-14 bg-stone-100 dark:bg-stone-800 rounded-2xl flex items-center justify-center text-3xl shadow-inner group-hover:scale-110 transition-transform duration-500 shrink-0">
           {icon}
         </div>
@@ -43,19 +43,19 @@ export default function VedicAppTemplate({
             {subtitle}
           </p>
         </div>
-        <div className="w-8 h-8 rounded-full bg-stone-200/50 dark:bg-stone-800/50 flex items-center justify-center transition-transform duration-500 shrink-0 group-hover:bg-orange-500 group-hover:text-white" style={{ transform: expanded ? 'rotate(180deg)' : 'rotate(0deg)' }}>
+        <button type="button" onClick={() => setExpanded(!expanded)} aria-expanded={expanded} aria-label={expanded ? `Collapse ${title}` : `Open ${title}`} className="w-11 h-11 rounded-full cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 bg-stone-200/50 dark:bg-stone-800/50 flex items-center justify-center transition-transform duration-500 shrink-0 group-hover:bg-orange-500 group-hover:text-white" style={{ transform: expanded ? 'rotate(180deg)' : 'rotate(0deg)' }}>
           <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}><path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" /></svg>
-        </div>
+        </button>
       </div>
 
-      <div className={`relative z-10 flex-grow transition-all duration-700 origin-top ${expanded ? 'opacity-100 max-h-[2000px] pointer-events-auto mt-4' : 'opacity-40 max-h-[120px] pointer-events-none overflow-hidden blur-[1px]'}`}>
+      <div className={`relative z-10 flex-grow transition-all duration-700 origin-top ${expanded ? 'opacity-100 pointer-events-auto mt-4' : 'opacity-40 max-h-[120px] pointer-events-none overflow-hidden blur-[1px]'}`}>
         <div className={!expanded ? "pointer-events-none select-none" : ""}>
           {children}
         </div>
         
         {!expanded && (
           <div className="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-white/90 dark:from-stone-950/90 to-transparent flex items-end justify-center pb-2">
-             <span className="text-[10px] font-black uppercase tracking-widest text-stone-500 dark:text-stone-400">Click to Initialize Lab</span>
+             <span className="text-[10px] font-black uppercase tracking-widest text-stone-500 dark:text-stone-400">Open the lab with the arrow above</span>
           </div>
         )}
       </div>
