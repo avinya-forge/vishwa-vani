@@ -34,4 +34,4 @@ description: Project rules — loaded every session
 ### 3. Task Completion & Metric Updates
 - Move completed tasks to release notes.
 - Update .state and .status files with updated LOC, coverage, and completion percentages.
-- Commit all session changes and push to origin automatically.
+- Commit on a feature branch and open a pull request; a human merges. Do not push to `main` (see the workspace rules in `AGENTS.md`).

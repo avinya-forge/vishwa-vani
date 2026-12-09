@@ -2,6 +2,308 @@
 
 *Moved here unchanged from `docs/backlog.md` on 9 Dec 2026. Nothing here is scheduled. To revive an item, add a row to the register in `backlog.md` first.*
 
+## Removed 10 Dec 2026 (vision alignment)
+*Moved from `docs/backlog.md` after the vision was rewritten ([`vision.md`](./vision.md)). One-line reason per item; the original text follows unchanged.*
+
+- `TEST-COV-001`: Coverage-% target; superseded by TEST-001 (hermetic tests that can fail).
+- `TEST-COV-003`: Coverage-% target; superseded by TEST-001.
+- `TEST-COV-004`: Coverage-% target; superseded by TEST-001.
+- `TEST-COV-005`: Coverage-% target; superseded by TEST-001.
+- `TEST-COV-006`: Coverage-% target; superseded by TEST-001.
+- `LLM-003`: Edge LLM API and rate limiter; in-browser LLM chat is a non-goal (vision 10 Dec 2026).
+- `LLM-004`: Load benchmark for an LLM gateway that does not exist; non-goal.
+- `EPIC-AUTH-ZERO-PII-2FA`: Accounts and 2FA are a non-goal; no feature needs an account. Unwired code is tracked by CLEAN-001.
+- `AUTH-004`: Cloud bookmark sync needs accounts (non-goal); local bookmarks are UX-309.
+- `RAM-GEO-001`: Geospatial trail explorer for a book that has 21 sample verses; no user need before the book exists.
+- `RAM-DIA-001`: "Diamond science extraction" presents scripture as empirical fact; non-goal. Knowledge views from cited verses are KG-001.
+- `BHAG-DIA-001`: "Embryology and cosmic cycles" extraction; non-goal (see RAM-DIA-001).
+- `BHAG-LAB-001`: New lab for a book with 13 sample verses; labs are capped and reviewed first (LAB-008).
+- `MAHA-LAB-001`: Duplicates the existing Akshauhini lab (components/lab/akshauhini-calc.tsx).
+- `MAHA-GRAPH-001`: Genealogy graph for a book with 19 sample verses; revisit after the book passes the gate.
+- `MAHA-DIA-001`: "Eclipses and statecraft" extraction; non-goal (see RAM-DIA-001).
+- `VEDA-DIA-001`: "Hymn physics" extraction; non-goal (see RAM-DIA-001).
+- `DAR-DIA-001`: "Epistemology and quantum consciousness" extraction; non-goal (see RAM-DIA-001).
+- `AYUR-LAB-001`: Prakriti diagnostic simulator gives health-like advice from scripture; non-goal.
+- `OCI-001`: Self-hosted Oracle Cloud; non-goal until load needs it (Vercel Hobby limits not reached).
+- `OCI-002`: Self-hosted PostgreSQL + pgvector; non-goal (see OCI-001).
+
+### `TEST-COV-001` [P0-CRITICAL] Unit Test Coverage: `components/shloka/study-client.tsx` (8 pts)
+- **Description**: Expand branch and interaction unit test coverage for the primary reading canvas from current baseline to >=95%, covering scholar switching, commentary tabs, audio player controls, font scaling, translation toggle, and ADR-008 empirical knowledge token badges.
+- **Sub-tasks**:
+  - [ ] Auditing for implementation
+  - [ ] Bug hunter for finding out more bugs
+  - [ ] 0 linting errors
+  - [ ] 0 build errors
+  - [ ] 95+% unit test coverage
+  - [ ] Clean up
+  - [ ] Update documentation
+  - [ ] Update backlog
+  - [ ] Update release notes
+
+### `TEST-COV-003` [P1-HIGH] Unit Test Coverage: Multi-Scholar Philosophical Synthesis Route (5 pts)
+- **Description**: Expand API unit and integration tests for `app/api/synthesize/route.ts` from 56.8% to >=95%, covering streaming response chunks, scholar persona prompt construction, fallback models, rate limit errors, and invalid payload handling.
+- **Sub-tasks**:
+  - [ ] Auditing for implementation
+  - [ ] Bug hunter for finding out more bugs
+  - [ ] 0 linting errors
+  - [ ] 0 build errors
+  - [ ] 95+% unit test coverage
+  - [ ] Clean up
+  - [ ] Update documentation
+  - [ ] Update backlog
+  - [ ] Update release notes
+
+### `TEST-COV-004` [P1-HIGH] Unit Test Coverage: Server Lake SQLite Edge Provider (5 pts)
+- **Description**: Expand edge/node SQLite database query tests in `lib/server-lake.ts` from 50.9% to >=95%, validating error handling for uninitialized databases, parameterized SQL injection safety, composite verse queries, and knowledge token retrievals.
+- **Sub-tasks**:
+  - [ ] Auditing for implementation
+  - [ ] Bug hunter for finding out more bugs
+  - [ ] 0 linting errors
+  - [ ] 0 build errors
+  - [ ] 95+% unit test coverage
+  - [ ] Clean up
+  - [ ] Update documentation
+  - [ ] Update backlog
+  - [ ] Update release notes
+
+### `TEST-COV-005` [P1-HIGH] Unit Test Coverage: Search Client & Multi-Scripture Filtering (5 pts)
+- **Description**: Authored comprehensive UI tests for `components/search/search-client.tsx` testing debounced keyword input, multi-scripture faceted filters, language selectors, pagination, empty state recovery, and deep-link routing.
+- **Sub-tasks**:
+  - [ ] Auditing for implementation
+  - [ ] Bug hunter for finding out more bugs
+  - [ ] 0 linting errors
+  - [ ] 0 build errors
+  - [ ] 95+% unit test coverage
+  - [ ] Clean up
+  - [ ] Update documentation
+  - [ ] Update backlog
+  - [ ] Update release notes
+
+### `TEST-COV-006` [P1-HIGH] Unit Test Coverage: Native Vedic Format (NVF 1.3) Parser Helpers (5 pts)
+- **Description**: Expand test suites for `lib/nvf.ts` from 4.5% to >=95%, verifying schema validation, author normalization, linguistic layer extraction, IAST transliteration verification, and malformed shard repair.
+- **Sub-tasks**:
+  - [ ] Auditing for implementation
+  - [ ] Bug hunter for finding out more bugs
+  - [ ] 0 linting errors
+  - [ ] 0 build errors
+  - [ ] 95+% unit test coverage
+  - [ ] Clean up
+  - [ ] Update documentation
+  - [ ] Update backlog
+  - [ ] Update release notes
+
+#### `LLM-003` [P1-HIGH] Decoupled Edge API & Token-Bucket Rate Limiter (8 pts)
+- **Description**: Host Ollama/vLLM on an Oracle Cloud Always-Free ARM instance (24GB RAM) with Redis/in-memory token-bucket concurrency queue for low-spec devices lacking WebGPU hardware, capping compute utilization safely.
+- **Lead Tradition**: Sovereign Infrastructure
+- **Sub-tasks**:
+  - [ ] Auditing for implementation
+  - [ ] Bug hunter for finding out more bugs
+  - [ ] 0 linting errors
+  - [ ] 0 build errors
+  - [ ] 95+% unit test coverage
+  - [ ] Clean up
+  - [ ] Update documentation
+  - [ ] Update backlog
+  - [ ] Update release notes
+
+#### `LLM-004` [P1-HIGH] Concurrency & Load Benchmark Suite (5 pts)
+- **Description**: Formulate load tests simulating 100+ concurrent queries against the edge gateway to verify p95 latency < 1.5s and validate circuit breaker protection against server OOM crashes.
+- **Lead Tradition**: Systems Reliability Engineering
+- **Sub-tasks**:
+  - [ ] Auditing for implementation
+  - [ ] Bug hunter for finding out more bugs
+  - [ ] 0 linting errors
+  - [ ] 0 build errors
+  - [ ] 95+% unit test coverage
+  - [ ] Clean up
+  - [ ] Update documentation
+  - [ ] Update backlog
+  - [ ] Update release notes
+
+### 🛡️ EPIC-AUTH-ZERO-PII-2FA [P0-CRITICAL / ACTIVE]
+*Zero-PII Social OAuth Authentication Gateway, RFC 6238 TOTP Two-Factor Security, and Encrypted Cloud Sync.*
+
+#### `AUTH-004` [P1-HIGH] User Profile & Encrypted Cloud Bookmark Sync (`components/auth/user-sync-drawer.tsx`) (8 pts)
+- **Description**: Build user drawer allowing seamless synchronization of bookmarks, highlights, reading progress, and scholar preferences to encrypted database storage, with one-click instantaneous account deletion (GDPR/CCPA "Right to be Forgotten").
+- **Sub-tasks**:
+  - [ ] Auditing for implementation
+  - [ ] Bug hunter for finding out more bugs
+  - [ ] 0 linting errors
+  - [ ] 0 build errors
+  - [ ] 95+% unit test coverage
+  - [ ] Clean up
+  - [ ] Update documentation
+  - [ ] Update backlog
+  - [ ] Update release notes
+
+#### `RAM-GEO-001` [P1-HIGH] Interactive Ayodhya-to-Lanka Sacred Trail Geospatial Explorer (`/ramayana/trail`) (13 pts)
+- **Description**: Build an interactive GIS map plotting Sri Rama's journey: Ayodhya $\to$ Shringaverapura $\to$ Prayagraj $\to$ Chitrakuta $\to$ Dandakaranya $\to$ Panchavati $\to$ Kishkindha $\to$ Rameshwaram $\to$ Lanka. Overlay archaeological GPS coordinates, river crossings, botanical references, and direct verse citations.
+- **Lead Tradition**: Sacred Geography & Archaeo-Historical Topography
+- **Sub-tasks**:
+  - [ ] Auditing for implementation
+  - [ ] Bug hunter for finding out more bugs
+  - [ ] 0 linting errors
+  - [ ] 0 build errors
+  - [ ] 95+% unit test coverage
+  - [ ] Clean up
+  - [ ] Update documentation
+  - [ ] Update backlog
+  - [ ] Update release notes
+
+#### `RAM-DIA-001` [P1-HIGH] Diamond Science Extraction: Ramayana Archaeoastronomy & Botany (8 pts)
+- **Description**: Extract 20+ empirical knowledge tokens from Bala and Ayodhya Kandas covering planetary configurations (e.g. Sri Rama's birth chart in Chaitra Shukla Navami, 5 exalted planets), ancient metallurgy (Ayas, Suvarna), and Dandakaranya medicinal flora.
+- **Lead Tradition**: Archaeoastronomy & Ethnobotany
+- **Sub-tasks**:
+  - [ ] Auditing for implementation
+  - [ ] Bug hunter for finding out more bugs
+  - [ ] 0 linting errors
+  - [ ] 0 build errors
+  - [ ] 95+% unit test coverage
+  - [ ] Clean up
+  - [ ] Update documentation
+  - [ ] Update backlog
+  - [ ] Update release notes
+
+#### `BHAG-DIA-001` [P1-HIGH] Diamond Science Extraction: Embryology & Cosmic Cycles (8 pts)
+- **Description**: Extract 15+ empirical knowledge tokens from Bhagavatam Canto 3 on human embryology (garbha-avstha month-by-month fetal development) and universal time calculations (Truti to Mahayuga and Kalpa).
+- **Lead Tradition**: Ancient Embryology & Chronometry
+- **Sub-tasks**:
+  - [ ] Auditing for implementation
+  - [ ] Bug hunter for finding out more bugs
+  - [ ] 0 linting errors
+  - [ ] 0 build errors
+  - [ ] 95+% unit test coverage
+  - [ ] Clean up
+  - [ ] Update documentation
+  - [ ] Update backlog
+  - [ ] Update release notes
+
+#### `BHAG-LAB-001` [P1-HIGH] Navadha Bhakti & Sankhya Cosmology Visual Studio (13 pts)
+- **Description**: Build an interactive studio exploring the 9 limbs of devotion (*Shravanam, Kirtanam, Smaranam, Pada-sevanam, Archanam, Vandanam, Dasyam, Sakhyam, Atma-nivedanam*) and Kapila's 24 Tattva cosmological evolution tree from Prakriti to gross elements.
+- **Lead Tradition**: Gaudiya & Bhagavata Darshana
+- **Sub-tasks**:
+  - [ ] Auditing for implementation
+  - [ ] Bug hunter for finding out more bugs
+  - [ ] 0 linting errors
+  - [ ] 0 build errors
+  - [ ] 95+% unit test coverage
+  - [ ] Clean up
+  - [ ] Update documentation
+  - [ ] Update backlog
+  - [ ] Update release notes
+
+#### `MAHA-LAB-001` [P1-HIGH] Kurukshetra Akshauhini & Vyuha Tactical Formation Lab (13 pts)
+- **Description**: Build an interactive mathematical and tactical simulation visualizing ancient war formations: Krauncha Vyuha (Heron), Garuda Vyuha (Eagle), Mandala Vyuha (Circular), Padma / Chakra Vyuha (Lotus Wheel), calculating troop densities (1 Akshauhini = 21,870 chariots, 21,870 elephants, 65,610 horses, 109,350 infantry).
+- **Lead Tradition**: Dhanurveda & Ancient Military Science
+- **Sub-tasks**:
+  - [ ] Auditing for implementation
+  - [ ] Bug hunter for finding out more bugs
+  - [ ] 0 linting errors
+  - [ ] 0 build errors
+  - [ ] 95+% unit test coverage
+  - [ ] Clean up
+  - [ ] Update documentation
+  - [ ] Update backlog
+  - [ ] Update release notes
+
+#### `MAHA-GRAPH-001` [P1-HIGH] Cross-Parva Genealogical Graph & Historical Timeline Engine (13 pts)
+- **Description**: Build a dynamic D3/SVG node graph charting the complete Lunar Dynasty (Chandra Vamsha: Yayati $\to$ Puru $\to$ Bharata $\to$ Shantanu $\to$ Pandavas/Kauravas) with kinship relations, curses, boons, and timeline events spanning all 18 Parvas.
+- **Lead Tradition**: Vamshavali & Itihasa Chronology
+- **Sub-tasks**:
+  - [ ] Auditing for implementation
+  - [ ] Bug hunter for finding out more bugs
+  - [ ] 0 linting errors
+  - [ ] 0 build errors
+  - [ ] 95+% unit test coverage
+  - [ ] Clean up
+  - [ ] Update documentation
+  - [ ] Update backlog
+  - [ ] Update release notes
+
+#### `MAHA-DIA-001` [P1-HIGH] Diamond Science Extraction: Kurukshetra Eclipses & Statecraft (8 pts)
+- **Description**: Extract 15+ empirical knowledge tokens from Udyoga and Bhishma Parvas on the 13-day solar-lunar eclipse pair (Trayodashi solar eclipse), comet sightings, and Vidura Niti statecraft / diplomatic principles.
+- **Lead Tradition**: Archaeoastronomy & Rajaniti
+- **Sub-tasks**:
+  - [ ] Auditing for implementation
+  - [ ] Bug hunter for finding out more bugs
+  - [ ] 0 linting errors
+  - [ ] 0 build errors
+  - [ ] 95+% unit test coverage
+  - [ ] Clean up
+  - [ ] Update documentation
+  - [ ] Update backlog
+  - [ ] Update release notes
+
+#### `VEDA-DIA-001` [P1-HIGH] Diamond Science Extraction: Vedic Cosmology & Hymn Physics (8 pts)
+- **Description**: Extract 15+ empirical knowledge tokens from Rigveda Mandala 1 covering solar rays (Sapta Haritah / 7 colors of sunlight), hydrology and evaporation cycle, and atomic vibration in cosmic space.
+- **Lead Tradition**: Vedic Physics & Heliophysics
+- **Sub-tasks**:
+  - [ ] Auditing for implementation
+  - [ ] Bug hunter for finding out more bugs
+  - [ ] 0 linting errors
+  - [ ] 0 build errors
+  - [ ] 95+% unit test coverage
+  - [ ] Clean up
+  - [ ] Update documentation
+  - [ ] Update backlog
+  - [ ] Update release notes
+
+#### `DAR-DIA-001` [P1-HIGH] Diamond Science Extraction: Epistemology & Quantum Consciousness (8 pts)
+- **Description**: Extract 15+ empirical knowledge tokens from Chandogya, Brihadaranyaka, and Brahma Sutras on Vedic epistemology (Pramana theory: Pratyaksha, Anumana, Shabda), non-local consciousness, and subtle energy circulation (Nadis & Pranas).
+- **Lead Tradition**: Epistemology (Pramana Shastra) & Cognitive Neurophilosophy
+- **Sub-tasks**:
+  - [ ] Auditing for implementation
+  - [ ] Bug hunter for finding out more bugs
+  - [ ] 0 linting errors
+  - [ ] 0 build errors
+  - [ ] 95+% unit test coverage
+  - [ ] Clean up
+  - [ ] Update documentation
+  - [ ] Update backlog
+  - [ ] Update release notes
+
+#### `AYUR-LAB-001` [P1-HIGH] Vaidika Vijñāna Empirical Simulator & Prakriti Diagnostic Studio (13 pts)
+- **Description**: Build an interactive scientific workbench featuring: (1) Prakriti Tridosha diagnostic calculator with dietetic recommendations based on Charaka Sutra 5–6; (2) Marma points interactive 3D anatomy viewer based on Sushruta Sharira 6; (3) Surya Siddhanta celestial ephemeris computing planetary positions using classical trigonometric formulas.
+- **Lead Tradition**: Systems Biology, Surgical Anatomy, and Mathematical Astronomy
+- **Sub-tasks**:
+  - [ ] Auditing for implementation
+  - [ ] Bug hunter for finding out more bugs
+  - [ ] 0 linting errors
+  - [ ] 0 build errors
+  - [ ] 95+% unit test coverage
+  - [ ] Clean up
+  - [ ] Update documentation
+  - [ ] Update backlog
+  - [ ] Update release notes
+
+### `OCI-001` [P1-HIGH] Oracle Cloud Always-Free ARM Sovereign Metal Provisioning (8 pts)
+- **Description**: Provision and harden 4-core Ampere Altra ARM compute instance with 24GB RAM and 200GB NVMe storage under Oracle Cloud Always Free tier, configuring UFW, fail2ban, Docker, and reverse proxy with automated SSL.
+- **Sub-tasks**:
+  - [ ] Auditing for implementation
+  - [ ] Bug hunter for finding out more bugs
+  - [ ] 0 linting errors
+  - [ ] 0 build errors
+  - [ ] 95+% unit test coverage
+  - [ ] Clean up
+  - [ ] Update documentation
+  - [ ] Update backlog
+  - [ ] Update release notes
+
+### `OCI-002` [P1-HIGH] Dockerized PostgreSQL + pgvector Sovereign Deployment (8 pts)
+- **Description**: Deploy production PostgreSQL 17 with `pgvector` extension inside Docker on ARM instance, creating normalized tables for all 291k+ verses, multi-lingual commentary layers, and 768-dim embeddings with HNSW indexing.
+- **Sub-tasks**:
+  - [ ] Auditing for implementation
+  - [ ] Bug hunter for finding out more bugs
+  - [ ] 0 linting errors
+  - [ ] 0 build errors
+  - [ ] 95+% unit test coverage
+  - [ ] Clean up
+  - [ ] Update documentation
+  - [ ] Update backlog
+  - [ ] Update release notes
+
+---
+
 ## Superseded plan (replaced by `docs/roadmap.md`)
 
 *The overarching architectural and literary roadmap to fulfill Vishwa-Vani's vision: digitizing, normalizing, and preserving 18 canonical scriptures (~291,000+ verses) across 4 classical languages (Sanskrit, English, Hindi, Marathi) with zero hallucinations and authentic multi-scholar commentary.*

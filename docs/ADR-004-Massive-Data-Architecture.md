@@ -1,5 +1,7 @@
 # ADR-004: Root Cause Analysis & Data Architecture Strategy
 
+> **Status (10 Dec 2026): deferred.** The shipped database is 89 MB, not multi-gigabyte, and the vision now puts depth of a small core corpus before scale. The live questions are `PERF-001` and `SEC-017a` in [`backlog.md`](./backlog.md).
+
 ## 1. The True Problem Statement
 We are experiencing cascading deployment failures (GitHub 100MB limit rejections and Vercel 50MB Lambda size limits). 
 

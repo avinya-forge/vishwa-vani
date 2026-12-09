@@ -1,6 +1,6 @@
 # 📖 Vishwa-Vani: Backlog
 
-One register of every open item, ranked. **Roadmap:** [`docs/roadmap.md`](./roadmap.md) (releases R0–R4). **Archive:** [`docs/backlog-archive.md`](./backlog-archive.md) (189 templated scripture epics and the superseded 12-month plan, moved unchanged on 9 Dec 2026).
+One register of every open item, ranked. Milestones M1 (MVP), M2 (v1.0) and M3 (Vision) were added on 10 Dec 2026; see [Milestones](#milestones-10-dec-2026) and the scorecard in [`docs/roadmap.md`](./roadmap.md). **Roadmap:** [`docs/roadmap.md`](./roadmap.md) (releases R0–R4). **Archive:** [`docs/backlog-archive.md`](./backlog-archive.md) (189 templated scripture epics and the superseded 12-month plan, moved unchanged on 9 Dec 2026).
 
 **How to use it**
 - Work top to bottom: everything in R0 before R1, and so on. No P2/P3 feature work while any P0 is open.
@@ -9,10 +9,29 @@ One register of every open item, ranked. **Roadmap:** [`docs/roadmap.md`](./road
 - A new item gets a row here first, with a "Done when" in its detail section. IDs are permanent (code comments cite them, e.g. `BUG-066`).
 - Regenerate the table after editing details: `python3 -I vv_register.py .` (script in `nyaya-pramanas/plans` → `avinya-forge/vishwa-vani/scripts/`).
 
-## Register (9 Dec 2026, 96 items)
+## Register (10 Dec 2026)
 
 | ID | Item | Pri | Status | Target | Evidence |
 |---|---|---|---|---|---|
+| `CONT-006` | Templated commentary attributed to real scholars, all books (owner decision first) | P0 | Needs owner decision | M1 (R0 Stabilise) | `data/3-gold/**`; 4,883 of 6,305 layers |
+| `REL-001` | Merge and deploy the fix branches; production = `main` | P0 | Not started | M1 (R0 Stabilise) | 4 unmerged fix branches; live `/essence/bhagavad-gita` 404 |
+| `CONT-007` | Gita word-meanings are filler | P0 | Not started | M1 (R0 Stabilise) | 656 of 700 `meaning` fields |
+| `CONT-008` | Provenance (edition, translator, licence) for every verse and layer | P1 | Not started | M1 (R1 Trust) | no source field in `lib/schema.ts` or shards |
+| `SCOPE-001` | Label excerpt books in the library and header counts | P1 | Not started | M1 (R1 Trust) | `app/library/page.tsx`, `components/ui/shloka-counter.tsx` |
+| `DOC-002` | Make README, release notes and PROJECT_STATUS match the code | P1 | Not started | M1 (R1 Trust) | `docs/release-notes.md` "Reality check" |
+| `DOC-003` | Owner confirms the rewritten vision (10 Dec 2026) | P1 | Not started | M1 (R1 Trust) | `docs/vision.md` |
+| `TEST-001` | Hermetic tests that can fail (replaces TEST-COV-001…006) | P2 | Not started | M1 (R1 Trust) | BUG-002, BUG-088; `expect(true)` assertions |
+| `SEARCH-001` | Full-text search with diacritic folding; remove the mock worker | P2 | Not started | M2 | `lib/semantic-search.worker.ts`, `app/api/lake/route.ts` |
+| `PERF-001` | Stop serving the 89 MB database from `public/` | P1 | Not started | M2 | `public/vedic-lake.db` |
+| `LANG-001` | Sourced Hindi and Marathi verse translations | P1 | Not started | M2 | `translation` is English only in all shards |
+| `LAB-008` | Review every lab for accuracy and sources; keep about 15 | P2 | Not started | M2 | `lib/vedic-labs-registry.ts` |
+| `CORE-001` | Complete principal Upanishads and Brahma Sutras through the gate | P2 | Not started | M2 | Katha 12 of ~119; Brahma Sutras 20 of ~555 |
+| `UX-308` | Suggest-edit modal only saves to localStorage | P2 | Not started | M2 | `components/shloka/suggest-edit-modal.tsx:27` |
+| `UX-309` | Bookmarks list page for local bookmarks | P3 | Not started | M2 | `components/shloka/reading-progress.tsx` |
+| `AI-001` | Gemini synthesis: label, cite and throttle, or remove | P2 | Not started | M2 | `app/api/synthesize/route.ts` |
+| `CLEAN-001` | Remove or flag-gate code that only tests import | P3 | Not started | M3 | `lib/auth/*`, `lib/audio/voice-host.ts`, `lib/ramayana-synopsis.ts`, `lib/semantic-search.worker.ts` |
+| `KG-001` | Knowledge tokens carry the verse and edition they come from | P3 | Not started | M3 | `data/knowledge_tokens.json`, `lib/vedic-science.ts` |
+| `BOOK-NEXT` | Next book through the gate (owner picks) | P3 | Not started | M3 | R4 rule "one book in flight" |
 | `SEC-017` | Lock operator endpoints | P0 | Fix ready: branch `fix/prod-stabilise-2026-12-09` | R0 Stabilise | see NOW details below |
 | `SEC-017a` | Subscriber data lives in a public file | P0 | Not started | R0 Stabilise | see NOW details below |
 | `BUG-089` | Newsletter signups probably do not persist in production | P0 | Not started | R0 Stabilise | see NOW details below |
@@ -39,58 +58,40 @@ One register of every open item, ranked. **Roadmap:** [`docs/roadmap.md`](./road
 | `CONT-004` | Orphan and mis-numbered shards: garuda 1-2.json, bhagavata canto-* placeholders, chapterless shards, Gita manifest 701 (duplicate copies removed on `fix/prod-stabilise-2026-12-09`) | P2 | Not started | R2 Depth | audit 9 Dec 2026 |
 | `DOC-001` | One version number: README badge v1.3.0, package.json 1.1.0, release notes 1.9.0 | P3 | Not started | R1 Trust | `README.md`, `package.json` |
 | `BUG-001` | Content-integrity audit pipeline is dead: `scripts/audit_gold.js`, `audit_multilang.js`,… | P1 | Not started (folded into CONT-002) | R1 Trust | `scripts/audit_gold.js` missing; `audit_multilang.js` missing; `audit_standards.js` missing |
-| `TEST-COV-001` | Unit Test Coverage: `components/shloka/study-client.tsx` | P2 (was P0) | Not started | R1 Trust | `components/shloka/study-client.tsx` exists |
-| `TEST-COV-003` | Unit Test Coverage: Multi-Scholar Philosophical Synthesis Route | P2 (was P1) | Not started | R1 Trust |  |
-| `TEST-COV-004` | Unit Test Coverage: Server Lake SQLite Edge Provider | P2 (was P1) | Not started | R1 Trust |  |
-| `TEST-COV-005` | Unit Test Coverage: Search Client & Multi-Scripture Filtering | P2 (was P1) | Not started | R1 Trust |  |
-| `TEST-COV-006` | Unit Test Coverage: Native Vedic Format (NVF 1.3) Parser Helpers | P2 (was P1) | Not started | R1 Trust |  |
 | `EPIC-LOCAL-LLM-CHAT-SEARCH` | Epic: local llm chat search | P2 (was P0) | Not started | R3 Experience |  |
 | `LLM-001` | WebGPU In-Browser Inference Engine | P2 (was P0) | Not started | R3 Experience |  |
 | `LLM-002` | Vedic Saṁvāda Conversational UI | P2 (was P1) | Not started | R3 Experience |  |
-| `LLM-003` | Decoupled Edge API & Token-Bucket Rate Limiter | P2 (was P1) | Not started | R3 Experience |  |
-| `LLM-004` | Concurrency & Load Benchmark Suite | P2 (was P1) | Not started | R3 Experience |  |
 | `EPIC-VEDIC-LABS-STUDIO-REFACTOR` | Epic: vedic labs studio refactor | P2 (was P1) | Not started | R3 Experience |  |
 | `LAB-004` | Scripture Companion Extraction for 25 Canonical Scriptures | P2 (was P1) | Not started | R3 Experience |  |
 | `LAB-006` | Vedic Labs Category Grouping & Performance Lazy-Loading | P2 | Not started | R3 Experience |  |
 | `EPIC-SPEED-READER-TATTVA-SAMGRAHA` | Epic: speed reader tattva samgraha | P2 (was P1) | Not started | R3 Experience |  |
 | `SPEED-004` | Offline Distillation CLI Pipeline | P2 (was P1) | Not started | R3 Experience | `scripts/distill_tattva_samgraha.py` missing |
-| `EPIC-AUTH-ZERO-PII-2FA` | Epic: auth zero pii 2fa | P2 (was P0) | Not started | R3 Experience |  |
-| `AUTH-004` | User Profile & Encrypted Cloud Bookmark Sync | P2 (was P1) | Not started | R3 Experience | `components/auth/user-sync-drawer.tsx` missing |
 | `EPIC-BEDTIME-PODCAST-AND-VOICE-SAMVADA` | Epic: bedtime podcast and voice samvada | P2 (was P0) | Not started | R3 Experience |  |
 | `POD-001` | Chapter-Level Bedtime Scripture Podcast Narration Engine | P2 (was P0) | Done? (verify) | R3 Experience | `lib/audio/podcast-engine.ts` exists |
 | `POD-002` | Hierarchical Dual-Context RAG Voice Companion Host | P2 (was P0) | Done? (verify) | R3 Experience | `lib/audio/voice-host.ts` exists |
 | `POD-003` | Zero-PII Seeker Topical Interest & Theme Affinity Tracker | P2 (was P1) | Done? (verify) | R3 Experience | `lib/analytics/interest-tracker.ts` exists |
-| `POD-004` | Chapter Bedtime Audio Player UI & Sleep Timer | P2 (was P0) | Not started | R3 Experience | `components/audio/bedtime-player.tsx` exists |
+| `POD-004` | Chapter Bedtime Audio Player UI & Sleep Timer | P2 (was P0) | Done? (verify) | R3 Experience | `components/audio/bedtime-player.tsx` exists |
 | `POD-005` | Background Audio & PWA MediaSession Lock-Screen Controls | P2 (was P1) | Not started | R3 Experience | `lib/audio/media-session.ts` missing |
 | `POD-006` | Edge / Neural Indic-TTS & Pre-Rendered Audio Pipeline | P2 (was P1) | Not started | R3 Experience | `scripts/generate_podcast_audio.py` missing |
 | `RAM-EXP-001` | Valmiki Ramayana: Bala Kanda Verse Ingestion (~2,250 Verses) | P2 (was P0) | Not started | R4 Expansion |  |
 | `RAM-EXP-002` | Valmiki Ramayana: Ayodhya Kanda Verse Ingestion (~6,250 Verses) | P2 (was P0) | Not started | R4 Expansion |  |
-| `RAM-GEO-001` | Interactive Ayodhya-to-Lanka Sacred Trail Geospatial Explorer | P2 (was P1) | Not started | R4 Expansion |  |
 | `RAM-CONC-001` | Baroda Oriental Institute vs. Gita Press Concordance Resolver | P2 (was P1) | Not started | R4 Expansion |  |
-| `RAM-DIA-001` | Diamond Science Extraction: Ramayana Archaeoastronomy & Botany | P2 (was P1) | Not started | R4 Expansion |  |
 | `RAM-BOOK-002` | Kamba Ramayanam (Iramavataram) Autonomous Onboarding (Kamban, Tamil) | P2 (was P1) | Not started | R4 Expansion |  |
 | `RAM-BOOK-003` | Adhyatma Ramayana Autonomous Onboarding (Brahmanda Purana, Advaita) | P2 (was P1) | Not started | R4 Expansion |  |
 | `RAM-BOOK-004` | Bhavartha Ramayana Autonomous Onboarding (Sant Eknath, Marathi) | P2 (was P1) | Not started | R4 Expansion |  |
 | `BHAG-EXP-001` | Srimad Bhagavatam: Cantos 1 & 2 Ingestion (~1,200 Verses) | P2 (was P0) | Not started | R4 Expansion |  |
 | `BHAG-EXP-002` | Srimad Bhagavatam: Cantos 3 & 4 Ingestion (~2,000 Verses) | P2 (was P0) | Not started | R4 Expansion |  |
-| `BHAG-LAB-001` | Navadha Bhakti & Sankhya Cosmology Visual Studio | P2 (was P1) | Not started | R4 Expansion |  |
 | `TURSO-SHARD-001` | Turso LibSQL Edge Database Sharding & Cost Scaling | P1 | Not started | R2 Depth |  |
-| `BHAG-DIA-001` | Diamond Science Extraction: Embryology & Cosmic Cycles | P2 (was P1) | Not started | R4 Expansion |  |
 | `MAHA-EXP-001` | Mahabharata: Virata & Udyoga Parvas Ingestion (~6,500 Verses) | P2 (was P0) | Not started | R4 Expansion |  |
 | `MAHA-EXP-002` | Mahabharata: Bhishma Parva Complete Ingestion (~7,500 Verses) | P2 (was P0) | Not started | R4 Expansion |  |
-| `MAHA-LAB-001` | Kurukshetra Akshauhini & Vyuha Tactical Formation Lab | P2 (was P1) | Not started | R4 Expansion |  |
-| `MAHA-GRAPH-001` | Cross-Parva Genealogical Graph & Historical Timeline Engine | P2 (was P1) | Not started | R4 Expansion |  |
-| `MAHA-DIA-001` | Diamond Science Extraction: Kurukshetra Eclipses & Statecraft | P2 (was P1) | Not started | R4 Expansion |  |
 | `VEDA-RIG-001` | Rigveda Samhita: Mandala 1 Complete Ingestion (~2,006 Mantras) | P2 (was P0) | Not started | R4 Expansion |  |
 | `VEDA-SAMA-001` | Samaveda Samhita: Complete Ingestion (~1,875 Mantras) | P2 (was P0) | Not started | R4 Expansion |  |
 | `VEDA-SVARA-001` | Unicode Vedic Accent Mark (Svara) Typography & Parser | P2 (was P1) | Not started | R4 Expansion |  |
 | `VEDA-LAB-001` | Interactive Vedic Chanting Trainer & Metronome Studio | P2 (was P1) | Not started | R4 Expansion |  |
-| `VEDA-DIA-001` | Diamond Science Extraction: Vedic Cosmology & Hymn Physics | P2 (was P1) | Not started | R4 Expansion |  |
 | `UPA-CHAN-001` | Chandogya Upanishad Complete Ingestion (~628 Mantras) | P2 (was P0) | Not started | R4 Expansion |  |
 | `UPA-BRIH-001` | Brihadaranyaka Upanishad Complete Ingestion (~435 Mantras) | P2 (was P0) | Not started | R4 Expansion |  |
 | `DAR-BRAH-001` | Badarayana's Brahma Sutras: All 555 Sutras with Trilateral Bhashya | P2 (was P0) | Not started | R4 Expansion |  |
 | `AI-VEC-001` | Cross-Scripture 768-Dimensional Local Semantic Vector Search | P2 (was P1) | Not started | R4 Expansion |  |
-| `DAR-DIA-001` | Diamond Science Extraction: Epistemology & Quantum Consciousness | P2 (was P1) | Not started | R4 Expansion |  |
 | `DHARMA-MANU-001` | Manusmriti: All 12 Adhyayas Complete Ingestion (~2,694 Shlokas) | P2 (was P0) | Not started | R4 Expansion |  |
 | `BHAKTI-MANAS-001` | Goswami Tulsidas's Ramcharitmanas Complete Ingestion (~2,600 Verses) | P2 (was P0) | Not started | R4 Expansion |  |
 | `BHAKTI-TUKA-001` | Sant Tukaram Maharaj's Abhanga Gatha Ingestion (~4,500 Abhangas) | P2 (was P0) | Not started | R4 Expansion |  |
@@ -98,17 +99,51 @@ One register of every open item, ranked. **Roadmap:** [`docs/roadmap.md`](./road
 | `AYUR-CHAR-001` | Charaka Samhita: Sutra Sthana Ingestion (30 Chapters / ~1,200 Shlokas) | P2 (was P0) | Not started | R4 Expansion |  |
 | `AYUR-SUSH-001` | Sushruta Samhita: Sutra & Sharira Sthanas Ingestion (~1,000 Shlokas) | P2 (was P0) | Not started | R4 Expansion |  |
 | `JYOT-SURYA-001` | Surya Siddhanta: All 14 Adhyayas Complete Ingestion (~500 Shlokas) | P2 (was P0) | Not started | R4 Expansion |  |
-| `AYUR-LAB-001` | Vaidika Vijñāna Empirical Simulator & Prakriti Diagnostic Studio | P2 (was P1) | Not started | R4 Expansion |  |
 | `SPIKE-RAMAYANA-CRITICAL-ED` | Baroda Oriental Institute vs. Gita Press Textual Concordance | P2 (was P1) | Not started | R2 Depth |  |
 | `SPIKE-TURSO-SHARDING` | Turso LibSQL Edge Database Sharding & Multi-Region Free Tier Scaling | P1 | Not started | R2 Depth |  |
 | `SPIKE-VEDIC-SVARAS` | Unicode Vedic Accent Mark Rendering & Mobile Font Compatibility | P2 (was P1) | Not started | R2 Depth |  |
 | `SPIKE-WEB-LLM-QUANT` | In-Browser WebLLM 4-bit Quantization Memory Footprint Benchmark | P3 (was P2) | Not started | R3 Experience |  |
 | `SPIKE-METRICAL-TTS` | Metrical Sanskrit Speech Synthesis Prosody Modeling | P3 (was P2) | Not started | R3 Experience |  |
-| `OCI-001` | Oracle Cloud Always-Free ARM Sovereign Metal Provisioning | P3 (was P1) | Not started | Later |  |
-| `OCI-002` | Dockerized PostgreSQL + pgvector Sovereign Deployment | P3 (was P1) | Not started | Later |  |
 | `PWA-001` | Full Offline Progressive Web App (PWA) with SQLite WASM | P2 (was P1) | Not started | R3 Experience |  |
 | `TTS-001` | Multilingual Metrical Sanskrit Text-to-Speech Engine | P3 (was P2) | Not started | Later |  |
 | `COMM-001` | Distributed Scholar Peer Review & Community Annotation Framework | P3 (was P2) | Not started | Later |  |
+
+## Milestones (10 Dec 2026)
+*Added after the vision alignment of 10 Dec 2026 ([vision](./vision.md), [roadmap scorecard](./roadmap.md)). Each register item belongs to one milestone. Work M1 before M2. The R0–R4 targets stay; this is the mapping. Items removed on 10 Dec 2026 are in [`backlog-archive.md`](./backlog-archive.md#removed-10-dec-2026-vision-alignment).*
+
+### M1 MVP: the four core books are correct, sourced and safe to read
+Items, in order: `CONT-006`, `REL-001`, `SEC-017`, `SEC-017a`, `BUG-089`, `SEC-018`, `OPS-001`, `CONT-001`, `CONT-005`, `CONT-007`, `CONT-002`, `BUG-002`, `CONT-008`, `SCOPE-001`, `CONT-003`, `CONT-004`, `BUG-086`, `BUG-087`, `BUG-088`, `BUG-090`, `LAB-007`, `UX-307`, `SEC-019`, `SEC-020`, `UX-304`, `UX-305`, `UX-306`, `OPS-002`, `BUG-001`, `DOC-001`, `DOC-002`, `DOC-003`, `TEST-001`, `SEC-021`.
+
+- [ ] **`CONT-006` Templated commentary attributed to real scholars, all books.** **Owner decision first (not taken):** hide every layer that fails the check below on the live site now, before replacements exist? Recommended: yes. Measured on `data/3-gold` at commit `de542e8` (also checked on `main`: same result). *Method A (corpus):* take every commentary layer of every verse (6,305 layers, verses de-duplicated by `id`); key each layer by author + language + its first 50 characters with digits and dots replaced by `#`; a layer is "templated" when 5 or more layers share its key. Result: **4,883 of 6,305 layers (77%)** in bhagavad-gita (3,754), yoga-sutras (590), vishnu-purana (150 + 150 without `text_slug`), yajurveda (142), kena-upanishad (49), bhagavata-purana (36), garuda-purana (12). *Method B (one author, full text):* `adi-shankara` layers in `bhagavad-gita`: **656 layers per language (en, hi, mr), 3 distinct full texts per language** (246, 218 and 192 repeats in English). Across all books the `adi-shankara` layers are en 702 / 49 distinct, hi 698 / 45, mr 675 / 22; the difference is the 46 real layers in brahma-sutras, isha-upanishad, samaveda and stotras. Other examples: `vyasa` and `vivekananda` in yoga-sutras (195 each), `sri-aurobindo` and `max_muller` in kena-upanishad (34 each; 29 layers read "Translation text from public domain source for Ken…"), `mahidhara` and `uvvata` in yajurveda. `sant-dnyaneshwar` Gita layers wrap the English translation in a Marathi template (656 per language); `CONT-005` covers the 220 of them that hold BBT text. **Done when:** the owner has decided; no displayed layer fails Method A unless it is on a reviewed allow-list of real refrains; 0 layers contain "Translation text from public domain source"; `CONT-002` runs both checks in CI.
+- [ ] **`REL-001` Merge and deploy the fix branches.** `fix/sec-lock-admin-endpoints`, `fix/sec-next-16.4.5`, `fix/ui-labs-books-audit` and `fix/prod-stabilise-2026-12-09` hold the fixes for SEC-017, SEC-018, BUG-002 and BUG-087, plus the lab, commentary-loader and IAST fixes. Production runs none of them. **Done when:** each is merged through a PR; the CI/CD workflow has run with `deploy_to_vercel=true`; `/api/newsletter/export`, `/api/engine/onboard` and `/admin` return 404 and `/essence/bhagavad-gita` returns 200 on www.
+- [ ] **`CONT-007` Gita word-meanings are filler.** 656 of 700 `meaning` fields in `data/3-gold/bhagavad-gita` read "<word> — the spiritual principle or aspect; …" (substring count at `de542e8`). **Done when:** 0 `meaning` fields contain "the spiritual principle or aspect"; each field is sourced word by word (with `CONT-008` provenance) or empty, and the UI hides an empty section.
+- [ ] **`CONT-008` Provenance for every verse and layer.** Add `source: {edition, translator, year, licence, url}` to verses and layers in the NVF schema; show it under each translation and commentary. **Done when:** every served verse and layer of the four MVP books has provenance, and the gate fails a GOLD book without it.
+- [ ] **`SCOPE-001` Label excerpt books.** 29 of 33 books serve 2–60 verses but are shown as complete, and the header counts them. This brings the user-facing part of `CONT-003` into M1. **Done when:** library cards and book pages show "Excerpt: N of about M verses" for any book below 100% of its chosen edition, and the header counter says "verses available" or counts complete books only.
+- [ ] **`DOC-002` Docs match the code.** **Done when:** README describes keyword search (not AI semantic search) and excerpt books; every row in the release-notes "Reality check (10 Dec 2026)" table is closed or still true; `docs/PROJECT_STATUS.md` is generated from served verses divided by edition size.
+- [ ] **`DOC-003` Owner confirms the rewritten vision.** **Done when:** the owner accepts or edits `docs/vision.md` (MVP corpus, non-goals) and the roadmap's open questions are answered.
+- [ ] **`TEST-001` Hermetic tests that can fail.** Replaces TEST-COV-001…006 (archived). **Done when:** `npm test` leaves `git status` clean; there are no `expect(true)` assertions; each test fails when the code it covers is removed.
+
+### M2 v1.0: a complete core corpus with the study features working on it
+Items: `CORE-001` (folds `UPA-CHAN-001`, `UPA-BRIH-001`, `DAR-BRAH-001`), `SEARCH-001`, `LANG-001`, `PERF-001`, `LAB-008`, `EPIC-VEDIC-LABS-STUDIO-REFACTOR`, `LAB-004`, `LAB-006`, `EPIC-SPEED-READER-TATTVA-SAMGRAHA`, `SPEED-004`, `AI-001`, `UX-308`, `UX-309`, `EPIC-BEDTIME-PODCAST-AND-VOICE-SAMVADA`, `POD-001`, `POD-003`, `POD-004`, `PWA-001`, `SPIKE-VEDIC-SVARAS`, `SPIKE-TURSO-SHARDING` and `TURSO-SHARD-001` (only if `SEC-017a` chooses Turso).
+
+- [ ] **`CORE-001` Complete the core corpus.** Katha 12 of about 119 verses, Mundaka 7 of 64, Prashna 7 of 67, Mandukya 2 of 12, Brahma Sutras 20 of about 555. **Done when:** the 11 principal Upanishads and the Brahma Sutras pass the gate at 100% of their chosen edition, with `CONT-008` provenance.
+- [ ] **`SEARCH-001` Full-text search.** `lib/semantic-search.worker.ts` returns hard-coded results and nothing imports it; search uses SQL `LIKE` (`app/api/lake/route.ts`). **Done when:** search uses SQLite FTS5 with IAST and Devanagari normalisation; "karmanye" finds Gita 2.47; a test covers it; the mock worker is removed.
+- [ ] **`LANG-001` Hindi and Marathi verse translations.** **Done when:** the four MVP books have sourced hi and mr translations, or the UI says the language is not available; the verse page shows the translation for the selected locale.
+- [ ] **`PERF-001` Database not served from `public/`.** `public/vedic-lake.db` is 89 MB and downloadable. **Done when:** `/vedic-lake.db` returns 404 on production; the reader still works (server-side reads or per-book shards under 5 MB); the subscriber table is gone (with `SEC-017a`).
+- [ ] **`LAB-008` Lab review.** Factual errors were found on 9 Dec 2026 (Akshauhini comparisons, Gita 8.17), and `verse-guna-analyzer` paraphrases BBT text. **Done when:** each kept lab cites its verses, has a test and has passed a fact check; about 15 labs remain; `LAB-007` is closed.
+- [ ] **`AI-001` Gemini synthesis.** `app/api/synthesize/route.ts` calls a paid model with an in-memory rate limit. **Done when:** output is labelled "AI summary, may be wrong", lists the verse ids used, and is limited by shared storage (`SEC-019`); or the route is removed.
+- [ ] **`UX-308` Suggest-edit is a stub.** `components/shloka/suggest-edit-modal.tsx` saves edits to localStorage only. **Done when:** a submission creates a GitHub issue through the `BUG-086` path, or the button is removed.
+- [ ] **`UX-309` Bookmarks list.** `components/shloka/reading-progress.tsx` stores bookmarks in localStorage, but no page lists them. **Done when:** a page lists bookmarks with links and a test covers add, list and remove.
+
+### M3 Vision: depth and new ways to read
+Items: `BOOK-NEXT`, `AI-VEC-001` (after `SEARCH-001`), `KG-001`, `CLEAN-001`, `POD-002`, `POD-005`, `POD-006`, `EPIC-LOCAL-LLM-CHAT-SEARCH`, `LLM-001`, `LLM-002`, `SPIKE-WEB-LLM-QUANT` (all three only if the owner reverses the "no LLM chat" non-goal), `SPIKE-RAMAYANA-CRITICAL-ED`, `RAM-EXP-001`, `RAM-EXP-002`, `RAM-CONC-001`, `RAM-BOOK-002`, `RAM-BOOK-003`, `RAM-BOOK-004`, `BHAG-EXP-001`, `BHAG-EXP-002`, `MAHA-EXP-001`, `MAHA-EXP-002`, `VEDA-RIG-001`, `VEDA-SAMA-001`, `VEDA-SVARA-001`, `DHARMA-MANU-001`, `BHAKTI-MANAS-001`, `BHAKTI-TUKA-001`, `AYUR-CHAR-001`, `AYUR-SUSH-001`, `JYOT-SURYA-001`. Book items run one at a time through `BOOK-NEXT`.
+
+- [ ] **`BOOK-NEXT` Next book through the gate.** The owner picks one (for example Ramayana, Bhagavata or Dasbodh). **Done when:** that book is at 100% of its chosen edition with provenance and passes the gate before it is listed.
+- [ ] **`KG-001` Knowledge tokens with sources.** **Done when:** every token in `data/knowledge_tokens.json` names the verse and edition it comes from, and tokens without a source are not shown on `/knowledge`.
+- [ ] **`CLEAN-001` Code that only tests import.** `lib/auth/gateway.ts`, `lib/auth/totp.ts`, `lib/flags.ts` (auth flags), `lib/audio/voice-host.ts`, `lib/ramayana-synopsis.ts`, `lib/semantic-search.worker.ts`. **Done when:** each module is imported by app code, or is removed, or sits behind a documented flag with its own backlog item.
+
+### Later / ideas
+`TTS-001`, `COMM-001` (after `UX-308`), `SPIKE-METRICAL-TTS`, `VEDA-LAB-001`, `BHAKTI-LAB-001`.
 
 # Item details
 ## 🎯 NOW: Curated Priority List (9 Dec 2026)
@@ -121,9 +156,9 @@ One register of every open item, ranked. **Roadmap:** [`docs/roadmap.md`](./road
 - [ ] **`BUG-089` Newsletter signups probably do not persist in production.** `/api/health` reports `mode: local-sqlite`, so `addSubscriber` writes to the bundled DB on Vercel's read-only, per-instance filesystem. **Done when:** a signup on a preview deploy is still readable after a redeploy (fixed together with SEC-017a's storage move).
 - [ ] **`SEC-018` Upgrade Next.js 16.3.8 → ≥ 16.4.5.** osv-scanner lists 9 advisories: two are unauthenticated RCE fixed in 16.4.1 (GHSA-2464-fhr4-w9xw in the Image Optimization API, CVSS 9.5, and `/_next/image` answers 200 in production; GHSA-673q-mjm6-r5xr, 9.5), plus GHSA-p3m5-59mp-jv5r (DoS, 16.4.1) and six fixed in 16.4.5 (SVG bypass, cookie exposure, cache disclosure). Also bump `handlebars` → 4.7.10 (9.8), `undici`, `ws`, `sharp` (`npm audit fix`). Bump `zod` → 4.6.6 in the same PR. **Done when:** `osv-scanner scan source -r .` shows no critical advisories in runtime dependencies.
 - [ ] **`OPS-001` Bare domain serves the wrong TLS certificate.** `https://vishwa-vani.co.uk` presents a certificate for `www.vishwa-vani.co.uk` only, so browsers show a security warning. `sitemap.xml`, `robots.txt`, `og:url` and `NEXT_PUBLIC_SITE_URL` all point at the bare domain. **Done when:** the bare domain is added in Vercel (certificate issued) with a 308 redirect to `www`, or the canonical URL changes to `www`; `curl https://vishwa-vani.co.uk/` succeeds without `-k`.
-- [ ] **`CONT-001` Bhagavad Gita translations do not match their verses.** In `data/3-gold/bhagavad-gita`, 654 of 700 verses (93%) share 53 translation strings. One sentence ("Therefore, at all times remember Me and fight…") is attached to 105 verses. Live: 1.9 shows that sentence; 13.1 is Arjuna's question but shows "The Blessed Lord said: Renunciation of action…" (5.2). This breaks the vision's "zero hallucinations" promise. **Done when:** every misaligned translation is replaced from a verified public-domain source, or hidden behind a "translation pending" label, and there are 0 duplicate translations across different verses.
+- [ ] **`CONT-001` Bhagavad Gita translations do not match their verses.** In `data/3-gold/bhagavad-gita`, 654 of 700 verses (93%) share 53 translation strings. One sentence ("Therefore, at all times remember Me and fight…") is attached to 105 verses. Live: 1.9 shows that sentence; 13.1 is Arjuna's question but shows "The Blessed Lord said: Renunciation of action…" (5.2). This breaks the vision's "zero hallucinations" promise. **Done when:** every misaligned translation is replaced from a verified public-domain source, or hidden behind a "translation pending" label, and there are 0 duplicate translations across different verses. **Rewritten 10 Dec 2026:** also choose sourced Hindi and Marathi editions (or state that they are not offered, see `LANG-001`), and record `CONT-008` provenance for each verse. **Done when (replaces the line above):** each offered language has 700 distinct translations, every verse has provenance, and live 1.9 and 13.1 show the correct text.
 - [ ] **`CONT-005` Copyrighted text, wrongly attributed, in Gita commentaries.** 220 commentary layers labelled Sant Dnyaneshwar across 89 verses (88 hi, 88 mr, 44 en) quote the *Bhagavad-gita As It Is* translation and word glosses ("śrī-bhagavān uvāca — the Supreme Personality of Godhead said; idam — this"); the `verse-guna-analyzer` lab paraphrases the same translation. **Done when:** these layers are removed or replaced with public-domain or own text, and a CI check rejects the phrases. Evidence: `plans/avinya-forge/vishwa-vani/2026-12-09-ui-labs-books-audit.md`.
-- [ ] **`CONT-002` Make the GOLD gate catch content errors, and run it in CI.** `npm run audit:engine` reports "33/33 meet Gold" despite CONT-001. Add checks for duplicate translations, speaker mismatch, placeholder text, empty `original`, and shard count vs manifest. Current hits: 12 placeholder texts (bhagavata-purana 1.1), 2 empty originals (garuda-purana, chapter `None`), 5 count mismatches (bhagavad-gita 700 vs 701, bhagavata-purana 19 vs 13, garuda-purana 28 vs 20, dasbodh 40 vs 20 and skanda-purana 14 vs 7, both from duplicate shards). Point the dead `audit:*` scripts at the engine (closes **BUG-001**). **Done when:** CI fails on any of these checks.
+- [ ] **`CONT-002` Make the GOLD gate catch content errors, and run it in CI.** `npm run audit:engine` reports "33/33 meet Gold" despite CONT-001. Add checks for duplicate translations, speaker mismatch, placeholder text, empty `original`, and shard count vs manifest. Current hits: 12 placeholder texts (bhagavata-purana 1.1), 2 empty originals (garuda-purana, chapter `None`), 5 count mismatches (bhagavad-gita 700 vs 701, bhagavata-purana 19 vs 13, garuda-purana 28 vs 20, dasbodh 40 vs 20 and skanda-purana 14 vs 7, both from duplicate shards). Point the dead `audit:*` scripts at the engine (closes **BUG-001**). **Done when:** CI fails on any of these checks. **Rewritten 10 Dec 2026:** also fail on templated layers (`CONT-006`), filler word-meanings (`CONT-007`) and missing provenance (`CONT-008`), using the methods written in those items. **Done when (replaces the line above):** a CI job runs the gate on every PR and fails on any hit, and `audit:engine` no longer reports 33/33.
 
 ### P1: broken features and test hygiene (next sprint)
 
@@ -175,71 +210,6 @@ No test *failures*. The `console.error` output visible in `__tests__/lib-server-
 ## 🛑 TIER 0: CRITICAL QUALITY GATES & DEFECT REMEDIATION [P0-CRITICAL / ACTIVE]
 *Highest priority engineering hygiene: eliminate test coverage gaps across UI components and API routes, optimize responsive layouts, and verify zero regressions across all 65 test suites.*
 
-### `TEST-COV-001` [P0-CRITICAL] Unit Test Coverage: `components/shloka/study-client.tsx` (8 pts)
-- **Description**: Expand branch and interaction unit test coverage for the primary reading canvas from current baseline to >=95%, covering scholar switching, commentary tabs, audio player controls, font scaling, translation toggle, and ADR-008 empirical knowledge token badges.
-- **Sub-tasks**:
-  - [ ] Auditing for implementation
-  - [ ] Bug hunter for finding out more bugs
-  - [ ] 0 linting errors
-  - [ ] 0 build errors
-  - [ ] 95+% unit test coverage
-  - [ ] Clean up
-  - [ ] Update documentation
-  - [ ] Update backlog
-  - [ ] Update release notes
-
-### `TEST-COV-003` [P1-HIGH] Unit Test Coverage: Multi-Scholar Philosophical Synthesis Route (5 pts)
-- **Description**: Expand API unit and integration tests for `app/api/synthesize/route.ts` from 56.8% to >=95%, covering streaming response chunks, scholar persona prompt construction, fallback models, rate limit errors, and invalid payload handling.
-- **Sub-tasks**:
-  - [ ] Auditing for implementation
-  - [ ] Bug hunter for finding out more bugs
-  - [ ] 0 linting errors
-  - [ ] 0 build errors
-  - [ ] 95+% unit test coverage
-  - [ ] Clean up
-  - [ ] Update documentation
-  - [ ] Update backlog
-  - [ ] Update release notes
-
-### `TEST-COV-004` [P1-HIGH] Unit Test Coverage: Server Lake SQLite Edge Provider (5 pts)
-- **Description**: Expand edge/node SQLite database query tests in `lib/server-lake.ts` from 50.9% to >=95%, validating error handling for uninitialized databases, parameterized SQL injection safety, composite verse queries, and knowledge token retrievals.
-- **Sub-tasks**:
-  - [ ] Auditing for implementation
-  - [ ] Bug hunter for finding out more bugs
-  - [ ] 0 linting errors
-  - [ ] 0 build errors
-  - [ ] 95+% unit test coverage
-  - [ ] Clean up
-  - [ ] Update documentation
-  - [ ] Update backlog
-  - [ ] Update release notes
-
-### `TEST-COV-005` [P1-HIGH] Unit Test Coverage: Search Client & Multi-Scripture Filtering (5 pts)
-- **Description**: Authored comprehensive UI tests for `components/search/search-client.tsx` testing debounced keyword input, multi-scripture faceted filters, language selectors, pagination, empty state recovery, and deep-link routing.
-- **Sub-tasks**:
-  - [ ] Auditing for implementation
-  - [ ] Bug hunter for finding out more bugs
-  - [ ] 0 linting errors
-  - [ ] 0 build errors
-  - [ ] 95+% unit test coverage
-  - [ ] Clean up
-  - [ ] Update documentation
-  - [ ] Update backlog
-  - [ ] Update release notes
-
-### `TEST-COV-006` [P1-HIGH] Unit Test Coverage: Native Vedic Format (NVF 1.3) Parser Helpers (5 pts)
-- **Description**: Expand test suites for `lib/nvf.ts` from 4.5% to >=95%, verifying schema validation, author normalization, linguistic layer extraction, IAST transliteration verification, and malformed shard repair.
-- **Sub-tasks**:
-  - [ ] Auditing for implementation
-  - [ ] Bug hunter for finding out more bugs
-  - [ ] 0 linting errors
-  - [ ] 0 build errors
-  - [ ] 95+% unit test coverage
-  - [ ] Clean up
-  - [ ] Update documentation
-  - [ ] Update backlog
-  - [ ] Update release notes
-
 ---
 
 ## 🚀 TIER 1: ACTIVE SPRINT EPICS (MONTH 1 / SPRINTS 1–2 / DAYS 1–30)
@@ -265,34 +235,6 @@ No test *failures*. The `console.error` output visible in `__tests__/lib-server-
 #### `LLM-002` [P1-HIGH] Vedic Saṁvāda Conversational UI (`/search`) (8 pts)
 - **Description**: Redesign `/search` from a static keyword filter into an interactive philosophical dialogue workbench with stream rendering, contextual question suggestions, and verified scriptural citations (`[BG 2.47]`, `[Katha 1.2.1]`, `[Isha 1]`) that link directly to the shloka study canvas.
 - **Lead Tradition**: Classical Samvada Tradition (Krishna-Arjuna, Nachiketa-Yama, Yajnavalkya-Maitreyi)
-- **Sub-tasks**:
-  - [ ] Auditing for implementation
-  - [ ] Bug hunter for finding out more bugs
-  - [ ] 0 linting errors
-  - [ ] 0 build errors
-  - [ ] 95+% unit test coverage
-  - [ ] Clean up
-  - [ ] Update documentation
-  - [ ] Update backlog
-  - [ ] Update release notes
-
-#### `LLM-003` [P1-HIGH] Decoupled Edge API & Token-Bucket Rate Limiter (8 pts)
-- **Description**: Host Ollama/vLLM on an Oracle Cloud Always-Free ARM instance (24GB RAM) with Redis/in-memory token-bucket concurrency queue for low-spec devices lacking WebGPU hardware, capping compute utilization safely.
-- **Lead Tradition**: Sovereign Infrastructure
-- **Sub-tasks**:
-  - [ ] Auditing for implementation
-  - [ ] Bug hunter for finding out more bugs
-  - [ ] 0 linting errors
-  - [ ] 0 build errors
-  - [ ] 95+% unit test coverage
-  - [ ] Clean up
-  - [ ] Update documentation
-  - [ ] Update backlog
-  - [ ] Update release notes
-
-#### `LLM-004` [P1-HIGH] Concurrency & Load Benchmark Suite (5 pts)
-- **Description**: Formulate load tests simulating 100+ concurrent queries against the edge gateway to verify p95 latency < 1.5s and validate circuit breaker protection against server OOM crashes.
-- **Lead Tradition**: Systems Reliability Engineering
 - **Sub-tasks**:
   - [ ] Auditing for implementation
   - [ ] Bug hunter for finding out more bugs
@@ -345,24 +287,6 @@ No test *failures*. The `console.error` output visible in `__tests__/lib-server-
 #### `SPEED-004` [P1-HIGH] Offline Distillation CLI Pipeline (`scripts/distill_tattva_samgraha.py`) (8 pts)
 - **Description**: Implement `scripts/distill_tattva_samgraha.py` to automatically draft Tattva Saṁgraha JSON from raw Silver/Gold NVF shards using local LLM, extracting core crisis context, 8–12 pinnacle signposts, philosophical conclusions, and word-count-based reading duration with mandatory schema audit.
 - **Lead Tradition**: Tattva Samgraha Literary Exegesis
-- **Sub-tasks**:
-  - [ ] Auditing for implementation
-  - [ ] Bug hunter for finding out more bugs
-  - [ ] 0 linting errors
-  - [ ] 0 build errors
-  - [ ] 95+% unit test coverage
-  - [ ] Clean up
-  - [ ] Update documentation
-  - [ ] Update backlog
-  - [ ] Update release notes
-
----
-
-### 🛡️ EPIC-AUTH-ZERO-PII-2FA [P0-CRITICAL / ACTIVE]
-*Zero-PII Social OAuth Authentication Gateway, RFC 6238 TOTP Two-Factor Security, and Encrypted Cloud Sync.*
-
-#### `AUTH-004` [P1-HIGH] User Profile & Encrypted Cloud Bookmark Sync (`components/auth/user-sync-drawer.tsx`) (8 pts)
-- **Description**: Build user drawer allowing seamless synchronization of bookmarks, highlights, reading progress, and scholar preferences to encrypted database storage, with one-click instantaneous account deletion (GDPR/CCPA "Right to be Forgotten").
 - **Sub-tasks**:
   - [ ] Auditing for implementation
   - [ ] Bug hunter for finding out more bugs
@@ -494,37 +418,9 @@ No test *failures*. The `console.error` output visible in `__tests__/lib-server-
   - [ ] Update backlog
   - [ ] Update release notes
 
-#### `RAM-GEO-001` [P1-HIGH] Interactive Ayodhya-to-Lanka Sacred Trail Geospatial Explorer (`/ramayana/trail`) (13 pts)
-- **Description**: Build an interactive GIS map plotting Sri Rama's journey: Ayodhya $\to$ Shringaverapura $\to$ Prayagraj $\to$ Chitrakuta $\to$ Dandakaranya $\to$ Panchavati $\to$ Kishkindha $\to$ Rameshwaram $\to$ Lanka. Overlay archaeological GPS coordinates, river crossings, botanical references, and direct verse citations.
-- **Lead Tradition**: Sacred Geography & Archaeo-Historical Topography
-- **Sub-tasks**:
-  - [ ] Auditing for implementation
-  - [ ] Bug hunter for finding out more bugs
-  - [ ] 0 linting errors
-  - [ ] 0 build errors
-  - [ ] 95+% unit test coverage
-  - [ ] Clean up
-  - [ ] Update documentation
-  - [ ] Update backlog
-  - [ ] Update release notes
-
 #### `RAM-CONC-001` [P1-HIGH] Baroda Oriental Institute vs. Gita Press Concordance Resolver (8 pts)
 - **Description**: Resolve text variant numbering and Sarga offsets between the Baroda Critical Edition (BCE) and Gita Press / Nirnaya Sagar editions to eliminate verse offset bugs in cross-referencing and search citations.
 - **Lead Tradition**: Textual Criticism & Indological Philology
-- **Sub-tasks**:
-  - [ ] Auditing for implementation
-  - [ ] Bug hunter for finding out more bugs
-  - [ ] 0 linting errors
-  - [ ] 0 build errors
-  - [ ] 95+% unit test coverage
-  - [ ] Clean up
-  - [ ] Update documentation
-  - [ ] Update backlog
-  - [ ] Update release notes
-
-#### `RAM-DIA-001` [P1-HIGH] Diamond Science Extraction: Ramayana Archaeoastronomy & Botany (8 pts)
-- **Description**: Extract 20+ empirical knowledge tokens from Bala and Ayodhya Kandas covering planetary configurations (e.g. Sri Rama's birth chart in Chaitra Shukla Navami, 5 exalted planets), ancient metallurgy (Ayas, Suvarna), and Dandakaranya medicinal flora.
-- **Lead Tradition**: Archaeoastronomy & Ethnobotany
 - **Sub-tasks**:
   - [ ] Auditing for implementation
   - [ ] Bug hunter for finding out more bugs
@@ -611,37 +507,9 @@ No test *failures*. The `console.error` output visible in `__tests__/lib-server-
   - [ ] Update backlog
   - [ ] Update release notes
 
-#### `BHAG-LAB-001` [P1-HIGH] Navadha Bhakti & Sankhya Cosmology Visual Studio (13 pts)
-- **Description**: Build an interactive studio exploring the 9 limbs of devotion (*Shravanam, Kirtanam, Smaranam, Pada-sevanam, Archanam, Vandanam, Dasyam, Sakhyam, Atma-nivedanam*) and Kapila's 24 Tattva cosmological evolution tree from Prakriti to gross elements.
-- **Lead Tradition**: Gaudiya & Bhagavata Darshana
-- **Sub-tasks**:
-  - [ ] Auditing for implementation
-  - [ ] Bug hunter for finding out more bugs
-  - [ ] 0 linting errors
-  - [ ] 0 build errors
-  - [ ] 95+% unit test coverage
-  - [ ] Clean up
-  - [ ] Update documentation
-  - [ ] Update backlog
-  - [ ] Update release notes
-
 #### `TURSO-SHARD-001` [P1-HIGH] Turso LibSQL Edge Database Sharding & Cost Scaling (13 pts)
 - **Description**: Implement database partitioning strategy splitting 291k+ verses across multi-tenant Turso / LibSQL edge instances by scripture category (`itihas`, `purana`, `veda`, `upanishad`) with transparent client-side query routing, connection pooling, and automated failover.
 - **Lead Tradition**: Cloud Architecture & Distributed Systems
-- **Sub-tasks**:
-  - [ ] Auditing for implementation
-  - [ ] Bug hunter for finding out more bugs
-  - [ ] 0 linting errors
-  - [ ] 0 build errors
-  - [ ] 95+% unit test coverage
-  - [ ] Clean up
-  - [ ] Update documentation
-  - [ ] Update backlog
-  - [ ] Update release notes
-
-#### `BHAG-DIA-001` [P1-HIGH] Diamond Science Extraction: Embryology & Cosmic Cycles (8 pts)
-- **Description**: Extract 15+ empirical knowledge tokens from Bhagavatam Canto 3 on human embryology (garbha-avstha month-by-month fetal development) and universal time calculations (Truti to Mahayuga and Kalpa).
-- **Lead Tradition**: Ancient Embryology & Chronometry
 - **Sub-tasks**:
   - [ ] Auditing for implementation
   - [ ] Bug hunter for finding out more bugs
@@ -675,48 +543,6 @@ No test *failures*. The `console.error` output visible in `__tests__/lib-server-
 #### `MAHA-EXP-002` [P0-CRITICAL] Mahabharata: Bhishma Parva Complete Ingestion (~7,500 Verses) (21 pts)
 - **Description**: Ingest complete Bhishma Parva (Jambu-khanda Vinirmana geography, the full 10-day battle under Bhishma's generalship, and battlefield context surrounding the Bhagavad Gita) into NVF 1.3 shards with cross-references linking to the existing 700 Gita verses.
 - **Lead Tradition**: BORI Critical Edition, Mahamahopadhyaya Haridas Siddhantabagish, Gita Press
-- **Sub-tasks**:
-  - [ ] Auditing for implementation
-  - [ ] Bug hunter for finding out more bugs
-  - [ ] 0 linting errors
-  - [ ] 0 build errors
-  - [ ] 95+% unit test coverage
-  - [ ] Clean up
-  - [ ] Update documentation
-  - [ ] Update backlog
-  - [ ] Update release notes
-
-#### `MAHA-LAB-001` [P1-HIGH] Kurukshetra Akshauhini & Vyuha Tactical Formation Lab (13 pts)
-- **Description**: Build an interactive mathematical and tactical simulation visualizing ancient war formations: Krauncha Vyuha (Heron), Garuda Vyuha (Eagle), Mandala Vyuha (Circular), Padma / Chakra Vyuha (Lotus Wheel), calculating troop densities (1 Akshauhini = 21,870 chariots, 21,870 elephants, 65,610 horses, 109,350 infantry).
-- **Lead Tradition**: Dhanurveda & Ancient Military Science
-- **Sub-tasks**:
-  - [ ] Auditing for implementation
-  - [ ] Bug hunter for finding out more bugs
-  - [ ] 0 linting errors
-  - [ ] 0 build errors
-  - [ ] 95+% unit test coverage
-  - [ ] Clean up
-  - [ ] Update documentation
-  - [ ] Update backlog
-  - [ ] Update release notes
-
-#### `MAHA-GRAPH-001` [P1-HIGH] Cross-Parva Genealogical Graph & Historical Timeline Engine (13 pts)
-- **Description**: Build a dynamic D3/SVG node graph charting the complete Lunar Dynasty (Chandra Vamsha: Yayati $\to$ Puru $\to$ Bharata $\to$ Shantanu $\to$ Pandavas/Kauravas) with kinship relations, curses, boons, and timeline events spanning all 18 Parvas.
-- **Lead Tradition**: Vamshavali & Itihasa Chronology
-- **Sub-tasks**:
-  - [ ] Auditing for implementation
-  - [ ] Bug hunter for finding out more bugs
-  - [ ] 0 linting errors
-  - [ ] 0 build errors
-  - [ ] 95+% unit test coverage
-  - [ ] Clean up
-  - [ ] Update documentation
-  - [ ] Update backlog
-  - [ ] Update release notes
-
-#### `MAHA-DIA-001` [P1-HIGH] Diamond Science Extraction: Kurukshetra Eclipses & Statecraft (8 pts)
-- **Description**: Extract 15+ empirical knowledge tokens from Udyoga and Bhishma Parvas on the 13-day solar-lunar eclipse pair (Trayodashi solar eclipse), comet sightings, and Vidura Niti statecraft / diplomatic principles.
-- **Lead Tradition**: Archaeoastronomy & Rajaniti
 - **Sub-tasks**:
   - [ ] Auditing for implementation
   - [ ] Bug hunter for finding out more bugs
@@ -789,20 +615,6 @@ No test *failures*. The `console.error` output visible in `__tests__/lib-server-
   - [ ] Update backlog
   - [ ] Update release notes
 
-#### `VEDA-DIA-001` [P1-HIGH] Diamond Science Extraction: Vedic Cosmology & Hymn Physics (8 pts)
-- **Description**: Extract 15+ empirical knowledge tokens from Rigveda Mandala 1 covering solar rays (Sapta Haritah / 7 colors of sunlight), hydrology and evaporation cycle, and atomic vibration in cosmic space.
-- **Lead Tradition**: Vedic Physics & Heliophysics
-- **Sub-tasks**:
-  - [ ] Auditing for implementation
-  - [ ] Bug hunter for finding out more bugs
-  - [ ] 0 linting errors
-  - [ ] 0 build errors
-  - [ ] 95+% unit test coverage
-  - [ ] Clean up
-  - [ ] Update documentation
-  - [ ] Update backlog
-  - [ ] Update release notes
-
 ---
 
 ### 🧘 MONTH 6 (SPRINTS 11–12 / DAYS 151–180): MUKHYA UPANISHADS & COMPARATIVE DARSHANA
@@ -853,20 +665,6 @@ No test *failures*. The `console.error` output visible in `__tests__/lib-server-
 #### `AI-VEC-001` [P1-HIGH] Cross-Scripture 768-Dimensional Local Semantic Vector Search (13 pts)
 - **Description**: Generate 768-dimensional sentence transformer embeddings (`@xenova/transformers` / local ONNX runtime) across all completed Gold scriptures, enabling semantic concept retrieval (e.g. searching "surrender and grace" finds Gita 18.66, Katha 1.2.23, and Bhagavatam 1.2.11 simultaneously).
 - **Lead Tradition**: Neural Retrieval & Semantic Search
-- **Sub-tasks**:
-  - [ ] Auditing for implementation
-  - [ ] Bug hunter for finding out more bugs
-  - [ ] 0 linting errors
-  - [ ] 0 build errors
-  - [ ] 95+% unit test coverage
-  - [ ] Clean up
-  - [ ] Update documentation
-  - [ ] Update backlog
-  - [ ] Update release notes
-
-#### `DAR-DIA-001` [P1-HIGH] Diamond Science Extraction: Epistemology & Quantum Consciousness (8 pts)
-- **Description**: Extract 15+ empirical knowledge tokens from Chandogya, Brihadaranyaka, and Brahma Sutras on Vedic epistemology (Pramana theory: Pratyaksha, Anumana, Shabda), non-local consciousness, and subtle energy circulation (Nadis & Pranas).
-- **Lead Tradition**: Epistemology (Pramana Shastra) & Cognitive Neurophilosophy
 - **Sub-tasks**:
   - [ ] Auditing for implementation
   - [ ] Bug hunter for finding out more bugs
@@ -986,20 +784,6 @@ No test *failures*. The `console.error` output visible in `__tests__/lib-server-
   - [ ] Update backlog
   - [ ] Update release notes
 
-#### `AYUR-LAB-001` [P1-HIGH] Vaidika Vijñāna Empirical Simulator & Prakriti Diagnostic Studio (13 pts)
-- **Description**: Build an interactive scientific workbench featuring: (1) Prakriti Tridosha diagnostic calculator with dietetic recommendations based on Charaka Sutra 5–6; (2) Marma points interactive 3D anatomy viewer based on Sushruta Sharira 6; (3) Surya Siddhanta celestial ephemeris computing planetary positions using classical trigonometric formulas.
-- **Lead Tradition**: Systems Biology, Surgical Anatomy, and Mathematical Astronomy
-- **Sub-tasks**:
-  - [ ] Auditing for implementation
-  - [ ] Bug hunter for finding out more bugs
-  - [ ] 0 linting errors
-  - [ ] 0 build errors
-  - [ ] 95+% unit test coverage
-  - [ ] Clean up
-  - [ ] Update documentation
-  - [ ] Update backlog
-  - [ ] Update release notes
-
 ---
 
 ## 🔬 TIER 3: DEDICATED RESEARCH SPIKES (`EPIC-RESEARCH-SPIKES`)
@@ -1075,32 +859,6 @@ No test *failures*. The `console.error` output visible in `__tests__/lib-server-
 ## 🏛️ TIER 4: LONG-TERM SOVEREIGN INFRASTRUCTURE (MONTHS 9–12+)
 *Perpetual digital sovereignty, zero vendor lock-in, client-side offline PWA, and dedicated hardware hosting.*
 
-### `OCI-001` [P1-HIGH] Oracle Cloud Always-Free ARM Sovereign Metal Provisioning (8 pts)
-- **Description**: Provision and harden 4-core Ampere Altra ARM compute instance with 24GB RAM and 200GB NVMe storage under Oracle Cloud Always Free tier, configuring UFW, fail2ban, Docker, and reverse proxy with automated SSL.
-- **Sub-tasks**:
-  - [ ] Auditing for implementation
-  - [ ] Bug hunter for finding out more bugs
-  - [ ] 0 linting errors
-  - [ ] 0 build errors
-  - [ ] 95+% unit test coverage
-  - [ ] Clean up
-  - [ ] Update documentation
-  - [ ] Update backlog
-  - [ ] Update release notes
-
-### `OCI-002` [P1-HIGH] Dockerized PostgreSQL + pgvector Sovereign Deployment (8 pts)
-- **Description**: Deploy production PostgreSQL 17 with `pgvector` extension inside Docker on ARM instance, creating normalized tables for all 291k+ verses, multi-lingual commentary layers, and 768-dim embeddings with HNSW indexing.
-- **Sub-tasks**:
-  - [ ] Auditing for implementation
-  - [ ] Bug hunter for finding out more bugs
-  - [ ] 0 linting errors
-  - [ ] 0 build errors
-  - [ ] 95+% unit test coverage
-  - [ ] Clean up
-  - [ ] Update documentation
-  - [ ] Update backlog
-  - [ ] Update release notes
-
 ### `PWA-001` [P1-HIGH] Full Offline Progressive Web App (PWA) with SQLite WASM (13 pts)
 - **Description**: Transform Vishwa-Vani into a 100% offline-first PWA leveraging WebAssembly SQLite (`@sqlite.org/sqlite-wasm`) and Origin Private File System (OPFS), allowing seekers to download entire canonical scriptures for offline study in remote areas.
 - **Sub-tasks**:
@@ -1139,10 +897,6 @@ No test *failures*. The `console.error` output visible in `__tests__/lib-server-
   - [ ] Update documentation
   - [ ] Update backlog
   - [ ] Update release notes
-
----
-
----
 
 ---
 

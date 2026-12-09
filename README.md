@@ -6,16 +6,18 @@
 
 **Vishwa-Vani** is a high-performance, open-source digital sanctuary for exploring the vast depth of Vedic literature. Built with an unwavering focus on accessibility, clean UI, and performance, it combines ancient wisdom with Next.js 16 (Turbopack), React Server Components, and embedded AI.
 
+> **Status (10 Dec 2026):** Alpha · v1.0 43% · MVP 42% · verdict Focus. See [docs/roadmap.md](docs/roadmap.md).
+
 ---
 
 ## 🚀 Core Capabilities
 
-- **📚 The Universal Library**: 33 books are structured and searchable, covering the Chaturvedas, Upanishads, Itihasas (Gita, Mahabharata), Puranas, Yoga Sutras and Samskaras. Depth varies by book, and some translations are being corrected (see [Status](#-status)).
-- **⚙️ Autonomous Data Engine**: A local data pipeline that systematically ingests, cleanses, and maps multi-author translations into a strict JSON schema and SQLite database.
-- **🧠 AI Semantic Search**: An embedded @xenova/transformers model that intercepts natural language queries and provides accurate philosophical answers with exact scripture citations.
-- **🔬 Vedic Labs & Daily Upliftment**: Interactive experiential modules featuring Chanting Trainers, Cosmic Timelines, and a localized Daily Upliftment widget.
-- **🌐 Multilingual & Multi-Author**: English, Hindi, and Marathi translations mapped intricately to renowned public domain commentaries.
-- **⚡ High-Performance Architecture**: SSR-first routing, Apple Glassmorphism UI aesthetics, strict TypeScript integration, and local SQLite optimizations.
+- **📚 The Library**: 33 books can be read and searched. 4 are complete by verse count (Bhagavad Gita, Yoga Sutras, Isha and Kena Upanishads); the other 29 are excerpts of 2–60 verses. Most Gita translations and most commentary layers are reused or templated text and are being replaced (see [Status](#-status)).
+- **⚙️ Autonomous Data Engine**: A local data pipeline that systematically ingests, cleanses, and maps multi-author translations into a strict JSON schema and SQLite database. Its quality gate does not yet catch content errors such as reused translations (`CONT-002`).
+- **🔎 Search**: Keyword search across all verses (`app/api/lake/route.ts`). Semantic search is not built yet (`SEARCH-001`, `AI-VEC-001` in the [backlog](./docs/backlog.md)). An optional Gemini summary on the verse page needs an API key (`app/api/synthesize/route.ts`).
+- **🔬 Vedic Labs & Daily Verse**: Interactive study tools (`components/lab/`) and a daily verse on the home page. Lab fixes and the retirement of 5 labs are on a branch that is not yet deployed (`REL-001`, `LAB-008`).
+- **🌐 Multilingual**: The interface is in English, Hindi and Marathi (`messages/`). Verse translations are in English only today; Hindi and Marathi appear in commentary layers (`LANG-001`).
+- **⚡ Architecture**: Server-rendered Next.js App Router, strict TypeScript, and a bundled SQLite database (`public/vedic-lake.db`).
 
 ---
 
@@ -54,7 +56,7 @@ Vishwa-Vani maintains a strictly organized, single-source-of-truth documentation
 
 ## 🚦 Status
 
-As of 9 Dec 2026 the site is live, but a production audit found open P0 items: security fixes for operator endpoints and the Next.js version, a TLS certificate gap on the bare domain, and Bhagavad Gita translations that do not match their verses. See the [roadmap](./docs/roadmap.md) for the current state and plan.
+As of 10 Dec 2026 the site is live, but open P0 items remain: security fixes for operator endpoints and the Next.js version (ready on branches, not deployed), a TLS certificate gap on the bare domain, Bhagavad Gita translations that do not match their verses, and commentary layers that repeat templated text under real scholars' names. See the [vision](./docs/vision.md) and the [roadmap](./docs/roadmap.md) for the plan.
 
 ## 🔐 Security
 

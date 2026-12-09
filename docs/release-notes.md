@@ -1,5 +1,25 @@
 # Release Notes
 
+## Reality check (10 Dec 2026)
+*Some entries below claim more than the code does. History is not rewritten; this table records what is true on 10 Dec 2026 (commit `de542e8`) and which backlog item closes each gap. Method and numbers: [`docs/roadmap.md`](./roadmap.md).*
+
+| Claim (where) | What is true | Closed by |
+|---|---|---|
+| 1.9.0: "Exhaustive 20,974-verse deep inspection … 0 placeholders, 0 missing translations" | `data/3-gold` serves 1,359 distinct verses. There are 29 placeholder commentary layers in Kena ("Translation text from public domain source …") and more listed in `CONT-002` | `CONT-002`, `CONT-006` |
+| 1.9.0: "all 33 canonical scriptures, 100% readiness" | 4 books are complete by verse count (Gita, Yoga Sutras, Isha, Kena). 29 are excerpts of 2–60 verses | `CONT-003`, `SCOPE-001` |
+| Gita "GOLD, 100%" | 654 of 700 verses reuse another verse's English translation (53 distinct strings). 656 of 700 word-meanings are filler ("… — the spiritual principle or aspect") | `CONT-001`, `CONT-007` |
+| Multi-scholar commentary | 4,883 of 6,305 commentary layers (77%) repeat a template under a named scholar. Example: the Adi Shankara layer on 656 Gita verses has 3 distinct texts per language | `CONT-006`, `CONT-005`, `CONT-008` |
+| `EPIC-BOOK-SKANDA-PURANA` "COMPLETED & VERIFIED … ~81,000 Shlokas" | 7 verses served | `CONT-003`, `SCOPE-001` |
+| `EPIC-BOOK-DASBODH` "COMPLETED & VERIFIED … 7,751 Ovis" | 20 verses served | `CONT-003`, `SCOPE-001` |
+| `AUTH-001`, `AUTH-002`, `AUTH-003` "COMPLETED" | `lib/flags.ts`, `lib/auth/gateway.ts` and `lib/auth/totp.ts` exist with tests, but no app code imports them. `app/api/auth/[...nextauth]/route.ts` does not exist. Auth is now a non-goal | `CLEAN-001` |
+| `RAM-BOOK-001` (all boxes ticked) | Spec only; no Ramcharitmanas shards in `data/3-gold` | `BHAKTI-MANAS-001` (M3) |
+| `RAM-COMP-001` Comparative Ramayana canvas | `lib/ramayana-synopsis.ts` is imported only by its test. There is no `/ramayana/compare` route | `CLEAN-001` |
+| `EPIC-DIAMOND-TIER-SCIENTIFIC-KNOWLEDGE` "across all completed scriptures" | `lib/vedic-science.ts` and `app/knowledge/page.tsx` work. The facts carry no source edition | `KG-001` (M3) |
+| README "AI Semantic Search … exact scripture citations" | `lib/semantic-search.worker.ts` returns hard-coded mock results and is not imported. Search is SQL `LIKE` in `app/api/lake/route.ts` | `SEARCH-001`, `DOC-002` |
+| Bedtime podcast (`POD-001`) | True: `components/audio/bedtime-player.tsx` (Web Speech) is mounted in `components/shloka/study-client.tsx`. Not checked in production | `POD-004` (verify) |
+| Vedic Labs | Labs on `main` open collapsed and cannot be clicked; 0 of 32 verse→lab links work. Fixed on `fix/ui-labs-books-audit`, not deployed | `REL-001`, `LAB-008` |
+
+
 ## [Upcoming Release]
 
 ### `TEST-COV-002` [P0-CRITICAL] Unit Test Coverage: Layout Navigation Headers & Footers (5 pts) [COMPLETED]
