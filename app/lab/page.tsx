@@ -321,7 +321,7 @@ export const LAB_STUDIO_REGISTRY: LabToolMeta[] = [
     sanskritName: 'दैवी आसुरी सम्पद् मापन',
     category: 'philosophy',
     scripture: 'Bhagavad Gita 16',
-    description: 'Evaluate the 26 Daivi (Divine) versus 6 Asuri (Demonic) dispositions that influence spiritual growth.',
+    description: 'Rate yourself on a selection of the divine (daivi) qualities of Gita 16.1–3 and the demonic (asuri) traits of 16.4.',
     icon: '✨',
     tags: ['daivi', 'asuri', 'virtues', 'character'],
     component: DivineQualitiesAssessment
