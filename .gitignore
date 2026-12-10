@@ -43,10 +43,18 @@ next-env.d.ts
 
 # Vishwa-Vani Specific
 # We ignore bronze/silver data as it's raw/processing and can be large
-/data/1-bronze/
+/data/1-bronze/*
+# PIPE-001: sourced bronze (per-source folders with SOURCE_FILES.txt) and silver records are tracked
+!/data/1-bronze/*/
+/data/1-bronze/*/*
+!/data/1-bronze/*/*/
 /data/2-silver/*
 # Stotras are small curated NVF shards — track them in git
 !/data/2-silver/stotras/
+!/data/2-silver/*/
+/data/2-silver/*/*
+!/data/2-silver/*/sourced/
+!/data/2-silver/stotras/**
 /data/logs/
 /data/tmp/
 
