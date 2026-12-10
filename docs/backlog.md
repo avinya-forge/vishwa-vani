@@ -16,7 +16,7 @@ One register of every open item, ranked. Milestones M1 (MVP), M2 (v1.0) and M3 (
 |---|---|---|---|---|---|
 | `CONT-006` | Templated commentary attributed to real scholars: hide (owner decided 10 Dec 2026) | P0 | In PR (#194) | M1 (R0 Stabilise) | `data/3-gold/**`; 4,883 of 6,305 layers |
 | `REL-001` | Merge and deploy the fix branches; production = `main` | P0 | Not started | M1 (R0 Stabilise) | 4 unmerged fix branches; live `/essence/bhagavad-gita` 404 |
-| `CONT-007` | Gita word-meanings are filler | P0 | Hide half in PR (#194); sourcing open | M1 (R0 Stabilise) | 656 of 700 `meaning` fields |
+| `CONT-007` | Gita word-meanings are filler | P0 | Done in PR (#194): meaning fields cleared in promoted books; no sourced word-meanings yet | M1 (R0 Stabilise) | 656 of 700 `meaning` fields |
 | `PIPE-001` | Sourced-data pipeline: bronze source files, source records, per-shloka silver records, validator, promotion to gold that drops unsourced layers | P0 | In PR (#194) | M1 (R1 Trust) | no sourced records today; folds the tooling half of `ING-001` |
 | `DATA-ISHA-01` | Isha: verify verse text; add Shankara bhashya (Sanskrit), Müller 1879 English, Sitarama Sastri 1898 English bhashya | P0 | Partly done in PR (#194): Müller 18/19, Sastri 19/19; Sanskrit held by `LIC-001` | M1 (R1 Trust) | 19/19 verses; 0 sourced layers |
 | `DATA-GITA-01` | Gita: verify verse text; add Telang 1882 English translation for all 700 verses (data half of `CONT-001`) | P0 | Done in PR (#194): Telang 699/700, speech-level; verse text moved to `DATA-GITA-05` | M1 (R1 Trust) | 700/700 verses; 93% of translations mismatched |
@@ -25,7 +25,7 @@ One register of every open item, ranked. Milestones M1 (MVP), M2 (v1.0) and M3 (
 | `DATA-YS-01` | Yoga Sutras: verify sutra text; add Vyasa bhashya (Sanskrit) and Woods 1914 English (sutras and bhashya) | P0 | Partly done in PR (#194): Woods sutras 195/195; Sanskrit held by `LIC-001`; Woods' Vyasa English not separable in OCR | M1 (R1 Trust) | 195/195 sutras; 0 sourced layers |
 | `DATA-KENA-01` | Kena: complete the verse text (34 of 35); add Shankara bhashya (Sanskrit), Müller 1879 English, Sitarama Sastri 1898 English bhashya | P0 | Partly done in PR (#194): Müller 9, Sastri 8 (khanda 1); rest needs `DATA-KENA-02` | M1 (R1 Trust) | 34/35 verses; 0 sourced layers |
 | `DATA-GITA-05` | Gita: correct the served Sanskrit verse text from a named, reusable edition (586 of 700 match exactly; ch. 1 vv. 20–46 shifted) | P0 | In PR (#194) | M1 (R1 Trust) | report `data/sources/reports/gita-verse-text-sa.md` on branch data/gita-telang-and-text |
-| `DATA-GITA-06` | Gita: a public-domain English translation with per-verse numbering (Telang 1882 is speech-level only) | P1 | In PR (#194) | M1 (R1 Trust) | Telang: 51 records cover 699 verses |
+| `DATA-GITA-06` | Gita: a public-domain English translation with per-verse numbering (Telang 1882 is speech-level only) | P1 | Done in PR (#194): Besant 1922 ed. (1895 translation), 698 records, all 700 ids covered | M1 (R1 Trust) | Telang: 51 records cover 699 verses |
 | `UI-PROV-01` | Show every sourced layer and its provenance (source, edition, page) on the verse page; lift the 2-authors-per-verse cap; add `source`, `review`, `covers` to `types/nvf.ts` | P1 | Not started | M1 (R1 Trust) | `lib/data-service.ts` keeps the first 2 authors |
 | `DATA-KENA-02` | Kena: rebuild the verse set as 35 sequential ids in khanda order (gold has Kh1 whole, then duplicated half-lines; Kh3.2–4.9 missing), then re-run the Müller and Sastri parsers | P0 | In PR (#194) | M1 (R1 Trust) | `data/sources/reports/kena-verse-text-sa.md` (moved to `not-allowed/`) |
 | `LIC-001` | Licence policy for digital editions: GRETIL (CC BY-NC-SA), sanskritdocuments.org and the Gita Supersite (no reuse without permission) hold most Sanskrit commentary e-texts | P0 | Needs owner decision | M1 (R1 Trust) | Sanskrit sources held back on branches `data/gita-sanskrit-commentaries`, `data/yoga-sutras-sources`, `data/isha-sources` |
@@ -55,8 +55,8 @@ One register of every open item, ranked. Milestones M1 (MVP), M2 (v1.0) and M3 (
 | `BUG-089` | Newsletter signups probably do not persist in production | P0 | Not started | R0 Stabilise | see NOW details below |
 | `SEC-018` | Upgrade Next.js 16.3.8 → ≥ 16.4.5 | P0 | Fix ready: branch `fix/prod-stabilise-2026-12-09` | R0 Stabilise | see NOW details below |
 | `OPS-001` | Bare domain serves the wrong TLS certificate | P0 | Not started | R0 Stabilise | see NOW details below |
-| `CONT-001` | Bhagavad Gita translations do not match their verses | P0 | Not started | R0 Stabilise | see NOW details below |
-| `CONT-005` | Copyrighted text, wrongly attributed, in Gita commentaries | P0 | Not started | R0 Stabilise | see NOW details below |
+| `CONT-001` | Bhagavad Gita translations do not match their verses | P0 | Data fixed in PR (#194): Gita promoted; translations are Besant per verse | R0 Stabilise | see NOW details below |
+| `CONT-005` | Copyrighted text, wrongly attributed, in Gita commentaries | P0 | Done in PR (#194): Gita promotion removed all 220 BBT layers | R0 Stabilise | see NOW details below |
 | `CONT-002` | Make the GOLD gate catch content errors, and run it in CI | P0 | Not started | R0 Stabilise | see NOW details below |
 | `BUG-086` | Feedback and commentary ratings never arrive | P1 | Not started | R1 Trust | see NOW details below |
 | `BUG-087` | Every `/essence/<book>` and `/tattvas/<book>` page returns 404 | P1 | Fix ready: branch `fix/prod-stabilise-2026-12-09` | R1 Trust | see NOW details below |
