@@ -1,0 +1,5 @@
+url: https://archive.org/download/bhagavadgitawith00maharich/bhagavadgitawith00maharich_djvu.txt
+retrieved_at: 2026-12-10T16:35:00Z
+sha256: a14ec6e6af60a26d89d17590e4168ef53b75a883b7f76a37378993e56636b348
+bytes: 910147
+file: bhagavadgitawith00maharich_djvu.txt
