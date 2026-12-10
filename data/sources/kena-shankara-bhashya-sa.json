@@ -1,0 +1,26 @@
+{
+ "source_id": "kena-shankara-bhashya-sa",
+ "book": "kena-upanishad",
+ "kind": "commentary",
+ "lang": "sa",
+ "author": "Adi Shankaracharya",
+ "work": "Kenopanishad padabhashya / vakyabhashya",
+ "edition": "NOT INGESTED",
+ "translator_or_editor": null,
+ "year": null,
+ "licence": "not-allowed",
+ "licence_evidence": "Only machine-readable Devanagari source found: sanskritdocuments.org/doc_upanishhat/kenopaniShadshAnkarabhAShya.itx/.html (Sept 2025). Its terms: 'Automated scraping, bulk downloading, database extraction, or ingestion of these formatted files for external websites, applications, or AI models is strictly prohibited without prior written permission.' Other copy under /doc_trial/ is disallowed by robots.txt. Public-domain scan route (archive.org dli.ernet.383397 Dashopanishat Bhashya vol.1, 1913) exists but its Devanagari OCR is unusable (no 'केनेषित' hit).",
+ "urls": [
+  "https://sanskritdocuments.org/doc_upanishhat/kenopaniShadshAnkarabhAShya.html",
+  "https://archive.org/details/dli.ernet.383397"
+ ],
+ "retrieved_at": null,
+ "parser": null,
+ "coverage": {
+  "expected": 35,
+  "records": 0,
+  "gaps": [
+   "all: licence blocks ingestion; owner decision needed"
+  ]
+ }
+}

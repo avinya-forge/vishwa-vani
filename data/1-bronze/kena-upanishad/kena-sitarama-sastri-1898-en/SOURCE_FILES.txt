@@ -1,0 +1,2 @@
+url	retrieved_at	sha256	bytes
+https://archive.org/download/in.ernet.dli.2015.106209/2015.106209.Upanishads-And-Sri-Sankaras-Commentary-Vol1_djvu.txt	2026-12-10T16:27:09Z	b9e9aa37df5fd3d2773c2883b58221a7735b3437f0de272a6f80a6dc2a6ef0dc	213998
