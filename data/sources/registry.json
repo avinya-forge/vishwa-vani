@@ -1,0 +1,200 @@
+{
+  "registry": "SRC-001",
+  "generated_from": "data/sources/*.json",
+  "count": 6,
+  "books": {
+    "bhagavad-gita": [
+      "gita-telang-1882-en"
+    ],
+    "isha-upanishad": [
+      "isha-sitarama-sastri-1898-en",
+      "isha-muller-1879-en"
+    ],
+    "kena-upanishad": [
+      "kena-sitarama-sastri-1898-en",
+      "kena-muller-1879-en"
+    ],
+    "yoga-sutras": [
+      "ys-woods-1914-sutra-en"
+    ]
+  },
+  "sources": [
+    {
+      "source_id": "gita-telang-1882-en",
+      "book": "bhagavad-gita",
+      "kind": "translation",
+      "lang": "en",
+      "author": "Kashinath Trimbak Telang",
+      "work": "The Bhagavadgita (translation)",
+      "edition": "Sacred Books of the East vol. 8, Oxford 1882",
+      "translator_or_editor": "K. T. Telang",
+      "year": 1882,
+      "licence": "public-domain",
+      "licence_evidence": "Published 1882; author died 1893; public domain worldwide. Transcription hosted at sacred-texts.com (archive.sacred-texts.com), robots.txt allows crawling (Disallow only /cgi-bin/ etc.).",
+      "urls": [
+        "https://archive.sacred-texts.com/hin/sbe08/index.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0803.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0804.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0805.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0806.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0807.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0808.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0809.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0810.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0811.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0812.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0813.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0814.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0815.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0816.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0817.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0818.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0819.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0820.htm"
+      ],
+      "parser": "scripts/sources/gita_telang_1882_en.py",
+      "retrieved_at": "2026-12-10T16:26:00Z",
+      "coverage": {
+        "expected": 700,
+        "records": 51,
+        "gold_ids_covered": 699,
+        "gaps": [
+          "bhagavad-gita_13_1-2 (Telang omits Arjuna's opening question, source 13.1)"
+        ]
+      }
+    },
+    {
+      "source_id": "isha-sitarama-sastri-1898-en",
+      "book": "isha-upanishad",
+      "kind": "commentary",
+      "lang": "en",
+      "author": "S. Sitarama Sastri (translator of Sri Sankara's commentary)",
+      "work": "The Upanishads and Sri Sankara's Commentary, Vol. 1: Isa, Kena and Mundaka - Isavasyopanishad (English translation of Shankara's bhashya)",
+      "edition": "Madras: V. C. Seshacharri / G. A. Natesan & Co., 1898 (archive.org in.gov.ignca.5463, OCR djvu.txt, uncorrected)",
+      "translator_or_editor": "S. Sitarama Sastri",
+      "year": 1898,
+      "licence": "public-domain",
+      "licence_evidence": "Published Madras 1898; translator S. Sitarama Sastri, B.A. (d. 1920s or earlier); work first published 1898 in India - public domain worldwide (more than 100 years after publication; archive.org scan from the Indian Government Archaeological Library digitisation).",
+      "urls": [
+        "https://archive.org/download/in.gov.ignca.5463/5463_djvu.txt",
+        "https://archive.org/details/in.gov.ignca.5463"
+      ],
+      "retrieved_at": "2026-12-10T16:27:37Z",
+      "parser": "scripts/sources/isha_sitarama_sastri_1898_en.py",
+      "coverage": {
+        "expected": 19,
+        "records": 19,
+        "gaps": []
+      }
+    },
+    {
+      "source_id": "isha-muller-1879-en",
+      "book": "isha-upanishad",
+      "kind": "translation",
+      "lang": "en",
+      "author": "F. Max Muller",
+      "work": "The Upanishads, Part 1: Vagasaneyi-Samhita-Upanishad (Isa), translation",
+      "edition": "Sacred Books of the East vol. 1, Oxford 1879 (sacred-texts.com transcription)",
+      "translator_or_editor": "F. Max Muller",
+      "year": 1879,
+      "licence": "public-domain",
+      "licence_evidence": "Published 1879; Max Muller died 1900; public domain worldwide. Transcription at sacred-texts.com (page meta: 'Public Domain and Creative Commons'; the site publishes SBE as public-domain e-text).",
+      "urls": [
+        "https://archive.sacred-texts.com/hin/sbe01/sbe01243.htm"
+      ],
+      "retrieved_at": "2026-12-10T16:26:42Z",
+      "parser": "scripts/sources/isha_muller_1879_en.py",
+      "coverage": {
+        "expected": 19,
+        "records": 18,
+        "gaps": [
+          {
+            "verse_id": "isha-upanishad_1_0",
+            "reason": "Muller's translation has no separate rendering of the invocation 'purnam adah ...' / shanti path"
+          }
+        ]
+      }
+    },
+    {
+      "source_id": "kena-sitarama-sastri-1898-en",
+      "book": "kena-upanishad",
+      "kind": "commentary",
+      "lang": "en",
+      "author": "Sri Sankara (English translation of the commentary)",
+      "work": "The Upanishads and Sri Sankara's Commentary, vol. 1 (Isa, Kena, Mundaka): Kenopanishad",
+      "edition": "Madras: V. C. Seshacharri, G. A. Natesan & Co. printers, 1898 (OCR of Digital Library of India scan)",
+      "translator_or_editor": "S. Sitarama Sastri",
+      "year": 1898,
+      "licence": "public-domain",
+      "licence_evidence": "Published 1898 in Madras; archive.org/DLI metadata dc.rights: 'Out_of_copyright'; pre-1929 publication.",
+      "urls": [
+        "https://archive.org/details/in.ernet.dli.2015.106209",
+        "https://archive.org/download/in.ernet.dli.2015.106209/2015.106209.Upanishads-And-Sri-Sankaras-Commentary-Vol1_djvu.txt"
+      ],
+      "retrieved_at": "2026-12-10T16:27:09Z",
+      "parser": "scripts/sources/kena_sitarama_sastri_1898_en.py",
+      "coverage": {
+        "expected": 35,
+        "records": 8,
+        "gaps": [
+          "Records only for Sastri mantras (1)-(8) = Kh1.1-9 (Sastri (3) covers Kh1.3+1.4, record on 1_3 with covers 1_3,1_4)",
+          "Kh2-Kh4 (Sastri (9)-(34); Sastri merges Kh3.1+3.2 as (14)) not emitted: no gold id in book format",
+          "OCR is noisy (e.g. 'tlie', 'Atmcm'); review=ocr-unreviewed; no wording corrected"
+        ]
+      }
+    },
+    {
+      "source_id": "kena-muller-1879-en",
+      "book": "kena-upanishad",
+      "kind": "translation",
+      "lang": "en",
+      "author": "Friedrich Max Müller",
+      "work": "The Upanishads, Part 1: Talavakâra or Kena-Upanishad (translation)",
+      "edition": "Sacred Books of the East vol. 1, Oxford 1879",
+      "translator_or_editor": "F. Max Müller",
+      "year": 1879,
+      "licence": "public-domain",
+      "licence_evidence": "Published 1879; Müller died 1900; public domain worldwide. Transcription by sacred-texts.com (page meta: copyright 'Public Domain and Creative Commons'; robots.txt allows all agents).",
+      "urls": [
+        "https://archive.sacred-texts.com/hin/sbe01/sbe01176.htm",
+        "https://archive.sacred-texts.com/hin/sbe01/sbe01177.htm",
+        "https://archive.sacred-texts.com/hin/sbe01/sbe01178.htm",
+        "https://archive.sacred-texts.com/hin/sbe01/sbe01179.htm"
+      ],
+      "retrieved_at": "2026-12-10T16:26:21Z",
+      "parser": "scripts/sources/kena_muller_1879_en.py",
+      "coverage": {
+        "expected": 35,
+        "parsed_from_source": 35,
+        "records": 9,
+        "gaps": [
+          "Kh1.1-9 mapped to kena-upanishad_1_1..1_9",
+          "Kh2.1-5, Kh3.1-12, Kh4.1-9 (26 verses) parsed but not emitted: gold has no whole-verse id in book format (gold kena_1_10..kena_1_34 are half-lines with a different id prefix)"
+        ]
+      }
+    },
+    {
+      "source_id": "ys-woods-1914-sutra-en",
+      "book": "yoga-sutras",
+      "kind": "translation",
+      "lang": "en",
+      "author": "James Haughton Woods",
+      "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), sutra translation",
+      "edition": "Harvard University Press, Cambridge, Mass., 1914; OCR text from archive.org item yogasystemofpata00wooduoft",
+      "translator_or_editor": "J. H. Woods",
+      "year": 1914,
+      "licence": "public-domain",
+      "licence_evidence": "Published 1914 in the USA (pre-1929, public domain in the US); Woods died 1935 (public domain in life+70 countries since 2006). archive.org item yogasystemofpata00wooduoft is the 1914 edition.",
+      "urls": [
+        "https://archive.org/download/yogasystemofpata00wooduoft/yogasystemofpata00wooduoft_djvu.txt"
+      ],
+      "retrieved_at": "2026-12-10T16:27:20Z",
+      "parser": "scripts/sources/ys_woods_1914_sutra_en.py",
+      "coverage": {
+        "expected": 195,
+        "records": 195,
+        "gaps": []
+      }
+    }
+  ]
+}
