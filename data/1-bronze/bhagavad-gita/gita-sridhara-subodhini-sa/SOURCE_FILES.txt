@@ -1,0 +1,2 @@
+url	retrieved_at	sha256	bytes
+https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bhagavadgItA-4comm.txt	2026-12-10T16:25:21Z	8ca626a76a94782bdc7bc6d1d2f20359602e79c92c131b609bd4eab67c75acf4	1978331
