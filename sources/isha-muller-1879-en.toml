@@ -1,0 +1,49 @@
+# Isha Upanishad, Max Müller, Sacred Books of the East vol. 1 (Oxford 1879). Public domain.
+# Replaces scripts/sources/isha_muller_1879_en.py (parse part). Licence evidence: data/sources/isha-muller-1879-en.json
+source_id = "isha-muller-1879-en"
+book = "isha-upanishad"
+
+[[files]]
+path = "data/1-bronze/isha-upanishad/isha-muller-1879-en/sbe01243.htm"
+unit = 1
+url = "https://archive.sacred-texts.com/hin/sbe01/sbe01243.htm"
+
+[slice]
+start = "-UPANISHAD.</h1>"
+
+[blocks]
+regex = '<p>(.*?)</p>'
+
+[page]
+marker = '<a name="page_(\d+)">'
+
+[clean]
+remove = ['(?:&nbsp;|\s)*<A NAME="fr_\d+"></A><A HREF="#fn_\d+"><FONT SIZE="1">\d+</FONT></A>']
+steps = ["strip_tags", "html_unescape", "nbsp", "collapse_ws", "nfc"]
+
+[[skip]]
+clean_fullmatch = 'p\. \d+( p\. \d+)*'
+
+[verse]
+start = '^(\d+)\. (.*)$'
+sequential = true
+continuation = '^(\[paragraph continues\]|[a-z])'   # a verse split by a printed page break
+continuation_strip = '\[paragraph continues\] '
+max_continuations = 1
+stop_after = 18
+
+[mapping]
+type = "template"
+id_template = "isha-upanishad_1_{v}"
+
+[record]
+kind = "translation"
+lang = "en"
+author = "muller"
+author_name = "F. Max Muller"
+work = "The Upanishads, Part 1: Vagasaneyi-Samhita-Upanishad (Isa), translation"
+edition = "Sacred Books of the East vol. 1, Oxford 1879 (sacred-texts.com transcription)"
+year = 1879
+licence = "public-domain"
+source_ref = "SBE vol. 1, p. {page}, Isa-Upanishad v. {v}; {url}"
+review = "sampled"

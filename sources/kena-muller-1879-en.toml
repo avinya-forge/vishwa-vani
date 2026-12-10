@@ -1,0 +1,61 @@
+# Kena Upanishad, Max Müller, Sacred Books of the East vol. 1 (Oxford 1879). Public domain.
+# Replaces scripts/sources/kena_muller_1879_en.py (parse part). Licence evidence: data/sources/kena-muller-1879-en.json
+source_id = "kena-muller-1879-en"
+book = "kena-upanishad"
+
+[[files]]
+path = "data/1-bronze/kena-upanishad/kena-muller-1879-en/sbe01176.htm"
+unit = 1
+url = "https://archive.sacred-texts.com/hin/sbe01/sbe01176.htm"
+[[files]]
+path = "data/1-bronze/kena-upanishad/kena-muller-1879-en/sbe01177.htm"
+unit = 2
+url = "https://archive.sacred-texts.com/hin/sbe01/sbe01177.htm"
+[[files]]
+path = "data/1-bronze/kena-upanishad/kena-muller-1879-en/sbe01178.htm"
+unit = 3
+url = "https://archive.sacred-texts.com/hin/sbe01/sbe01178.htm"
+[[files]]
+path = "data/1-bronze/kena-upanishad/kena-muller-1879-en/sbe01179.htm"
+unit = 4
+url = "https://archive.sacred-texts.com/hin/sbe01/sbe01179.htm"
+
+[slice]
+start = "<BODY>"
+end = '<H3 ALIGN="CENTER">Footnotes'
+
+[blocks]
+regex = '<p[^>]*>(.*?)</p>'
+
+[clean]
+remove = ['(?:&nbsp;)?<A NAME="fr_\d+"></A><A HREF="#fn_\d+"><FONT SIZE="1">\d+</FONT></A>']
+steps = ["strip_tags", "html_unescape", "nbsp", "nfc", "collapse_ws"]
+
+[[skip]]
+raw = 'name="page_'
+clean = '^p\.'
+[[skip]]
+clean_upper_in = ["TALAVAKARA", "TALAVAKÂRA", "OR", "KENA-UPANISHAD."]
+[[skip]]
+clean_contains = "at sacred-texts.com"
+
+[verse]
+start = '^(\d+)\.\s+(.*)$'
+joiner = " "
+
+[mapping]
+type = "cumulative"
+counts = { "1" = 9, "2" = 5, "3" = 12, "4" = 9 }
+id_template = "kena-upanishad_1_{seq}"
+
+[record]
+kind = "translation"
+lang = "en"
+author = "max_muller"
+author_name = "F. Max Müller"
+work = "The Upanishads, Part 1: Talavakâra or Kena-Upanishad (translation)"
+edition = "Sacred Books of the East vol. 1, Oxford 1879"
+year = 1879
+licence = "public-domain"
+source_ref = "Kh. {unit}.{v} / {url}"
+review = "sampled"
