@@ -133,6 +133,9 @@ def split_verses(text: str, cfg: dict) -> dict[int, dict]:
     cont_strip = vc.get("continuation_strip")
     max_cont = vc.get("max_continuations")
     stop_after = vc.get("stop_after")
+    keep = vc.get("keep", "all")  # "all" | "start" (numbered line only) | "continuations" (only the blocks after it)
+    if keep not in ("all", "start", "continuations"):
+        raise ConfigError(f"verse.keep must be all|start|continuations, not {keep!r}")
     page_rx = cfg.get("page", {}).get("marker")
     page = None
     if page_rx:
@@ -153,10 +156,12 @@ def split_verses(text: str, cfg: dict) -> dict[int, dict]:
         mm = start_rx.match(txt)
         if mm and (not sequential or int(mm.group(1)) == (max(out) + 1 if out else vc.get("first", 1))):
             cur, n_cont = int(mm.group(1)), 0
-            out[cur] = {"text": mm.group(2), "page": page}
+            out[cur] = {"text": "" if keep == "continuations" else mm.group(2), "page": page}
         elif cur is not None:
+            if keep == "start":
+                continue
             if cont_rx is None:
-                out[cur]["text"] += joiner + txt
+                out[cur]["text"] = (out[cur]["text"] + joiner + txt) if out[cur]["text"] else txt
             elif cont_rx.search(txt) and (max_cont is None or n_cont < max_cont):
                 out[cur]["text"] += joiner + (re.sub(cont_strip, "", txt) if cont_strip else txt)
                 n_cont += 1
@@ -164,7 +169,7 @@ def split_verses(text: str, cfg: dict) -> dict[int, dict]:
                 cur = None  # e.g. translator's notes begin; stop collecting until the next verse
         if stop_after and len(out) >= stop_after and cur is None:
             break
-    return out
+    return {k: v for k, v in out.items() if v["text"]}
 
 
 def verse_id(unit: int, v: int, mapping: dict, seq_base: dict[int, int]) -> str | None:

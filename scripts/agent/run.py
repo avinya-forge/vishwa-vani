@@ -66,6 +66,7 @@ def to_cfg(stub: dict, ans: dict) -> dict:
     cfg["clean"] = {"remove": ans.get("clean_remove") or [], "steps": ["strip_tags", "html_unescape", "nbsp", "nfc", "collapse_ws"]}
     cfg["skip"] = [r for r in (ans.get("skip") or []) if isinstance(r, dict)]
     v = {k: val for k, val in (ans.get("verse") or {}).items() if val not in (None, "")}
+    v.update(stub.get("verse_fixed", {}))  # decided in S1 (e.g. keep = "start" for the translation line)
     cfg["verse"] = v
     cfg["mapping"] = ans.get("mapping") or {}
     return cfg
@@ -112,7 +113,36 @@ def auto_mapping(cfg: dict, expected: dict) -> dict | None:
     return best
 
 
-def check(cfg: dict, stub_expected: dict) -> tuple[bool, str, list]:
+def align_mapping(cfg: dict, ref_sid: str) -> tuple[dict, list[str]]:
+    """Content alignment against a reference translation (see engine/align.py). Returns (table mapping, review notes)."""
+    from engine.align import align
+    from engine.structure import split_verses
+
+    ref_path = ROOT / "data/2-silver" / cfg["book"] / "sourced" / f"{ref_sid}.jsonl"
+    ref = [json.loads(l) for l in ref_path.read_text(encoding="utf8").splitlines() if l.strip()]
+    table, notes = {}, []
+    for f in cfg["files"]:
+        u = f["unit"]
+        vs = split_verses((ROOT / f["path"]).read_text(encoding="utf8", errors="replace"), cfg)
+        units = {r["verse_id"].rsplit("_", 2)[-2] for r in ref}
+        prefix = f"{cfg['book']}_{u}_" if str(u) in units else f"{cfg['book']}_1_"
+        r_u = [(r["verse_id"], r["text"]) for r in ref if r["verse_id"].startswith(prefix)]
+        pairs, extra, missing = align(sorted((k, x["text"]) for k, x in vs.items()), r_u)
+        gap_pos = [i for i, (n, g, _) in enumerate(pairs) if i and (n - pairs[i - 1][0] != 1 or g.rsplit("_", 1)[1] != str(int(pairs[i - 1][1].rsplit("_", 1)[1]) + 1))]
+        near = {pairs[k][0] for i in gap_pos for k in range(max(0, i - 3), min(len(pairs), i + 3))}
+        for n, g, sc in pairs:
+            table[f"{u}.{n}"] = g
+            shifted = g.rsplit("_", 1)[1] != str(n)
+            if n in near or (sc < 0.05 and shifted):
+                notes.append(f"{u}.{n} -> {g} (similarity {sc}) REVIEW: near a numbering gap" if n in near else f"{u}.{n} -> {g} (similarity {sc}) REVIEW: low similarity")
+        if extra:
+            notes.append(f"unit {u}: source verses with no gold match: {extra}")
+        if missing:
+            notes.append(f"unit {u}: gold ids with no source verse: {missing}")
+    return {"type": "table", "table": table}, notes
+
+
+def check(cfg: dict, stub_expected: dict, allow_gaps: bool = False) -> tuple[bool, str, list]:
     try:
         recs, stats = structure(cfg)
     except (ConfigError, re.error, KeyError, ValueError, IndexError) as e:
@@ -122,7 +152,7 @@ def check(cfg: dict, stub_expected: dict) -> tuple[bool, str, list]:
     problems = []
     if stats["not_in_gold"]:
         problems.append(f"ids not in gold (wrong mapping): {stats['not_in_gold'][:8]}")
-    if stats["unmapped"]:
+    if stats["unmapped"] and not allow_gaps:
         problems.append(f"unmapped verses: {stats['unmapped'][:8]}")
     for unit, vs in stats["per_unit"].items():
         exp = stub_expected.get(str(unit))
@@ -133,7 +163,7 @@ def check(cfg: dict, stub_expected: dict) -> tuple[bool, str, list]:
         problems.append(f"suspiciously short texts: {short[:5]}")
     missing = sorted(ids - got)
     summary = f"{len(recs)} records; gold coverage {len(got)}/{len(ids)}; missing {missing[:8]}"
-    return (not problems and not missing), summary + ("; " + "; ".join(problems) if problems else ""), recs
+    return (not problems and (allow_gaps or not missing)), summary + ("; " + "; ".join(problems) if problems else ""), recs
 
 
 def toml_value(v) -> str:
@@ -195,19 +225,32 @@ def main(argv: list[str]) -> int:
         ans, ntok, secs = ask(model, base.replace("{feedback}", feedback))
         cfg = to_cfg(stub, ans)
         sp = schema_problems(ans)
+        review = []
         if not sp:
             m = auto_mapping(cfg, expected)
             if m:
                 cfg["mapping"] = m
-                ans["mapping (set by harness)"] = m
-        ok, summary, _ = (False, "schema: " + "; ".join(sp), []) if sp else check(cfg, expected)
+                ans["mapping (set by harness)"] = m["type"]
+            elif stub.get("align_reference"):
+                try:
+                    cfg["mapping"], review = align_mapping(cfg, stub["align_reference"])
+                    ans["mapping (set by harness)"] = f"aligned to {stub['align_reference']}"
+                except (re.error, KeyError, ValueError, ConfigError) as e:
+                    sp = [f"alignment failed: {e}"]
+        ok, summary, _ = (False, "schema: " + "; ".join(sp), []) if sp else check(cfg, {} if review else expected, allow_gaps=bool(review))
         log += [f"## Try {t} ({time.time() - t0:.0f} s, {ntok} tokens, {ntok / max(secs, 1e-9):.1f} tok/s)", "",
                 "```json", json.dumps(ans, ensure_ascii=False, indent=1), "```", "", f"Result: {'OK' if ok else 'FAIL'}: {summary}", ""]
         print(f"try {t}: {'OK' if ok else 'FAIL'}: {summary}")
         if ok:
             cfg.pop("expected_per_unit", None)
+            cfg.pop("verse_fixed", None)
             cfg.pop("inspect_limit", None)
-            out.write_text(dump_toml(cfg), encoding="utf8")
+            cfg.pop("align_reference", None)
+            text = dump_toml(cfg)
+            if review:
+                text = "# Numbering aligned by content (engine/align.py). A person must check every REVIEW line\n# and edit [mapping.table] before this config is merged.\n" + "".join(f"# {n}\n" for n in review) + text
+                log += ["### Alignment review notes", ""] + [f"- {n}" for n in review] + [""]
+            out.write_text(text, encoding="utf8")
             log.append(f"Wrote {out}")
             break
         feedback = f"\nYour previous answer:\n{json.dumps(ans, ensure_ascii=False)}\nThe engine reported: {summary}\nFix the config and return the full JSON again.\n"

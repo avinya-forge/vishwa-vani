@@ -41,6 +41,11 @@ def main(argv: list[str]) -> int:
     print(f"records: {len(recs)}")
     if "--write" in argv:
         print("wrote", write_silver(cfg, recs).relative_to(ROOT))
+        if "source" in cfg:
+            from engine.report import write_source_and_report
+
+            for x in write_source_and_report(cfg, recs, stats):
+                print("wrote", x.relative_to(ROOT))
         return 0
     silver = ROOT / "data/2-silver" / cfg["book"] / "sourced" / f"{cfg['source_id']}.jsonl"
     new = "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in recs)

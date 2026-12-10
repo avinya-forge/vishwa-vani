@@ -35,6 +35,19 @@ def host_allowed(url: str) -> bool:
     return h in ALLOWED_HOSTS or h.endswith(".us.archive.org")
 
 
+def fetch_mediawiki_parse(url: str, dest: Path, delay: float = 3.0) -> tuple[bytes, str]:
+    """`url` is an api.php?action=parse&...&format=json URL; saves parse.text (HTML) to dest; returns (html, revid)."""
+    import json as _json
+
+    tmp = dest.with_suffix(".api.json")
+    data = fetch(url, tmp, delay)
+    d = _json.loads(data)["parse"]
+    html_bytes = d["text"]["*"].encode() if isinstance(d["text"], dict) else d["text"].encode()
+    dest.write_bytes(html_bytes)
+    tmp.unlink()
+    return html_bytes, str(d.get("revid", ""))
+
+
 def fetch(url: str, dest: Path, delay: float = 3.0, tries: int = 4) -> bytes:
     if not host_allowed(url):
         raise AcquireError(f"host not on the allow-list: {url}")
@@ -65,13 +78,18 @@ def acquire(cfg: dict, root: Path = ROOT, delay: float = 3.0) -> list[str]:
         if not dest.exists():
             if not f.get("url"):
                 raise AcquireError(f"{f['path']} missing and no url given")
-            data = fetch(f["url"], dest, delay)
-            log.append(f"fetched {f['url']} ({len(data)} bytes)")
+            if f.get("fetch") == "mediawiki-parse":
+                data, revid = fetch_mediawiki_parse(f["url"], dest, delay)
+                f["revid"] = revid
+                log.append(f"fetched {f['url']} revid {revid} ({len(data)} bytes html)")
+            else:
+                data = fetch(f["url"], dest, delay)
+                log.append(f"fetched {f['url']} ({len(data)} bytes)")
         data = dest.read_bytes()
         if len(data) > MAX_BYTES:
             raise AcquireError(f"{f['path']} is over 5 MB; do not commit it")
         ts = datetime.fromtimestamp(dest.stat().st_mtime, timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-        rows.append(f"{f.get('url', '')}\t{ts}\t{hashlib.sha256(data).hexdigest()}\t{len(data)}")
+        rows.append(f"{f.get('url', '')}\t{ts}\t{hashlib.sha256(data).hexdigest()}\t{len(data)}" + (f"\trevid={f['revid']}" if f.get("revid") else ""))
     sf = (root / cfg["files"][0]["path"]).parent / "SOURCE_FILES.txt"
     if not sf.exists():
         sf.write_text("url\tretrieved_at\tsha256\tbytes\n" + "\n".join(rows) + "\n", encoding="utf8")
