@@ -27,3 +27,9 @@ What the first 17 agent runs did. This log is the evidence for [`data-agent-runb
 4. Gold itself has errors. Check gold against two independent witnesses, and never against one alone.
 5. Agents wrote one-off parsers: 24 scripts under `scripts/sources/`. Most of the code repeats the same fetch, parse, map and report steps. That code should be one tested engine, with a small per-source config (`AGENT-002`).
 6. Running 8 agents in parallel hit the 5-hour limit and left 6 unfinished worktrees. Run one agent at a time (`AGENT-003`).
+
+## Local-model runs (ENG-LOOP, 11 Dec 2026)
+| Run | Model | Task | Result | Notes |
+|---|---|---|---|---|
+| 18 | qwen2.5-coder:7b (Ollama, 22 GB RAM, about 6 tok/s) | Kena Müller from a stub (benchmark: answer known) | FAIL, 3/3 tries | Put a regex in the literal `slice`; wrong `counts` shape and id template; the Python error gave it nothing to act on → added a schema check with plain messages, the harness now finds the id mapping itself, and the prompt has one worked example |
+| 19 | same | same benchmark, after those fixes | **OK on try 1 (about 2 min)** | 35/35 texts identical to the hand-made parser's output. The model wrote parsing rules only |
