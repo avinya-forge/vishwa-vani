@@ -64,3 +64,10 @@ def test_no_english_translation_leaves_empty(root):
     assert ps.promote(root, "tiny-book") == 0
     v = shard(root, "tiny-book-chapter-1.json")[0]
     assert v["translation"] == "" and [l["type"] for l in v["layers"]] == ["commentary"]
+
+
+def test_promote_verse_clears_unsourced_meanings():
+    from promote_sourced import promote_verse
+    v = {"id": "b_1_1", "meaning": "A generated explanation.", "meaning_hi": "x", "layers": []}
+    out = promote_verse(v, [])
+    assert out["meaning"] == "" and out["meaning_hi"] == ""

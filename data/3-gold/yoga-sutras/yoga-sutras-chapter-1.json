@@ -6,40 +6,26 @@
     "verse": 1,
     "original": "अथ योगानुशासनम्",
     "transliteration": "atha yogānuśāsanam",
-    "translation": "Now, the sacred exposition of Yoga commences.",
-    "meaning": "Patanjali begins the systematic exposition of the pre-existing science of Raja Yoga.",
+    "translation": "Now the exposition of yoga [is to be made]",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'Now, the sacred exposition of Yoga commences.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "Now the exposition of yoga [is to be made]",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 1"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -50,40 +36,26 @@
     "verse": 2,
     "original": "योगश्चित्तवृत्तिनिरोधः",
     "transliteration": "yogaścittavṛttinirodhaḥ",
-    "translation": "Yoga is the inhibition (nirodha) of the modifications (vrittis) of the mind (citta).",
-    "meaning": "The quintessential definition of Yoga: transcending mental patterns to rest in pure consciousness.",
+    "translation": "Yoga is the restriction of the fluctuations of mind-stuff",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'Yoga is the inhibition (nirodha) of the modifications (vrittis) of the mind (citta).' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "Yoga is the restriction of the fluctuations of mind-stuff",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 2"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -94,40 +66,26 @@
     "verse": 3,
     "original": "तदा द्रष्टुः स्वरूपेऽवस्थानम्",
     "transliteration": "tadā draṣṭuḥ svarūpe'vasthānam",
-    "translation": "Then the Seer abides established in its own essential nature.",
-    "meaning": "When mental fluctuations subside, Purusha realizes its unconditioned self.",
+    "translation": "Then the Seer [that is, the Self] abides in himself",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'Then the Seer abides established in its own essential nature.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "Then the Seer [that is, the Self] abides in himself",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 3"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -138,40 +96,26 @@
     "verse": 4,
     "original": "वृत्तिसारूप्यमितरत्र",
     "transliteration": "vṛttisārūpyamitaratra",
-    "translation": "At other times, there is identification with the mental modifications.",
-    "meaning": "In worldly existence, consciousness falsely identifies with thoughts and emotions.",
+    "translation": "At other times it [the Self] takes the same form as the fluctuations [of mind-stuff].",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'At other times, there is identification with the mental modifications.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "At other times it [the Self] takes the same form as the fluctuations [of mind-stuff].",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 4"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -182,40 +126,26 @@
     "verse": 5,
     "original": "वृत्तयः पञ्चतय्यः क्लिष्टाऽक्लिष्टाः",
     "transliteration": "vṛttayaḥ pañcatayyaḥ kliṣṭā'kliṣṭāḥ",
-    "translation": "The mental fluctuations are fivefold, being either afflicted or non-afflicted.",
-    "meaning": "Thoughts either reinforce worldly bondage or promote spiritual liberation.",
+    "translation": "The fluctuations are of five kinds and are hindered or unhindered",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'The mental fluctuations are fivefold, being either afflicted or non-afflicted.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "The fluctuations are of five kinds and are hindered or unhindered",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 5"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -226,40 +156,26 @@
     "verse": 6,
     "original": "प्रमाणविपर्ययविकल्पनिद्रास्मृतयः",
     "transliteration": "pramāṇaviparyayavikalpanidrāsmṛtayaḥ",
-    "translation": "They are right knowledge, misconception, imagination, deep sleep, and memory.",
-    "meaning": "The five categories of mental functioning.",
+    "translation": "Sources-of-valid-ideas and misconceptions and predicate-relations and sleep and memory",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'They are right knowledge, misconception, imagination, deep sleep, and memory.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "Sources-of-valid-ideas and misconceptions and predicate-relations and sleep and memory",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 6"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -270,40 +186,26 @@
     "verse": 7,
     "original": "प्रत्यक्षानुमानागमाः प्रमाणानि",
     "transliteration": "pratyakṣānumānāgamāḥ pramāṇāni",
-    "translation": "Direct perception, inference, and competent testimony constitute right knowledge.",
-    "meaning": "The three epistemological sources of valid cognition in Samkhya-Yoga.",
+    "translation": "Sources-of-valid-ideas are perception and inference and verbal-communication",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'Direct perception, inference, and competent testimony constitute right knowledge.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "Sources-of-valid-ideas are perception and inference and verbal-communication",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 7"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -314,40 +216,26 @@
     "verse": 8,
     "original": "विपर्ययो मिथ्याज्ञानमतद्रूपप्रतिष्ठम्",
     "transliteration": "viparyayo mithyājñānamatadrūpapratiṣṭham",
-    "translation": "Misconception is false knowledge not established in the real nature of the object.",
-    "meaning": "Error occurs when perception fails to correspond to objective reality.",
+    "translation": "Misconception is an erroneous idea not based on that form [in respect of which the misconception is entertained]",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'Misconception is false knowledge not established in the real nature of the object.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "Misconception is an erroneous idea not based on that form [in respect of which the misconception is entertained]",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 8"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -358,40 +246,26 @@
     "verse": 9,
     "original": "शब्दज्ञानानुपाती वस्तुशून्यो विकल्पः",
     "transliteration": "śabdajñānānupātī vastuśūnyo vikalpaḥ",
-    "translation": "Imagination is conceptual thought based on verbal knowledge devoid of objective reality.",
-    "meaning": "Abstract verbal concepts that have no concrete physical referent.",
+    "translation": "The predicate-relation (vikalpa) is without any [corresponding perceptible] object and follows as a result of perception or of words",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'Imagination is conceptual thought based on verbal knowledge devoid of objective reality.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "The predicate-relation (vikalpa) is without any [corresponding perceptible] object and follows as a result of perception or of words",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 9"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -402,40 +276,26 @@
     "verse": 10,
     "original": "अभावप्रत्ययालम्बना तमोवृत्तिर्निद्रा",
     "transliteration": "abhāvapratyayālambanā tamovṛttirnidrā",
-    "translation": "Deep sleep is that mental modification supported by the cognition of non-existence.",
-    "meaning": "Sleep is not empty nothingness, but a tamasic mental state devoid of conscious objects.",
+    "translation": "Sleep is a fluctuation of [mind-stuff] supported by the cause of the [transient] negation [of the waking and the dreaming fluctuations]",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'Deep sleep is that mental modification supported by the cognition of non-existence.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "Sleep is a fluctuation of [mind-stuff] supported by the cause of the [transient] negation [of the waking and the dreaming fluctuations]",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 10"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -446,40 +306,26 @@
     "verse": 11,
     "original": "अनुभूतविषयासंप्रमोषः स्मृतिः",
     "transliteration": "anubhūtaviṣayāsaṃpramoṣaḥ smṛtiḥ",
-    "translation": "Memory is the retention of experienced objects without loss.",
-    "meaning": "Recall of past impressions preserved in the storehouse of consciousness (chitta).",
+    "translation": "Memory is not-adding-surreptitiously to a once experienced object.",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'Memory is the retention of experienced objects without loss.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "Memory is not-adding-surreptitiously to a once experienced object.",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 11"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -490,40 +336,26 @@
     "verse": 12,
     "original": "अभ्यासवैराग्याभ्यां तन्निरोधः",
     "transliteration": "abhyāsavairāgyābhyāṃ tannirodhaḥ",
-    "translation": "Their stilling is achieved through persistent practice (abhyasa) and non-attachment (vairagya).",
-    "meaning": "The dual wings of spiritual discipline: continuous effort and dispassionate detachment.",
+    "translation": "The restriction of them is by [means] of practice and passionlessness.",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'Their stilling is achieved through persistent practice (abhyasa) and non-attachment (vairagya).' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "The restriction of them is by [means] of practice and passionlessness.",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 12"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -534,40 +366,26 @@
     "verse": 13,
     "original": "तत्र स्थितौ यत्नोऽभ्यासः",
     "transliteration": "tatra sthitau yatno'bhyāsaḥ",
-    "translation": "Practice is the steady effort toward calm mental stillness.",
-    "meaning": "Continuous striving to keep the mind centered in undisturbed tranquility.",
+    "translation": "Practice is [repeated] exertion to the end that [the mind-stuff] shall have permanence in this [restricted state]",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'Practice is the steady effort toward calm mental stillness.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "Practice is [repeated] exertion to the end that [the mind-stuff] shall have permanence in this [restricted state]",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 13"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -578,40 +396,26 @@
     "verse": 14,
     "original": "स तु दीर्घकालनैरन्तर्यसत्कारासेवितो दृढभूमिः",
     "transliteration": "sa tu dīrghakālanairantaryasatkārāsevito dṛḍhabhūmiḥ",
-    "translation": "Practice becomes firmly grounded when cultivated for a long time, without interruption, and with reverent devotion.",
-    "meaning": "The three requirements for mastery: duration, unbroken consistency, and sacred reverence.",
+    "translation": "But this [practice] becomes confirmed when it has been cultivated for a long time and uninterruptedly and with earnest attention",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'Practice becomes firmly grounded when cultivated for a long time, without interruption, and with reverent devotion.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "But this [practice] becomes confirmed when it has been cultivated for a long time and uninterruptedly and with earnest attention",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 14"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -622,40 +426,26 @@
     "verse": 15,
     "original": "दृष्टानुश्रविकविषयवितृष्णस्य वशीकारसंज्ञा वैराग्यम्",
     "transliteration": "dṛṣṭānuśravikaviṣayavitṛṣṇasya vaśīkārasaṃjñā vairāgyam",
-    "translation": "Non-attachment is the consciousness of mastery in one who is free from thirst for seen or scripturally heard objects.",
-    "meaning": "Freedom from craving for terrestrial pleasures as well as celestial rewards.",
+    "translation": "Passionlessness is the consciousness of being master on the part of one who has rid himself of thirst for either seen or revealed objects",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'Non-attachment is the consciousness of mastery in one who is free from thirst for seen or scripturally heard objects.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "Passionlessness is the consciousness of being master on the part of one who has rid himself of thirst for either seen or revealed objects",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 15"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -666,40 +456,26 @@
     "verse": 16,
     "original": "तत्परं पुरुषख्यातेर्गुणवैतृष्ण्यम्",
     "transliteration": "tatparaṃ puruṣakhyāterguṇavaitṛṣṇyam",
-    "translation": "Supreme non-attachment is freedom from craving for the gunas themselves, through realization of Purusha.",
-    "meaning": "The highest detachment arising from experiential realization of pure consciousness.",
+    "translation": "This [passionlessness] is highest when discernment of the Self results in thirstlessness for qualities [and not merely for objects].",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'Supreme non-attachment is freedom from craving for the gunas themselves, through realization of Purusha.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "This [passionlessness] is highest when discernment of the Self results in thirstlessness for qualities [and not merely for objects].",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 16"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -710,40 +486,26 @@
     "verse": 17,
     "original": "वितर्कविचारानन्दास्मितारूपानुगमात्संप्रज्ञातः",
     "transliteration": "vitarkavicārānandāsmitārūpānugamātsaṃprajñātaḥ",
-    "translation": "Cognitive samadhi is accompanied by deliberation, reflection, joy, and the sense of pure I-am-ness.",
-    "meaning": "The four progressive stages of conscious meditative absorption (samprajnata).",
+    "translation": "[Concentration becomes] conscious [of its object] by assuming forms either of deliberation [upon coarse objects] or of reflection upon subtile objects or of joy or of the feeling-of-personality.",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'Cognitive samadhi is accompanied by deliberation, reflection, joy, and the sense of pure I-am-ness.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "[Concentration becomes] conscious [of its object] by assuming forms either of deliberation [upon coarse objects] or of reflection upon subtile objects or of joy or of the feeling-of-personality.",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 17"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -754,40 +516,26 @@
     "verse": 18,
     "original": "विरामप्रत्ययाभ्यासपूर्वः संस्कारशेषोऽन्यः",
     "transliteration": "virāmapratyayābhyāsapūrvaḥ saṃskāraśeṣo'nyaḥ",
-    "translation": "The other (asamprajnata) is preceded by the practice of cessation, where only latent impressions remain.",
-    "meaning": "Supraconscious absorption transcending all cognitive objects.",
+    "translation": "The other [concentration which is not conscious of objects] consists of subliminal-impressions only [after objects have merged], and follows upon that practice which effects the cessation [of fluctuations].",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'The other (asamprajnata) is preceded by the practice of cessation, where only latent impressions remain.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "The other [concentration which is not conscious of objects] consists of subliminal-impressions only [after objects have merged], and follows upon that practice which effects the cessation [of fluctuations].",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 18"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -798,40 +546,26 @@
     "verse": 19,
     "original": "भवप्रत्ययो विदेहप्रकृतिलयानाम्",
     "transliteration": "bhavapratyayo videhaprakṛtilayānām",
-    "translation": "For the bodiless gods and those merged in Prakriti, it is conditioned by worldly existence.",
-    "meaning": "Temporary absorption experienced by higher cosmic beings without final liberation.",
+    "translation": "[Concentration not conscious of objects] caused by worldly [means] is the one to which the discarnate attain and to which those [whose bodies] are resolved into primary-matter attain",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'For the bodiless gods and those merged in Prakriti, it is conditioned by worldly existence.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "[Concentration not conscious of objects] caused by worldly [means] is the one to which the discarnate attain and to which those [whose bodies] are resolved into primary-matter attain",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 19"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -842,40 +576,26 @@
     "verse": 20,
     "original": "श्रद्धावीर्यस्मृतिसमाधिप्रज्ञापूर्वक इतरेषाम्",
     "transliteration": "śraddhāvīryasmṛtisamādhiprajñāpūrvaka itareṣām",
-    "translation": "For others, it is preceded by faith, energy, mindfulness, meditative absorption, and discriminative wisdom.",
-    "meaning": "The five spiritual faculties essential for the practicing yogi.",
+    "translation": "[Concentration not conscious of objects,] which follows upon belief [and] energy [and] mindfulness [and] concentration [and] insight, is that to which the others [the yogins] attain",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'For others, it is preceded by faith, energy, mindfulness, meditative absorption, and discriminative wisdom.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "[Concentration not conscious of objects,] which follows upon belief [and] energy [and] mindfulness [and] concentration [and] insight, is that to which the others [the yogins] attain",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 20"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -886,40 +606,26 @@
     "verse": 21,
     "original": "तीव्रसंवेगानामासन्नः",
     "transliteration": "tīvrasaṃvegānāmāsannaḥ",
-    "translation": "For those of intense earnestness and vigor, Samadhi is near at hand.",
-    "meaning": "Speed of attainment is directly proportional to spiritual earnestness.",
+    "translation": "For the keenly intense, [concentration] is near.",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'For those of intense earnestness and vigor, Samadhi is near at hand.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "For the keenly intense, [concentration] is near.",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 21"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -930,40 +636,26 @@
     "verse": 22,
     "original": "मृदुमध्याधिमात्रत्वात्ततोऽपि विशेषः",
     "transliteration": "mṛdumadhyādhimātratvāttato'pi viśeṣaḥ",
-    "translation": "There are further distinctions according to whether the intensity is mild, moderate, or ardent.",
-    "meaning": "Gradations of spiritual temperament and commitment.",
+    "translation": "Because [this keenness] is gentle or moderate or keen, there is a [concentration] superior even to this [near kind]",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'There are further distinctions according to whether the intensity is mild, moderate, or ardent.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "Because [this keenness] is gentle or moderate or keen, there is a [concentration] superior even to this [near kind]",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 22"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -974,40 +666,26 @@
     "verse": 23,
     "original": "ईश्वरप्रणिधानाद्वा",
     "transliteration": "īśvarapraṇidhānādvā",
-    "translation": "Or absorption is attained through supreme devotion and surrender to Ishvara.",
-    "meaning": "Bhakti and surrender as an independent, direct path to stillness.",
+    "translation": "Or [concentration] is attained by devotion to the Icvara.",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'Or absorption is attained through supreme devotion and surrender to Ishvara.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "Or [concentration] is attained by devotion to the Icvara.",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 23"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -1018,40 +696,26 @@
     "verse": 24,
     "original": "क्लेशकर्मविपाकाशयैरपरामृष्टः पुरुषविशेष ईश्वरः",
     "transliteration": "kleśakarmavipākāśayairaparāmṛṣṭaḥ puruṣaviśeṣa īśvaraḥ",
-    "translation": "Ishvara is a distinct Purusha, untouched by afflictions, actions, their fruitions, or latent impressions.",
-    "meaning": "The definition of the Supreme Divinity in Yoga philosophy.",
+    "translation": "Untouched by hindrances or karmas or fruition or by latent-deposits, the Icvara is a special kind of Self.",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'Ishvara is a distinct Purusha, untouched by afflictions, actions, their fruitions, or latent impressions.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "Untouched by hindrances or karmas or fruition or by latent-deposits, the Icvara is a special kind of Self.",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 24"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -1062,40 +726,26 @@
     "verse": 25,
     "original": "तत्र निरतिशयं सर्वज्ञबीजम्",
     "transliteration": "tatra niratiśayaṃ sarvajñabījam",
-    "translation": "In Him, the seed of omniscience reaches its infinite, unsurpassable limit.",
-    "meaning": "The supreme repository of all wisdom and knowledge.",
+    "translation": "In this [Icvara] the germ of the omniscient is at its utmost excellence",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'In Him, the seed of omniscience reaches its infinite, unsurpassable limit.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "In this [Icvara] the germ of the omniscient is at its utmost excellence",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 25"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -1106,40 +756,26 @@
     "verse": 26,
     "original": "पूर्वेषामपि गुरुः कालेनानवच्छेदात्",
     "transliteration": "pūrveṣāmapi guruḥ kālenānavacchedāt",
-    "translation": "He is the teacher of even the ancients, being unconditioned by time.",
-    "meaning": "The eternal Guru of all primordial sages, transcending temporal limitation.",
+    "translation": "Teacher of the Primal [Sages] also, forasmuch as [with Him] there is no limitation by time.",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'He is the teacher of even the ancients, being unconditioned by time.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "Teacher of the Primal [Sages] also, forasmuch as [with Him] there is no limitation by time.",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 26"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -1150,40 +786,26 @@
     "verse": 27,
     "original": "तस्य वाचकः प्रणवः",
     "transliteration": "tasya vācakaḥ praṇavaḥ",
-    "translation": "The sacred syllable Om (Pranava) is His designation.",
-    "meaning": "Om is the cosmic sonic manifestation of the divine reality.",
+    "translation": "The word-expressing Him is the Mystic-syllable",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'The sacred syllable Om (Pranava) is His designation.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "The word-expressing Him is the Mystic-syllable",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 27"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -1194,40 +816,26 @@
     "verse": 28,
     "original": "तज्जपस्तदर्थभावनम्",
     "transliteration": "tajjapastadarthabhāvanam",
-    "translation": "Its repetition and contemplation upon its profound meaning should be practiced.",
-    "meaning": "Japa combined with meditative feeling and understanding of Om.",
+    "translation": "Kepetition of it and reflection upon its meaning [should be made]. Obstacles to the calming of the mind-stuff",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'Its repetition and contemplation upon its profound meaning should be practiced.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "Kepetition of it and reflection upon its meaning [should be made]. Obstacles to the calming of the mind-stuff",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 28"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -1238,40 +846,26 @@
     "verse": 29,
     "original": "ततः प्रत्यक्चेतनाधिगमोऽप्यन्तरायाभावश्च",
     "transliteration": "tataḥ pratyakcetanādhigamo'pyantarāyābhāvaśca",
-    "translation": "From that arises the turning inward of consciousness and the removal of all obstacles.",
-    "meaning": "The dual fruits of Om japa: interiorization and dissolution of hindrances.",
+    "translation": "Thereafter comes the right-knowledge of him who thinks in an inverse way, and the removal of obstacles",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'From that arises the turning inward of consciousness and the removal of all obstacles.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "Thereafter comes the right-knowledge of him who thinks in an inverse way, and the removal of obstacles",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 29"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -1282,40 +876,26 @@
     "verse": 30,
     "original": "व्याधिस्त्यानसंशयप्रमादालस्यविरतिभ्रान्तिदर्शनालब्धभूमिकत्वानवस्थितत्वानि चित्तविक्षेपास्तेऽन्तरायाः",
     "transliteration": "vyādhistyānasaṃśayapramādālasyāviratibhrāntidarśanālabdhabhūmikatvānavasthitatvāni cittavikṣepāste'ntarāyāḥ",
-    "translation": "Sickness, dullness, doubt, heedlessness, laziness, worldly attachment, erroneous perception, failure to attain a state, and instability are the mental distractions that constitute obstacles.",
-    "meaning": "The nine impediments on the path of Yoga.",
+    "translation": "Sickness and languor and doubt and heedlessness and worldliness and erroneous perception and failure to attain any stage [of concentration] and instability in the state [when attained] — these distractions of the mind-stuff are the obstacles.",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'Sickness, dullness, doubt, heedlessness, laziness, worldly attachment, erroneous perception, failure to attain a state, and instability are the mental distractions that constitute obstacles.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "Sickness and languor and doubt and heedlessness and worldliness and erroneous perception and failure to attain any stage [of concentration] and instability in the state [when attained] — these distractions of the mind-stuff are the obstacles.",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 30"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -1326,40 +906,26 @@
     "verse": 31,
     "original": "दुःखदौर्मनस्याङ्गमेजयत्वश्वासप्रश्वासा विक्षेपसहभुवः",
     "transliteration": "duḥkhadaurmanasyāṅgamejayatvaśvāsapraśvāsā vikṣepasahabhuvaḥ",
-    "translation": "Pain, depression, trembling of the body, and irregular inhalation and exhalation accompany these distractions.",
-    "meaning": "The four physical and emotional symptoms of mental disturbance.",
+    "translation": "Pain and despondency and unsteadiness of the body and inspiration and expiration are the accompaniments of the distractions",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'Pain, depression, trembling of the body, and irregular inhalation and exhalation accompany these distractions.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "Pain and despondency and unsteadiness of the body and inspiration and expiration are the accompaniments of the distractions",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 31"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -1370,40 +936,26 @@
     "verse": 32,
     "original": "तत्प्रतिषेधार्थमेकतत्त्वाभ्यासः",
     "transliteration": "tatpratiṣedhārthamekatattvābhyāsaḥ",
-    "translation": "To overcome them, practice focus upon a single principle (ekatattva).",
-    "meaning": "One-pointed concentration dissolves scattered mental energy.",
+    "translation": "To check them [let there be] practice upon a single entity",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'To overcome them, practice focus upon a single principle (ekatattva).' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "To check them [let there be] practice upon a single entity",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 32"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -1414,40 +966,26 @@
     "verse": 33,
     "original": "मैत्रीकरुणामुदितोपेक्षाणां सुखदुःखपुण्यापुण्यविषयाणां भावनातश्चित्तप्रसादनम्",
     "transliteration": "maitrīkaruṇāmuditopekṣāṇāṃ sukhaduḥkhapuṇyāpuṇyaviṣayāṇāṃ bhāvanātaścittaprasādanam",
-    "translation": "By cultivating friendliness toward the happy, compassion for the suffering, joy toward the virtuous, and equanimity toward the unvirtuous, the mind becomes serene.",
-    "meaning": "The four Brahma-Viharas for emotional purification and social harmony.",
+    "translation": "By the cultivation of friendliness towards happiness, and compassion towards pain, and joy towards merit, and indifference towards demerit",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'By cultivating friendliness toward the happy, compassion for the suffering, joy toward the virtuous, and equanimity toward the unvirtuous, the mind becomes serene.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "By the cultivation of friendliness towards happiness, and compassion towards pain, and joy towards merit, and indifference towards demerit",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 33"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -1458,40 +996,26 @@
     "verse": 34,
     "original": "प्रच्छर्दनविधारणाभ्यां वा प्राणस्य",
     "transliteration": "pracchardanavidhāraṇābhyāṃ vā prāṇasya",
-    "translation": "Or mental serenity is attained by the rhythmic exhalation and retention of breath.",
-    "meaning": "Pranayama as an immediate regulator of mental agitation.",
+    "translation": "Or [the yogin attains the undisturbed calm of the mind-stuff] by expulsion and retention of breath.",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'Or mental serenity is attained by the rhythmic exhalation and retention of breath.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "Or [the yogin attains the undisturbed calm of the mind-stuff] by expulsion and retention of breath.",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 34"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -1502,40 +1026,26 @@
     "verse": 35,
     "original": "विषयवती वा प्रवृत्तिरुत्पन्ना मनसः स्थितिस्निबन्धनी",
     "transliteration": "viṣayavatī vā pravṛttirutpannā manasaḥ sthitisnibandhanī",
-    "translation": "Or awareness of subtle sensory perceptions brings about stability of the mind.",
-    "meaning": "Concentration on higher sensory faculties steadies attention.",
+    "translation": "Or [he gains stability when] a sense-activity arises connected with an object [and] bringing the central-organ into a relation of stability.",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'Or awareness of subtle sensory perceptions brings about stability of the mind.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "Or [he gains stability when] a sense-activity arises connected with an object [and] bringing the central-organ into a relation of stability.",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 35"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -1546,40 +1056,26 @@
     "verse": 36,
     "original": "विशोका वा ज्योतिष्मती",
     "transliteration": "viśokā vā jyotiṣmatī",
-    "translation": "Or contemplation upon the sorrowless, effulgent inner light.",
-    "meaning": "Meditation on the luminous light of the spiritual heart (Hridaya).",
+    "translation": "Or an undistressed [and] luminous [sense-activity when arisen brings the central-organ into a relation of stability]",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'Or contemplation upon the sorrowless, effulgent inner light.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "Or an undistressed [and] luminous [sense-activity when arisen brings the central-organ into a relation of stability]",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 36"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -1590,40 +1086,26 @@
     "verse": 37,
     "original": "वीतरागविषयं वा चित्तम्",
     "transliteration": "vītarāgaviṣayaṃ vā cittam",
-    "translation": "Or by contemplating upon a mind that has transcended all attachments.",
-    "meaning": "Meditating upon enlightened sages who have conquered desire.",
+    "translation": "Or the mind-stuff [reaches the stable state] by having as its object [a mind-stuff] freed from passion",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'Or by contemplating upon a mind that has transcended all attachments.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "Or the mind-stuff [reaches the stable state] by having as its object [a mind-stuff] freed from passion",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 37"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -1634,40 +1116,26 @@
     "verse": 38,
     "original": "स्वप्ननिद्राज्ञानालम्बनं वा",
     "transliteration": "svapnanidrājñānālambanaṃ vā",
-    "translation": "Or by meditating on the knowledge revealed in dreams and deep sleep.",
-    "meaning": "Extracting spiritual insights from pure dream states.",
+    "translation": "Or [the mind-stuff reaches the stable state] by having as the supporting-object a perception in dream or in sleep",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'Or by meditating on the knowledge revealed in dreams and deep sleep.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "Or [the mind-stuff reaches the stable state] by having as the supporting-object a perception in dream or in sleep",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 38"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -1678,40 +1146,26 @@
     "verse": 39,
     "original": "यथाभिमतध्यानाद्वा",
     "transliteration": "yathābhimatadhyānādvā",
-    "translation": "Or by meditating upon whatever divine object or principle is inspiring to oneself.",
-    "meaning": "Freedom of choice in selecting an object of devotion (Ishta Devata).",
+    "translation": "Or [the mind-stuff reaches the stable state] by contemplation upon any such an object as is desired.",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'Or by meditating upon whatever divine object or principle is inspiring to oneself.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "Or [the mind-stuff reaches the stable state] by contemplation upon any such an object as is desired.",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 39"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -1722,40 +1176,26 @@
     "verse": 40,
     "original": "परमाणुपरममहत्त्वान्तोऽस्य वशीकारः",
     "transliteration": "paramāṇuparamamahattvānto'sya vaśīkāraḥ",
-    "translation": "The yogi's mastery extends from the infinitesimal atom to the infinitely great cosmos.",
-    "meaning": "The scope of mental mastery spanning all dimensions of reality.",
+    "translation": "His mastery extends from the smallest atom to the greatest magnitude",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'The yogi's mastery extends from the infinitesimal atom to the infinitely great cosmos.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "His mastery extends from the smallest atom to the greatest magnitude",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 40"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -1766,40 +1206,26 @@
     "verse": 41,
     "original": "क्षीणवृत्तेरभिजातस्येव मणेर्ग्रहीतृग्रहणग्राह्येषु तत्स्थतदञ्जनता समापत्तिः",
     "transliteration": "kṣīṇavṛtterabhijātasyeva maṇergrahītṛgrahaṇagrāhyeṣu tatsthatadañjanatā samāpattiḥ",
-    "translation": "When fluctuations dwindle, the mind becomes like transparent crystal, taking on the color of whatever it reflects—whether knower, knowing, or known.",
-    "meaning": "The crystalline clarity of Samapatti (cognitive absorption).",
+    "translation": "[The mind-stuff] from which, as from a precious gem, fluctuations have dwindled away, reaches the balanced-state, which, in the case of the knower or of the process-of-knowing or of the object-to-be-known, is in the state of resting upon [one] of these [three] and in the state of being tinged by [one] of these [three]",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'When fluctuations dwindle, the mind becomes like transparent crystal, taking on the color of whatever it reflects—whether knower, knowing, or known.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "[The mind-stuff] from which, as from a precious gem, fluctuations have dwindled away, reaches the balanced-state, which, in the case of the knower or of the process-of-knowing or of the object-to-be-known, is in the state of resting upon [one] of these [three] and in the state of being tinged by [one] of these [three]",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 41"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -1810,40 +1236,26 @@
     "verse": 42,
     "original": "तत्र शब्दार्थज्ञानविकल्पैः संकीर्णा सवितर्का समापत्तिः",
     "transliteration": "tatra śabdārthajñānavikalpaiḥ saṃkīrṇā savitarkā samāpattiḥ",
-    "translation": "Savitarka absorption is that wherein word, meaning, and idea are intermingled with conceptualization.",
-    "meaning": "First stage of absorption with conceptual verbal overlays.",
+    "translation": "Of [these balanced-states] the state-balanced with deliberation is confused by reason of predicate-relations between words and intended-objects and",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'Savitarka absorption is that wherein word, meaning, and idea are intermingled with conceptualization.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "Of [these balanced-states] the state-balanced with deliberation is confused by reason of predicate-relations between words and intended-objects and",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 42"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -1854,40 +1266,26 @@
     "verse": 43,
     "original": "स्मृतिपरिशुद्धौ स्वरूपशून्येवार्थमात्रनिर्भासा निर्वितर्का",
     "transliteration": "smṛtipariśuddhau svarūpaśūnyevārthamātranirbhāsā nirvitarkā",
-    "translation": "Nirvitarka absorption is when memory is purified and the object alone shines forth, as if empty of own-form.",
-    "meaning": "Absorption without verbal concepts, perceiving the object directly.",
+    "translation": "When the memory is quite purified, [that balanced- state] — which is, as it were, empty of itself and which brightens [into conscious knowledge] as the intended-object and nothing more — is super-deliberative",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'Nirvitarka absorption is when memory is purified and the object alone shines forth, as if empty of own-form.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "When the memory is quite purified, [that balanced- state] — which is, as it were, empty of itself and which brightens [into conscious knowledge] as the intended-object and nothing more — is super-deliberative",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 43"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -1898,40 +1296,26 @@
     "verse": 44,
     "original": "एतयैव सविचारा निर्विचारा च सूक्ष्मविषया व्याख्याता",
     "transliteration": "etayaiva savicārā nirvicārā ca sūkṣmaviṣayā vyākhyātā",
-    "translation": "By this, the reflective (savicara) and non-reflective (nirvicara) absorptions on subtle objects are also explained.",
-    "meaning": "Extending absorption from gross physical forms to subtle energetic principles (Tanmatras).",
+    "translation": "By this same [balanced-state] the reflective and the super-reflective [balanced-states] are also explained",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'By this, the reflective (savicara) and non-reflective (nirvicara) absorptions on subtle objects are also explained.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "By this same [balanced-state] the reflective and the super-reflective [balanced-states] are also explained",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 44"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -1942,40 +1326,26 @@
     "verse": 45,
     "original": "सूक्ष्मविषयत्वं चालिङ्गपर्यवसानम्",
     "transliteration": "sūkṣmaviṣayatvaṃ cāliṅgaparyavasānam",
-    "translation": "The subtlety of objects extends up to the unmanifest ground of nature (Alinga / Prakriti).",
-    "meaning": "The ladder of subtle perception culminating in primordial Nature.",
+    "translation": "The subtile object also terminates in unresoluble-primary-matter (alinga).",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'The subtlety of objects extends up to the unmanifest ground of nature (Alinga / Prakriti).' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "The subtile object also terminates in unresoluble-primary-matter (alinga).",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 45"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -1986,40 +1356,26 @@
     "verse": 46,
     "original": "ता एव सबीजः समाधिः",
     "transliteration": "tā eva sabījaḥ samādhiḥ",
-    "translation": "These stages indeed constitute Samadhi with seed (Sabija Samadhi).",
-    "meaning": "Absorption that still contains latent seeds of future karma.",
+    "translation": "These same [balanced-states] are the seeded concentration",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'These stages indeed constitute Samadhi with seed (Sabija Samadhi).' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "These same [balanced-states] are the seeded concentration",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 46"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -2030,40 +1386,26 @@
     "verse": 47,
     "original": "निर्विचारवैशारद्येऽध्यात्मप्रसादः",
     "transliteration": "nirvicāravaiśāradye'dhyātmaprasādaḥ",
-    "translation": "Upon gaining consummate purity in Nirvicara absorption, inner spiritual illumination dawns.",
-    "meaning": "Clarity of the spiritual intellect (Adhyatma-prasada).",
+    "translation": "When there is the clearness of the super-reflective [balanced-state, the yogin gains] internal undisturbed calm.",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'Upon gaining consummate purity in Nirvicara absorption, inner spiritual illumination dawns.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "When there is the clearness of the super-reflective [balanced-state, the yogin gains] internal undisturbed calm.",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 47"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -2074,40 +1416,26 @@
     "verse": 48,
     "original": "ऋतम्भरा तत्र प्रज्ञा",
     "transliteration": "ṛtambharā tatra prajñā",
-    "translation": "In that luminous state, wisdom is truth-bearing (Ritambhara).",
-    "meaning": "Direct perception of cosmic truth untainted by speculation.",
+    "translation": "In this [concentrated mind-stuff] the insight is truth-bearing",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'In that luminous state, wisdom is truth-bearing (Ritambhara).' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "In this [concentrated mind-stuff] the insight is truth-bearing",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 48"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -2118,40 +1446,26 @@
     "verse": 49,
     "original": "श्रुतानुमानप्रज्ञाभ्यामन्यविषया विशेषार्थत्वात्",
     "transliteration": "śrutānumānaprajñābhyāmanyaviṣayā viśeṣārthatvāt",
-    "translation": "Its scope is distinct from wisdom gained through scripture or inference, for it pertains to the unique particularity of things.",
-    "meaning": "Experiential knowledge transcends book learning and logic.",
+    "translation": "Has another object than the insight resulting from things heard or from inferences, inasmuch as its intended-object is a particular",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'Its scope is distinct from wisdom gained through scripture or inference, for it pertains to the unique particularity of things.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "Has another object than the insight resulting from things heard or from inferences, inasmuch as its intended-object is a particular",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 49"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -2162,40 +1476,26 @@
     "verse": 50,
     "original": "तज्जः संस्कारोऽन्यसंस्कारप्रतिबन्धी",
     "transliteration": "tajjaḥ saṃskāro'nyasaṃskārapratibandhī",
-    "translation": "The latent impression born of this truth-bearing wisdom neutralizes all other impressions.",
-    "meaning": "Divine impressions counteract and dissolve past binding karmas.",
+    "translation": "The subliminal-impression produced by this [super-reflective balanced-state] is hostile to other subliminal -impressions",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'The latent impression born of this truth-bearing wisdom neutralizes all other impressions.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "The subliminal-impression produced by this [super-reflective balanced-state] is hostile to other subliminal -impressions",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 50"
+        },
+        "review": "sampled"
       }
     ]
   },
@@ -2206,40 +1506,26 @@
     "verse": 51,
     "original": "तस्यापि निरोधे सर्वनिरोधान्निर्बीजः समाधिः",
     "transliteration": "tasyāpi nirodhe sarvanirodhānnirbījaḥ samādhiḥ",
-    "translation": "When even that impression is stilled, everything is stilled, and seedless absorption (Nirbija Samadhi) is realized.",
-    "meaning": "The ultimate culmination of Raja Yoga: final emancipation (Kaivalya).",
+    "translation": "When this [subliminal-impression] also is restricted, since all is restricted, [the yogin gains] seedless concentration.",
+    "meaning": "",
     "layers": [
       {
-        "author": "vyasa",
-        "author_name": "Veda Vyāsa",
-        "author_label": "Vyāsa Bhāṣya",
+        "author": "woods",
+        "author_name": "James Haughton Woods",
+        "author_label": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
         "lang": "en",
-        "type": "commentary",
-        "content": "Vyasa expounds this sutra as foundational to the spiritual psychology of Raja Yoga, demonstrating how consciousness transcends its modifications to attain Kaivalya."
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "Swami Vivekānanda",
-        "author_label": "Raja Yoga (1896)",
-        "lang": "en",
-        "type": "commentary",
-        "content": "Swami Vivekananda explains: 'When even that impression is stilled, everything is stilled, and seedless absorption (Nirbija Samadhi) is realized.' In his commentary, he shows that the mind is like a lake; when the waves (vrittis) are stilled, the true pearl of the soul is seen."
-      },
-      {
-        "author": "vyasa",
-        "author_name": "वेदव्यास",
-        "author_label": "व्यास भाष्य",
-        "lang": "hi",
-        "type": "commentary",
-        "content": "व्यास भाष्य के अनुसार यह सूत्र चित्त की वृत्तियों के निरोध और पुरुष के स्वरूप में प्रतिष्ठा का मार्ग प्रशस्त करता है।"
-      },
-      {
-        "author": "vivekananda",
-        "author_name": "स्वामी विवेकानंद",
-        "author_label": "राजयोग समीक्षा",
-        "lang": "mr",
-        "type": "commentary",
-        "content": "स्वामी विवेकानंद स्पष्ट करतात की चित्ताच्या सर्व लाटा शांत झाल्याशिवाय आत्म्याचे शुद्ध दर्शन घडणे शक्य नाही."
+        "type": "translation",
+        "content": "When this [subliminal-impression] also is restricted, since all is restricted, [the yogin gains] seedless concentration.",
+        "source": {
+          "source_id": "ys-woods-1914-sutra-en",
+          "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), 'Translation of the Yoga-sutras without the comment' (sutra translation)",
+          "edition": "Harvard University Press, Cambridge, Mass., 1914",
+          "translator_or_editor": "J. H. Woods",
+          "year": 1914,
+          "licence": "public-domain",
+          "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker i. 51"
+        },
+        "review": "sampled"
       }
     ]
   }

@@ -90,8 +90,10 @@ def promote_verse(v: dict, layers: list[dict]) -> dict:
     for key, lang in (("translation_hi", "hi"), ("translation_mr", "mr")):
         if key in out:
             out[key] = first_content(layers, lang)
+    # Owner decision 10 Dec 2026: nothing unsourced is served in a promoted book.
+    # No word-meaning source exists yet, so every meaning field is cleared.
     for key in ("meaning", "meaning_hi", "meaning_mr"):
-        if isinstance(out.get(key), str) and FILLER in out[key]:
+        if isinstance(out.get(key), str):
             out[key] = ""
     out.pop("commentaries", None)  # lib/data-service.ts falls back to `commentaries` when `layers` is empty
     meta = out.get("ai_metadata")
@@ -111,6 +113,7 @@ def counts(verses: list[dict]) -> dict[str, int]:
         "verses_with_translation": sum(1 for v in verses if str(v.get("translation") or "").strip()),
         "filler_meanings": sum(1 for v in verses for k in ("meaning", "meaning_hi", "meaning_mr") if FILLER in str(v.get(k) or "")),
         "commentaries_keys": sum(1 for v in verses if v.get("commentaries")),
+        "unsourced_meanings": sum(1 for v in verses for k in ("meaning", "meaning_hi", "meaning_mr") if str(v.get(k) or "").strip()),
     }
 
 
