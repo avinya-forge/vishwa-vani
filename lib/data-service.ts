@@ -11,6 +11,7 @@ import type { VedicText } from './texts';
 import { VEDIC_LIBRARY } from './texts';
 import { getVersesFromLakeServer } from './server-lake';
 import type { NVFLayer, NVFVerse } from '../types/nvf';
+import { filterOriginalLayers, cleanMeaning } from './commentary-guard';
 
 const BRACKET_LABEL = /^\[([^\]]+)\]\s*/;
 
@@ -235,10 +236,15 @@ export class VedicDataService {
   }
 
   private async enrichVerses(verses: unknown[], includeAI: boolean = false): Promise<EnrichedVerse[]> {
-    return verses.map(verse => {
+    // CONT-006: hide templated or placeholder layers (see lib/commentary-guard.ts)
+    const allLayers = filterOriginalLayers(verses.map(verse => {
       const v = verse as Record<string, unknown>;
       const fromLayers = normalizeLayers(v.layers);
-      const layers = fromLayers.length > 0 ? fromLayers : normalizeLayers(v.commentaries);
+      return fromLayers.length > 0 ? fromLayers : normalizeLayers(v.commentaries);
+    }));
+    return verses.map((verse, index) => {
+      const v = verse as Record<string, unknown>;
+      const layers = allLayers[index];
       const enriched: EnrichedVerse = {
         id: (v.id || v.verse_id) as string,
         text_slug: (v.text_slug as string) || '',
@@ -246,7 +252,7 @@ export class VedicDataService {
         verse: (v.verse !== undefined ? v.verse : v.verse_num) as string | number,
         original: (v.original || v.original_sanskrit || v.sanskrit) as string,
         transliteration: (v.transliteration || v.iast) as string | undefined,
-        translation: (v.translation || v.meaning || layers.find((l) => l.type === 'translation')?.content) as string | undefined,
+        translation: (v.translation || cleanMeaning(v.meaning) || layers.find((l) => l.type === 'translation')?.content) as string | undefined,
         layers: this.pruneLayersToTwoAuthors(layers as unknown as Record<string, unknown>[]),
         uiMetadata: {
           readingTime: this.calculateReadingTime(verse as Record<string, unknown>),

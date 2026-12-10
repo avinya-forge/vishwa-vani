@@ -10,6 +10,8 @@ interface VerseCommentarySectionProps {
   getLanguageLabel: (lang: string) => string;
   cleanText: (txt: string) => string;
   verseId: string;
+  /** False when the verse has no sourced commentary layer at all (all hidden or none exist). */
+  hasAnyCommentary?: boolean;
 }
 
 export default function VerseCommentarySection({
@@ -20,8 +22,19 @@ export default function VerseCommentarySection({
   normalizeScholarKey,
   getLanguageLabel,
   cleanText,
-  verseId
+  verseId,
+  hasAnyCommentary = true
 }: VerseCommentarySectionProps) {
+
+  if (!hasAnyCommentary) {
+    return (
+      <div className="px-4 sm:px-6 py-4 bg-stone-50/50 dark:bg-stone-800/20">
+        <p data-testid="no-sourced-commentary" className="text-[10px] text-stone-400 dark:text-stone-500 font-bold italic tracking-wide">
+          No sourced commentary yet.
+        </p>
+      </div>
+    );
+  }
 
   if (!commentaries || !Array.isArray(commentaries) || commentaries.length === 0) {
     if (scholarSelection.length > 0 && !scholarSelection.includes('none')) {

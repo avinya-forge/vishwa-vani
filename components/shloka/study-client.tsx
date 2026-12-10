@@ -1023,6 +1023,7 @@ export default function StudyClient({
                   getLanguageLabel={getLanguageLabel}
                   cleanText={cleanText}
                   verseId={v.id as string}
+                  hasAnyCommentary={layers.some((l: unknown) => (l as Record<string, unknown>).type === 'commentary' && !!(l as Record<string, unknown>).author)}
                 />
 
                 {/* 💎 Universal Vedic Knowledge Graph (ADR-008) Empirical Science Callout */}

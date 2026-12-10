@@ -3,7 +3,13 @@
 *Rewritten 10 Dec 2026 to match the code; the earlier text is in git history.*
 
 ## North star
-A free, trustworthy reader for the core Hindu scriptures. Every verse shown has its original text, IAST and a translation from a named public-domain or licensed edition. Commentary is shown only when it is the real text of the named author.
+A structured, per-shloka corpus of the core Hindu scriptures: all in one place, and all original. Owner decision, 10 Dec 2026: "We dont want fake commentary - we want original source and original commentaries all mapped for each shloka, so that its all in one-place - technically we are trying to structure the unstructured data."
+
+For each verse we hold:
+- the original text, from a named edition;
+- every original commentary and translation that exists for it.
+
+Each text record carries its author, work, edition, language, licence and a source reference (page, section or URL), and is mapped to its shloka. Generated or paraphrased text is never shown under a scholar's name. AI may only help to locate, align and OCR sources, and every result must carry provenance that a human can check. A verse with no sourced commentary says so.
 
 ## Target user
 Readers and students who speak English, Hindi or Marathi and want to read a verse and its meaning on a phone, and trust where the text comes from.
@@ -18,7 +24,7 @@ Numbers match the scorecard in [`docs/roadmap.md`](./roadmap.md).
 Corpus: Bhagavad Gita, Yoga Sutras, Isha Upanishad, Kena Upanishad. Other books are labelled "Excerpt (N of about M verses)" or hidden.
 1. **C1 Reader.** Library → book → chapter → verse. Works on mobile, uses `lang` attributes, and returns real 404s.
 2. **C2 Sourced translation.** Every translation shows its edition, translator and licence. Text without a source is hidden.
-3. **C3 Attributed commentary or none.** Commentary appears only when it is the verified text of the named author. Any AI text is labelled "AI summary" and never carries a scholar's name.
+3. **C3 Attributed commentary or none.** Commentary appears only when it is the verified original text of the named author, with its edition and source reference. Templated or generated text is hidden. Any AI text is labelled "AI summary" and never carries a scholar's name.
 4. **C4 Search.** Keyword search across verses. Matching ignores diacritics and works for IAST and Devanagari.
 5. **C5 Hindi and Marathi.** Sourced Hindi and Marathi verse translations for the Gita. If none are available, the UI says so.
 6. **C6 Content gate.** A CI check blocks duplicate translations, placeholders, templated layers and missing provenance.
