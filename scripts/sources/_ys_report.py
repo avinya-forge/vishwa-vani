@@ -9,11 +9,11 @@ GOLD = C.gold_ids()
 SRC = {
  "ys-sutra-text-sa": dict(kind="verse_text", lang="sa", author="Patañjali", work="Yogasūtra (sūtra text, IAST) from GRETIL's Yogasūtra with Bhāṣya e-text",
    edition="Kāśinātha Śāstrī Āgāśe, Ānandāśrama Sanskrit Series 47, Pune 1904; GRETIL e-text input by Philipp A. Maas, 2020-07-31", ed="Philipp A. Maas (e-text); K. S. Agashe (edition)", year=1904,
-   licence="public-domain-work-digital-edition-terms-checked", ev=C.GRETIL_LICENCE, urls=[C.GRETIL_URL_BHASYA, C.GRETIL_URL_SUTRA],
+   licence="cc-by-nc-sa-4.0", ev=C.GRETIL_LICENCE, urls=[C.GRETIL_URL_BHASYA, C.GRETIL_URL_SUTRA],
    parser="scripts/sources/ys_sutra_text_sa.py", bronze=["sa_pataJjali-yogasUtra-with-bhASya.txt", "sa_pataJjali-yogasUtra.txt"]),
  "ys-vyasa-bhashya-sa": dict(kind="commentary", lang="sa", author="Vyāsa", work="Yogabhāṣya (Pātañjalayogaśāstra), IAST, from GRETIL",
    edition="Kāśinātha Śāstrī Āgāśe, Ānandāśrama Sanskrit Series 47, Pune 1904; GRETIL e-text input by Philipp A. Maas, 2020-07-31", ed="Philipp A. Maas (e-text); K. S. Agashe (edition)", year=1904,
-   licence="public-domain-work-digital-edition-terms-checked", ev=C.GRETIL_LICENCE, urls=[C.GRETIL_URL_BHASYA],
+   licence="cc-by-nc-sa-4.0", ev=C.GRETIL_LICENCE, urls=[C.GRETIL_URL_BHASYA],
    parser="scripts/sources/ys_vyasa_bhashya_sa.py", bronze=["sa_pataJjali-yogasUtra-with-bhASya.txt"]),
  "ys-woods-1914-sutra-en": dict(kind="translation", lang="en", author="James Haughton Woods", work="The Yoga-System of Patanjali (Harvard Oriental Series 17), sutra translation",
    edition="Harvard University Press, Cambridge, Mass., 1914; OCR text from archive.org item yogasystemofpata00wooduoft", ed="J. H. Woods", year=1914, licence="public-domain",
