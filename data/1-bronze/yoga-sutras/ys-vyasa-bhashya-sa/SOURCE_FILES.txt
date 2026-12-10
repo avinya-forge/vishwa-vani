@@ -1,0 +1,1 @@
+sa_pataJjali-yogasUtra-with-bhASya.txt	url=https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_pataJjali-yogasUtra-with-bhASya.txt	retrieved_at=2026-12-10T16:25:05Z	sha256=2c4cc34c455123a1f8ef86cd628211047542a933ee4b669659b799d6b9dfd94e	bytes=145716

@@ -1,0 +1,24 @@
+{
+ "source_id": "ys-sutra-text-sa",
+ "book": "yoga-sutras",
+ "kind": "verse_text",
+ "lang": "sa",
+ "author": "Patañjali",
+ "work": "Yogasūtra (sūtra text, IAST) from GRETIL's Yogasūtra with Bhāṣya e-text",
+ "edition": "Kāśinātha Śāstrī Āgāśe, Ānandāśrama Sanskrit Series 47, Pune 1904; GRETIL e-text input by Philipp A. Maas, 2020-07-31",
+ "translator_or_editor": "Philipp A. Maas (e-text); K. S. Agashe (edition)",
+ "year": 1904,
+ "licence": "public-domain-work-digital-edition-terms-checked",
+ "licence_evidence": "GRETIL file header (sa_pataJjali-yogasUtra-with-bhASya.txt, version 2020-07-31, input by Philipp A. Maas): 'This e-text was provided to GRETIL in good faith that no copyright rights have been infringed. If anyone wishes to assert copyright over this file, please contact the GRETIL management ... The file will be immediately removed pending resolution of the claim. Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.' Underlying work: Patanjali and Vyasa (ancient, public domain) in the 1904 Anandashrama Sanskrit Series 47 edition (Kashinatha Shastri Agashe; public domain). OWNER DECISION NEEDED: the digital edition is offered under CC BY-NC-SA 4.0 (NonCommercial, ShareAlike).",
+ "urls": [
+  "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_pataJjali-yogasUtra-with-bhASya.txt",
+  "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_pataJjali-yogasUtra.txt"
+ ],
+ "retrieved_at": "2026-12-10T16:24:25Z",
+ "parser": "scripts/sources/ys_sutra_text_sa.py",
+ "coverage": {
+  "expected": 195,
+  "records": 195,
+  "gaps": []
+ }
+}
