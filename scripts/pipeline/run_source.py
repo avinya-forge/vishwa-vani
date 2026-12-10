@@ -3,14 +3,17 @@
 
     python3 -I scripts/pipeline/run_source.py sources/<source-id>.toml [--check] [--write]
 
---check  compare with the existing silver file and exit 1 on any difference (default)
---write  overwrite the silver file
+--check    compare with the existing silver file and exit 1 on any difference (default)
+--write    overwrite the silver file
+--fetch    download missing bronze files first (allow-listed hosts only)
+--inspect  print a numbered sample of blocks from each bronze file and exit
 """
 import json
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from engine.acquire import acquire, inspect  # noqa: E402
 from engine.structure import ROOT, load_config, structure, write_silver  # noqa: E402
 
 
@@ -20,6 +23,15 @@ def main(argv: list[str]) -> int:
         print(__doc__)
         return 2
     cfg = load_config(Path(paths[0]))
+    if "--fetch" in argv:
+        for line in acquire(cfg):
+            print(line)
+    if "--inspect" in argv:
+        rx = cfg.get("blocks", {}).get("regex", r"<p[^>]*>(.*?)</p>")
+        for f in cfg["files"]:
+            print(f"== {f['path']}")
+            print(inspect(ROOT / f["path"], rx))
+        return 0
     recs, stats = structure(cfg)
     for unit, vs in stats["per_unit"].items():
         print(f"unit {unit}: {len(vs)} verses parsed" + (f" ({vs[0]}..{vs[-1]})" if vs else ""))
