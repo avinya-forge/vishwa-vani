@@ -6,9 +6,27 @@
     "verse": 1,
     "original": "जन्मौषधिमन्त्रतपःसमाधिजाः सिद्धयः",
     "transliteration": "janmauṣadhimantratapaḥsamādhijāḥ siddhayaḥ",
-    "translation": "Perfections proceed from birth or from drugs or from spells or from self-castigation or from concentration",
+    "translation": "The Siddhis (powers) are attained by birth, chemical means, power of words, mortification, or concentration.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "The Siddhis (powers) are attained by birth, chemical means, power of words, mortification, or concentration.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 1; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -24,6 +42,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 1"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Sometimes a man is born with the Siddhis, powers, of course, those he had earned in his previous incarnation. This time he is born, as it were, to enjoy the fruits of them. It is said of Kapila, the great father of the Sankhya philosophy, that he was a born Siddha, which means literally a man who has attained to success. The Yogis claim that these powers can be gained by chemical means. All of you know that chemistry originally began as alchemy; men went in search of the philosopher's stone and elixirs of life, and so forth. In India there was a sect called the Rāsāyanas. Their idea was that ideality, knowledge, spirituality, and religion were all very right, but that the body was the only instrument by which to attain to all these. If the body came to an end every now and again, it would take so much more time to attain to the goal. For instance, a man wants to practise Yoga, or wants to become spiritual. Before he has advanced very far he dies. Then he takes another body and begins again, then dies, and so on. In this way much time will be lost in dying and being born again. If the body could be made strong and perfect, so that it would get rid of birth and death, we should have so much more time to become spiritual. So these Rasayanas say, first make the body very strong. They claim that this body can be made immortal. Their idea is that if the mind manufactures the body, and if it be true that each mind is only one outlet to the infinite energy, there should be no limit to each outlet getting any amount of power from outside. Why is it impossible to keep our bodies all the time? We have to manufacture all the bodies that we ever have. As soon as this body dies, we shall have to manufacture another. If we can do that, why cannot we do it just here and now, without getting out of the present body? The theory is perfectly correct. If it is possible that we live after death, and make other bodies, why is it impossible that we should have the power of making bodies here, without entirely dissolving this body, simply changing it continually? They also thought that in mercury and in sulphur was hidden the most wonderful power, and that by certain preparations of these a man could keep the body as long as he liked. Others believed that certain drugs could bring powers, such as flying through the air. Many of the most wonderful medicines of the present day we owe to the Rasayanas, notably the use of metals in medicine. Certain sects of Yogis claim that many of their principal teachers are still living in their old bodies. Patanjali, the great authority on Yoga, does not deny this. The power of words. There are certain sacred words called Mantras, which have power, when repeated under proper conditions, to produce these extraordinary powers. We are living in the midst of such a mass of miracles, day and night, that we do not think anything of them. There is no limit to man's power, the power of words and the power of mind. Mortification. You find that in every religion mortifications and asceticisms have been practised. In these religious conceptions the Hindus always go to the extremes. You will find men with their hands up all their lives, until their hands wither and die. Men keep standing, day and night, until their feet swell, and if they live, the legs become so stiff in this position that they can no more bend them, but have to stand all their lives. I once saw a man who had kept his hands raised in this way, and I asked him how it felt when he did it first. He said it was awful torture. It was such torture that he had to go to a river and put himself in water, and that allayed the pain for a little while. After a month he did not suffer much. Through such practices powers (Siddhis) can be attained. Concentration. Concentration is Samādhi, and that is Yoga proper; that is the principal theme of this science, and it is the highest means. The preceding ones are only secondary, and we cannot attain to the highest through them. Samadhi is the means through which we can gain anything and everything, mental, moral, or spiritual.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 1; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -54,9 +90,27 @@
     "verse": 2,
     "original": "जात्यन्तरपरिणामः प्रकृत्यापूरात्",
     "transliteration": "jātyantarapariṇāmaḥ prakṛtyāpūrāt",
-    "translation": "The mutation into another birth is the result of the filling in of the evolving-cause.",
+    "translation": "The change into another species is by the filling in of nature.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "The change into another species is by the filling in of nature.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 2; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -72,6 +126,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 2"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Patanjali has advanced the proposition that these powers come by birth, sometimes by chemical means, or through mortification. He also admits that this body can be kept for any length of time. Now he goes on to state what is the cause of the change of the body into another species. He says this is done by the filling in of nature, which he explains in the next aphorism.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 2; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -102,9 +174,27 @@
     "verse": 3,
     "original": "निमित्तमप्रयोजकं प्रकृतीनां वरणभेदस्तु ततः क्षेत्रिकवत्",
     "transliteration": "nimittamaprayojakaṃ prakṛtīnāṃ varaṇabhedastu tataḥ kṣetrikavat",
-    "translation": "The efficient cause gives no impulse to the evolving-causes but [the mutation] follows when the barrier [to the evolving-cause] is cut, as happens with the peasant",
+    "translation": "Good and bad deeds are not the direct causes in the transformations of nature, but they act as breakers of obstacles to the evolutions of nature: as a farmer breaks the obstacles to the course of water, which then runs down by its own nature.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "Good and bad deeds are not the direct causes in the transformations of nature, but they act as breakers of obstacles to the evolutions of nature: as a farmer breaks the obstacles to the course of water, which then runs down by its own nature.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 3; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -120,6 +210,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 3"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "The water for irrigation of fields is already in the canal, only shut in by gates. The farmer opens these gates, and the water flows in by itself, by the law of gravitation. So all progress and power are already in every man; perfection is man's nature, only it is barred in and prevented from taking its proper course. If anyone can take the bar off, in rushes nature. Then the man attains the powers which are his already. Those we call wicked become saints, as soon as the bar is broken and nature rushes in. It is nature that is driving us towards perfection, and eventually she will bring everyone there. All these practices and struggles to become religious are only negative work, to take off the bars, and open the doors to that perfection which is our birthright, our nature. Today the evolution theory of the ancient Yogis will be better understood in the light of modern research. And yet the theory of the Yogis is a better explanation. The two causes of evolution advanced by the moderns, viz. sexual selection and survival of the fittest, are inadequate. Suppose human knowledge to have advanced so much as to eliminate competition, both from the function of acquiring physical sustenance and of acquiring a mate. Then, according to the moderns, human progress will stop and the race will die. The result of this theory is to furnish every oppressor with an argument to calm the qualms of conscience. Men are not lacking, who, posing as philosophers, want to kill out all wicked and incompetent persons (they are, of course, the only judges of competency) and thus preserve the human race! But the great ancient evolutionist, Patanjali, declares that the true secret of evolution is the manifestation of the perfection which is already in every being; that this perfection has been barred and the infinite tide behind is struggling to express itself. These struggles and competitions are but the results of our ignorance, because we do not know the proper way to unlock the gate and let the water in. This infinite tide behind must express itself; it is the cause of all manifestation. Competitions for life or sex-gratification are only momentary, unnecessary, extraneous effects, caused by ignorance. Even when all competition has ceased, this perfect nature behind will make us go forward until everyone has become perfect. Therefore there is no reason to believe that competition is necessary to progress. In the animal the man was suppressed, but as soon as the door was opened, out rushed man. So in man there is the potential god, kept in by the locks and bars of ignorance. When knowledge breaks these bars, the god becomes manifest.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 3; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -150,9 +258,27 @@
     "verse": 4,
     "original": "निर्माणचित्तान्यस्मितामात्रात्",
     "transliteration": "nirmāṇacittānyasmitāmātrāt",
-    "translation": "Created mind-stuffs may result from the sense-of-personality and from this alone",
+    "translation": "From egoism alone proceed the created minds.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "From egoism alone proceed the created minds.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 4; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -168,6 +294,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 4"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "The theory of Karma is that we suffer for our good or bad deeds, and the whole scope of philosophy is to reach the glory of man. All the scriptures sing the glory of man, of the soul, and then, in the same breath, they preach Karma. A good deed brings such a result, and a bad deed such another, but if the soul can be acted upon by a good or a bad deed, the soul amounts to nothing. Bad deeds put a bar to the manifestation of the nature of the Purusha; good deeds take the obstacles off, and the glory of the Purusha becomes manifest. The Purusha itself is never changed. Whatever you do never destroys your own glory, your own nature, because the soul cannot be acted upon by anything, only a veil is spread before it, hiding its perfection. With a view to exhausting their Karma quickly, Yogis create Kāya-vyuha, or groups of bodies, in which to work it out. For all these bodies they create minds from egoism. These are called \"created minds\", in contradistinction to their original minds.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 4; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -198,9 +342,27 @@
     "verse": 5,
     "original": "प्रवृत्तिभेदे प्रयोजकं चित्तमेकमनेकेषाम्",
     "transliteration": "pravṛttibhede prayojakaṃ cittamekamanekeṣām",
-    "translation": "While there is a variety of actions, the mind-stuff which impels the many is one.",
+    "translation": "Though the activities of the different created minds are various, the one original mind is the controller of them all.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "Though the activities of the different created minds are various, the one original mind is the controller of them all.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 5; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -216,6 +378,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 5"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "These different minds, which act in these different bodies are called made-minds, and the bodies, made-bodies; that is, manufactured bodies and minds. Matter and mind are like two inexhaustible storehouses. When you become a Yogi, you learn the secret of their control. It was yours all the time, but you had forgotten it. When you become a Yogi, you recollect it. Then you can do anything with it, manipulate it in every way you like. The material out of which a manufactured mind is created is the very same material which is used for the macrocosm. It is not that mind is one thing and matter another, they are different aspects of the same thing. Asmitā, egoism, is the material, the fine state of existence out of which these made-minds and made-bodies of the Yogi are manufactured. Therefore, when the Yogi has found the secret of these energies of nature, he can manufacture any number of bodies or minds out of the substance known as egoism.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 5; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -246,9 +426,27 @@
     "verse": 6,
     "original": "तत्र ध्यानजमनाशयम्",
     "transliteration": "tatra dhyānajamanāśayam",
-    "translation": "Of these [five perfections] that which proceeds from contemplation leaves no latent-deposit",
+    "translation": "Among the various Chittas, that which is attained by Samadhi is desireless.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "Among the various Chittas, that which is attained by Samadhi is desireless.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 6; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -264,6 +462,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 6"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Among all the various minds that we see in various men, only that mind which has attained to Samadhi, perfect concentration, is the highest. A man who has attained certain powers through medicines, or through words, or through mortifications, still has desires, but that man who has attained to Samadhi through concentration is alone free from all desires.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 6; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -294,9 +510,27 @@
     "verse": 7,
     "original": "कर्माशुक्लाकृष्णं योगिनस्त्रिविधमितरेषाम्",
     "transliteration": "karmāśuklākṛṣṇaṃ yoginastrividhamitareṣām",
-    "translation": "The yogin's karma is neither-white-nor-black ; [the karma] of others is of three kinds",
+    "translation": "Works are neither black nor white for the Yogis; for others they are threefold — black, white, and mixed.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "Works are neither black nor white for the Yogis; for others they are threefold — black, white, and mixed.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 7; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -312,6 +546,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 7"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "When the Yogi has attained perfection, his actions, and the Karma produced by those actions, do not bind him, because he did not desire them. He just works on; he works to do good, and he does good, but does not care for the result, and it will not come to him. But, for ordinary men, who have not attained to the highest state, works are of three kinds, black (evil actions), white (good actions), and mixed.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 7; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -342,9 +594,27 @@
     "verse": 8,
     "original": "ततस्तद्विपाकानुगुणानामेवाभिव्यक्तिर्वासनानाम्",
     "transliteration": "tatastadvipākānuguṇānāmevābhivyaktirvāsanānām",
-    "translation": "As a result of this there follows the manifestation of those subconscious-impressions only which correspond to the fruition of their [karma]",
+    "translation": "From these threefold works are manifested in each state only those desires (which are) fitting to that state alone. (The others are held in abeyance for the time being.)",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "From these threefold works are manifested in each state only those desires (which are) fitting to that state alone. (The others are held in abeyance for the time being.)",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 8; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -360,6 +630,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 8"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Suppose I have made the three kinds of Karma, good, bad, and mixed, and suppose I die and become a god in heaven. The desires in a god body are not the same as the desires in a human body; the god body neither eats nor drinks. What becomes of my past unworked Karmas which produce as their effect the desire to eat and drink? Where would these Karmas go when I become a god? The answer is that desires can only manifest themselves in proper environments. Only those desires will come out for which the environment is fitted; the rest will remain stored up. In this life we have many godly desires, many human desires, many animal desires. If I take a god body, only the good desires will come up, because for them the environments are suitable. And if I take an animal body, only the animal desires will come up, and the good desires will wait. What does this show? That by means of environment we can check these desires. Only that Karma which is suited to and fitted for the environments will come out. This shows that the power of environment is the great check to control even Karma itself.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 8; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -390,9 +678,27 @@
     "verse": 9,
     "original": "जातिदेशकालव्यवहितानामप्यानन्तर्यं स्मृतिसंस्कारयोरेकरूपत्वात्",
     "transliteration": "jātideśakālavyavahitānāmapyānantaryaṃ smṛtisaṃskārayorekarūpatvāt",
-    "translation": "There is an uninterrupted-causal-relation [of subconscious-impressions], although remote in species and point-of-space and moment-of-time, by reason of the correspondence between memory and subliminal-impressions",
+    "translation": "There is consecutiveness in desires, even though separated by species, space, and time, there being identification of memory and impressions.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "There is consecutiveness in desires, even though separated by species, space, and time, there being identification of memory and impressions.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 9; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -408,6 +714,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 9"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Experiences becoming fine become impressions; impressions revivified become memory. The word memory here includes unconscious co-ordination of past experiences, reduced to impressions, with present conscious action. In each body, the group of impressions acquired in a similar body only becomes the cause of action in that body. The experiences of a dissimilar body are held in abeyance. Each body acts as if it were a descendant of a series of bodies of that species only; thus, consecutiveness of desires is not to be broken.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 9; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -438,9 +762,27 @@
     "verse": 10,
     "original": "तासामनादित्वं चाशिषो नित्यत्वात्",
     "transliteration": "tāsāmanāditvaṃ cāśiṣo nityatvāt",
-    "translation": "Furthermore the [subconscious-impressions] have no beginning [that we can set in time], since desire is permanent",
+    "translation": "Thirst for happiness being eternal, desires are without beginning.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "Thirst for happiness being eternal, desires are without beginning.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 10; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -456,6 +798,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 10"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "All experience is preceded by desire for happiness. There was no beginning of experience, as each fresh experience is built upon the tendency generated by past experience; therefore desire is without beginning.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 10; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -486,9 +846,27 @@
     "verse": 11,
     "original": "हेतुफलाश्रयालम्बनैः संगृहीतत्वादेषामभावे तदभावः",
     "transliteration": "hetuphalāśrayālambanaiḥ saṃgṛhītatvādeṣāmabhāve tadabhāvaḥ",
-    "translation": "Since [subconscious-impressions] are associated with cause and motive and mental-substrate and stimulus, if these cease to be, then those [subconscious-impressions] cease to be.",
+    "translation": "Being held together by cause, effect, support, and objects, in the absence of these is its absence.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "Being held together by cause, effect, support, and objects, in the absence of these is its absence.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 11; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -504,6 +882,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 11"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Desires are held together by cause and effect;[1] if a desire has been raised, it does not die without producing its effect. Then, again, the mind-stuff is the great storehouse, the support of all past desires reduced to Samskāra form; until they have worked themselves out, they will not die. Moreover, so long as the senses receive the external objects, fresh desires will arise. If it be possible to get rid of the cause, effect, support, and objects of desire, then alone it will vanish.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 11; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -534,9 +930,27 @@
     "verse": 12,
     "original": "अतीतानागतं स्वरूपतोऽस्त्यध्वभेदाद्धर्माणाम्",
     "transliteration": "atītānāgataṃ svarūpato'styadhvabhedāddharmāṇām",
-    "translation": "Past and future as such exist ; [therefore subconscious-impressions do not cease to be]. For the different time-forms belong to the external-aspects",
+    "translation": "The past and future exist in their own nature, qualities having different ways.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "The past and future exist in their own nature, qualities having different ways.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 12; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -552,6 +966,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 12"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "The idea is that existence never comes out of non-existence. The past and future, though not existing in a manifested form, yet exist in a fine form.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 12; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -582,9 +1014,27 @@
     "verse": 13,
     "original": "ते व्यक्तसूक्ष्मा गुणात्मानः",
     "transliteration": "te vyaktasūkṣmā guṇātmānaḥ",
-    "translation": "These [external-aspects with the three time-forms] are phenomenalized [individuals] or subtile [generic-forms] and their essence is the aspects (guna).",
+    "translation": "They are manifested or fine, being of the nature of the Gunas.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "They are manifested or fine, being of the nature of the Gunas.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 13; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -600,6 +1050,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 13"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "The Gunas are the three substances, Sattva, Rajas, and Tamas, whose gross state is the sensible universe. Past and future arise from the different modes of manifestation of these Gunas.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 13; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -630,9 +1098,27 @@
     "verse": 14,
     "original": "परिणामैकत्वाद्वस्तुतत्त्वम्",
     "transliteration": "pariṇāmaikatvād vastutattvam",
-    "translation": "The that-ness of a thing is due to a singleness of mutation.",
+    "translation": "The unity in things is from the unity in changes.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "The unity in things is from the unity in changes.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 14; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -648,6 +1134,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 14"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Though there are three substances, their changes being co-ordinated, all objects have their unity.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 14; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -678,9 +1182,27 @@
     "verse": 15,
     "original": "वस्तुसाम्ये चित्तभेदात्तयोर्विभक्तः पन्थाः",
     "transliteration": "vastusāmye cittabhedāttayorvibhaktaḥ panthāḥ",
-    "translation": "Because, while the [physical] thing remains the same, the mind-stuffs are different, [therefore the two are upon] distinct levels-of-existence.",
+    "translation": "Since perception and desire vary with regard to the same object, mind and object are of different nature.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "Since perception and desire vary with regard to the same object, mind and object are of different nature.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 15; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -696,6 +1218,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 15"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "That is, there is an objective world independent of our minds. This is a refutation of Buddhistic Idealism. Since different people look at the same thing differently, it cannot be a mere imagination of any particular individual.[2]",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 15; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -774,9 +1314,27 @@
     "verse": 17,
     "original": "तदुपरागापेक्षित्वाच्चित्तस्य वस्तु ज्ञाताज्ञातम्",
     "transliteration": "taduparāgāpekṣitvāccittasya vastu jñātājñātam",
-    "translation": "A thing is known or not known by virtue of its affecting [or not affecting] the mind-stuff",
+    "translation": "Things are known or unknown to the mind, being dependent on the colouring which they give to the mind.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "Things are known or unknown to the mind, being dependent on the colouring which they give to the mind.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 16; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -822,9 +1380,27 @@
     "verse": 18,
     "original": "सदा ज्ञाताश्चित्तवृत्तयस्तत्प्रभोः पुरुषस्यापरिणामित्वात्",
     "transliteration": "sadā jñātāścittavṛttayastatprabhoḥ puruṣasyāpariṇāmitvāt",
-    "translation": "Unintermittently the Master of that [mind-stuff] knows the fluctuations of mind-stuff [and thus] the Self undergoes-no-mutations.",
+    "translation": "The states of the mind are always known, because the lord of the mind, the Purusha, is unchangeable.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "The states of the mind are always known, because the lord of the mind, the Purusha, is unchangeable.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 17; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -840,6 +1416,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 18"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "The whole gist of this theory is that the universe is both mental and material. Both of these are in a continuous state of flux. What is this book? It is a combination of molecules in constant change. One lot is going out, and another coming in; it is a whirlpool, but what makes the unity? What makes it the same book? The changes are rhythmical; in harmonious order they are sending impressions to my mind, and these pieced together make a continuous picture, although the parts are continuously changing. Mind itself is continuously changing. The mind and body are like two layers in the same substance, moving at different rates of speed. Relatively, one being slower and the other quicker, we can distinguish between the two motions. For instance, a train is in motion, and a carriage is moving alongside it. It is possible to find the motion of both these to a certain extent. But still something else is necessary. Motion can only be perceived when there is something else which is not moving. But when two or three things are relatively moving, we first perceive the motion of the faster one, and then that of the slower ones. How is the mind to perceive? It is also in a flux. Therefore another thing is necessary which moves more slowly, then you must get to something in which the motion is still slower, and so on, and you will find no end. Therefore logic compels you to stop somewhere. You must complete the series by knowing something which never changes. Behind this never-ending chain of motion is the Purusha, the changeless, the colourless, the pure. All these impressions are merely reflected upon it, as a magic lantern throws images upon a screen, without in any way tarnishing it.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 17; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -870,9 +1464,27 @@
     "verse": 19,
     "original": "न तत्स्वाभासं दृश्यत्वात्",
     "transliteration": "na tatsvābhāsaṃ dṛśyatvāt",
-    "translation": "It does not illumine itself, since it is an object-for-sight.",
+    "translation": "The mind is not self-luminous, being an object.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "The mind is not self-luminous, being an object.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 18; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -888,6 +1500,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 19"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Tremendous power is manifested everywhere in nature, but it is not self-luminous, not essentially intelligent. The Purusha alone is self-luminous, and gives its light to everything. It is the power of the Purusha that is percolating through all matter and force.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 18; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -918,9 +1548,27 @@
     "verse": 20,
     "original": "एकसमये चोभयानवधारणम्",
     "transliteration": "ekasamaye cobhayānavadhāraṇam",
-    "translation": "And there cannot be a cognition of both [thinking-substance and thing] at the same time.",
+    "translation": "From its being unable to cognise both at the same time.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "From its being unable to cognise both at the same time.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 19; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -936,6 +1584,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 20"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "If the mind were self-luminous it would be able to cognise itself and its objects at the same time, which it cannot. When it cognises the object, it cannot reflect on itself. Therefore the Purusha is self-luminous, and the mind is not.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 19; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -966,9 +1632,27 @@
     "verse": 21,
     "original": "चित्तान्तरदृश्ये बुद्धिबुद्धेरतिप्रसङ्गः स्मृतिसंकरश्च",
     "transliteration": "cittāntaradṛśye buddhibuddheratiprasaṅgaḥ smṛtisaṃkaraśca",
-    "translation": "If [one mind-stuff] were the object-for-sight for another, there would be an infinite regress from one thinking-substance to another thinking-substance as well as confusion of memory",
+    "translation": "Another cognising mind being assumed, there will be no end to such assumptions, and confusion of memory will be the result.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "Another cognising mind being assumed, there will be no end to such assumptions, and confusion of memory will be the result.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 20; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -984,6 +1668,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 21"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Let us suppose there is another mind which cognises the ordinary mind, then there will have to be still another to cognise the former, and so there will be no end to it. It will result in confusion of memory, there will be no storehouse of memory.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 20; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -1014,9 +1716,27 @@
     "verse": 22,
     "original": "चितेरप्रतिसंक्रमायास्तदाकारापत्तौ स्वबुद्धिसंवेदनम्",
     "transliteration": "citerapratisaṃkramāyāstadākārāpattau svabuddhisaṃvedanam",
-    "translation": "The Intellect (citi) which unites not [with objects] is conscious of its own thinking-substance when [the mind-stuff] takes the form of that [thinking-substance by reflecting it]",
+    "translation": "The essence of knowledge (the Purusha) being unchangeable, when the mind takes its form, it becomes conscious.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "The essence of knowledge (the Purusha) being unchangeable, when the mind takes its form, it becomes conscious.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 21; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -1032,6 +1752,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 22"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Patanjali says this to make it more clear that knowledge is not a quality of the Purusha. When the mind comes near the Purusha it is reflected, as it were, upon the mind, and the mind, for the time being, becomes knowing and seems as if it were itself the Purusha.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 21; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -1062,9 +1800,27 @@
     "verse": 23,
     "original": "द्रष्टृदृश्योपरक्तं चित्तं सर्वार्थम्",
     "transliteration": "draṣṭṛdṛśyoparaktaṃ cittaṃ sarvārtham",
-    "translation": "Mind-stuff affected by the Seer and by the object-for-sight [leads to the perception of] all intended-objects.",
+    "translation": "Coloured by the seer and the seen the mind is able to understand everything.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "Coloured by the seer and the seen the mind is able to understand everything.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 22; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -1080,6 +1836,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 23"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "On one side of the mind the external world, the seen, is being reflected, and on the other, the seer is being reflected. Thus comes the power of all knowledge to the mind.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 22; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -1110,9 +1884,27 @@
     "verse": 24,
     "original": "तदसंख्येयवासनाभिश्चित्रमपि परार्थं संहत्यकारित्वात्",
     "transliteration": "tadasaṃkhyeyavāsanābhiścitramapi parārthaṃ saṃhatyakāritvāt",
-    "translation": "This [mind-stuff], although diversified by countless subconscious-impressions, exists for the sake of another, because its nature is to produce [things as] combinations",
+    "translation": "The mind, though variegated by innumerable desires, acts for another (the Purusha), because it acts in combination.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "The mind, though variegated by innumerable desires, acts for another (the Purusha), because it acts in combination.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 23; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -1128,6 +1920,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 24"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "The mind is a compound of various things and therefore it cannot work for itself. Everything that is a combination in this world has some object for that combination, some third thing for which this combination is going on. So this combination of the mind is for the Purusha.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 23; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -1158,9 +1968,27 @@
     "verse": 25,
     "original": "विशेषदर्शिन आत्मभावभावनाविनिवृत्तिः",
     "transliteration": "viśeṣadarśina ātmabhāvabhāvanāvinivṛttiḥ",
-    "translation": "For him who sees the distinction, pondering upon his own states-of-being ceases",
+    "translation": "For the discriminating, the perception of the mind as Atman ceases.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "For the discriminating, the perception of the mind as Atman ceases.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 24; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -1176,6 +2004,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 25"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Through discrimination the Yogi knows that the Purusha is not mind.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 24; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -1206,9 +2052,27 @@
     "verse": 26,
     "original": "तदा विवेकनिम्नं कैवल्यप्राग्भारं चित्तम्",
     "transliteration": "tadā vivekanimnaṃ kaivalyaprāgbhāraṃ cittam",
-    "translation": "Then the mind-stuff is borne down to discrimination, onward towards Isolation",
+    "translation": "Then, bent on discriminating, the mind attains the previous state of Kaivalya (isolation).[3]",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "Then, bent on discriminating, the mind attains the previous state of Kaivalya (isolation).[3]",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 25; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -1224,6 +2088,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 26"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Thus the practice of Yoga leads to discriminating power, to clearness of vision. The veil drops from the eyes, and we see things as they are. We find that nature is a compound, and is showing the panorama for the Purusha, who is the witness; that nature is not the Lord, that all the combinations of nature are simply for the sake of showing these phenomena to the Purusha, the enthroned king within. When discrimination comes by long practice, fear ceases, and the mind attains isolation.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 25; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -1254,9 +2136,27 @@
     "verse": 27,
     "original": "तच्छिद्रेषु प्रत्ययान्तराणि संस्कारेभ्यः",
     "transliteration": "tacchidreṣu pratyayāntarāṇi saṃskārebhyaḥ",
-    "translation": "In the intervals of this [mind-stuff] there are other presented-ideas [coming] from subliminal-impressions",
+    "translation": "The thoughts that arise as obstructions to that are from impressions.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "The thoughts that arise as obstructions to that are from impressions.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 26; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -1272,6 +2172,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 27"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "All the various ideas that arise, making us believe that we require something external to make us happy, are obstructions to that perfection. The Purusha is happiness and blessedness by its own nature. But that knowledge is covered over by past impressions. These impressions have to work themselves out.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 26; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -1302,9 +2220,27 @@
     "verse": 28,
     "original": "हानमेषां क्लेशवदुक्तम्",
     "transliteration": "hānameṣāṃ kleśavaduktam",
-    "translation": "The escape from these [subliminal-impressions] is described as being like [the escape from] the hindrances",
+    "translation": "Their destruction is in the same manner as of ignorance, egoism, etc., as said before (II.10).",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "Their destruction is in the same manner as of ignorance, egoism, etc., as said before (II.10).",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 27; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -1350,9 +2286,27 @@
     "verse": 29,
     "original": "प्रसंख्यानेऽप्यकुसीदस्य सर्वथा विवेकख्यातेर्धर्ममेघः समाधिः",
     "transliteration": "prasaṃkhyāne'pyakusīdasya sarvathā vivekakhyāterdharmameghaḥ samādhiḥ",
-    "translation": "For one who is not usurious even in respect of Elevation, there follows in every case as a result of discriminative discernment the concentration [called] Eain-cloud of [knowable] things",
+    "translation": "Even when arriving at the right discriminating knowledge of the essences, he who gives up the fruits, unto him comes, as the result of perfect discrimination, the Samadhi called the cloud of virtue.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "Even when arriving at the right discriminating knowledge of the essences, he who gives up the fruits, unto him comes, as the result of perfect discrimination, the Samadhi called the cloud of virtue.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 28; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -1368,6 +2322,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 29"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "When the Yogi has attained to this discrimination, all the powers mentioned in the last chapter come to him, but the true Yogi rejects them all. Unto him comes a peculiar knowledge, a particular light, called the Dharma-megha, the cloud of virtue. All the great prophets of the world whom history has recorded had this. They had found the whole foundation of knowledge within themselves. Truth to them had become real. Peace and calmness, and perfect purity became their own nature, after they had given up the vanities of powers.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 28; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -1398,9 +2370,27 @@
     "verse": 30,
     "original": "ततः क्लेशकर्मनिवृत्तिः",
     "transliteration": "tataḥ kleśakarmanivṛttiḥ",
-    "translation": "Then follows the cessation of the hindrances and of karma",
+    "translation": "From that comes cessation of pain and works.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "From that comes cessation of pain and works.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 29; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -1416,6 +2406,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 30"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "When that cloud of virtue has come, then no more is there fear of falling, nothing can drag the Yogi down. No more will there be evils for him. No more pains.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 29; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -1446,9 +2454,27 @@
     "verse": 31,
     "original": "तदा सर्वावरणमलापेतस्य ज्ञानस्यानन्त्याज्ज्ञेयमल्पम्",
     "transliteration": "tadā sarvāvaraṇamalāpetasya jñānasyānantyājjñeyamalpam",
-    "translation": "Then, because of the endlessness of knowledge from which all obscuring defilements have passed away, what is yet to be known amounts to little",
+    "translation": "The knowledge, bereft of covering and impurities, becoming infinite, the knowable becomes small.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "The knowledge, bereft of covering and impurities, becoming infinite, the knowable becomes small.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 30; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -1464,6 +2490,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 31"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Knowledge itself is there; its covering is gone. One of the Buddhistic scriptures defines what is meant by the Buddha (which is the name of a state) as infinite knowledge, infinite as the sky. Jesus attained to that and became the Christ. All of you will attain to that state. Knowledge becoming infinite, the knowable becomes small. The whole universe, with all its objects of knowledge, becomes as nothing before the Purusha. The ordinary man thinks himself very small, because to him the knowable seems to be infinite.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 30; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -1494,9 +2538,27 @@
     "verse": 32,
     "original": "ततः कृतार्थानां परिणामक्रमसमाप्तिर्गुणानाम्",
     "transliteration": "tataḥ kṛtārthānāṃ pariṇāmakramasamāptirguṇānām",
-    "translation": "When as a result of this the aspects {gum) have fulfilled their purpose, they attain to the limit of the sequence of mutations",
+    "translation": "Then are finished the successive transformations of the qualities, they having attained the end.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "Then are finished the successive transformations of the qualities, they having attained the end.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 31; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -1512,6 +2574,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 32"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Then all these various transformations of the qualities, which change from species to species, cease for ever.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 31; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -1542,9 +2622,27 @@
     "verse": 33,
     "original": "क्षणप्रतियोगी परिणामापरान्तनिर्ग्राह्यः क्रमः",
     "transliteration": "kṣaṇapratiyogī pariṇāmāparāntanirgrāhyaḥ kramaḥ",
-    "translation": "The positive correlate to the moment, recognized as such at the final limit of the mutation, is a sequence",
+    "translation": "The changes that exist in relation to moments and which are perceived at the other end (at the end of a series) are succession.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "The changes that exist in relation to moments and which are perceived at the other end (at the end of a series) are succession.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 32; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -1560,6 +2658,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 33"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Patanjali here defines the word succession, the changes that exist in relation to moments. While I think, many moments pass, and with each moment there is a change of idea, but I only perceive these changes at the end of a series. This is called succession, but for the mind that has realised omnipresence there is no succession. Everything has become present for it; to it the present alone exists, the past and future are lost. Time stands controlled, all knowledge is there in one second. Everything is known like a flash.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 32; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },
@@ -1590,9 +2706,27 @@
     "verse": 34,
     "original": "पुरुषार्थशून्यानां गुणानां प्रतिप्रसवः कैवल्यं स्वरूपप्रतिष्ठा वा चितिशक्तिरिति",
     "transliteration": "puruṣārthaśūnyānāṃ guṇānāṃ pratiprasavaḥ kaivalyaṃ svarūpapratiṣṭhā vā citiśaktiriti",
-    "translation": "Isolation is the inverse generation of the aspects, no longer provided with a purpose by the Self, or it is the Energy of Intellect grounded in itself.",
+    "translation": "The resolution in the inverse order of the qualities, bereft of any motive of action for the Purusha, is Kaivalya, or it is the establishment of the power of knowledge in its own nature.",
     "meaning": "",
     "layers": [
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+        "lang": "en",
+        "type": "translation",
+        "content": "The resolution in the inverse order of the qualities, bereft of any motive of action for the Purusha, is Kaivalya, or it is the establishment of the power of knowledge in its own nature.",
+        "source": {
+          "source_id": "ys-vivekananda-1896-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 33; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+        },
+        "review": "sampled"
+      },
       {
         "author": "woods",
         "author_name": "James Haughton Woods",
@@ -1608,6 +2742,24 @@
           "year": 1914,
           "licence": "public-domain",
           "source_ref": "archive.org yogasystemofpata00wooduoft djvu.txt, 'Translation of the Yoga-sutras', marker iv. 34"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "vivekananda",
+        "author_name": "Swami Vivekananda",
+        "author_label": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Nature's task is done, this unselfish task which our sweet nurse, nature, had imposed upon herself. She gently took the self-forgetting soul by the hand, as it were, and showed him all the experiences in the universe, all manifestations, bringing him higher and higher through various bodies, till his lost glory came back, and he remembered his own nature. Then the kind mother went back the same way she came, for others who also have lost their way in the trackless desert of life. And thus is she working, without beginning and without end. And thus through pleasure and pain, through good and evil, the infinite river of souls is flowing into the ocean of perfection, of self-realisation. Glory unto those who have realised their own nature. May their blessing be on us all!",
+        "source": {
+          "source_id": "ys-vivekananda-1896-comm-en",
+          "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+          "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+          "translator_or_editor": "Swami Vivekananda",
+          "year": 1896,
+          "licence": "public-domain",
+          "source_ref": "Raja-Yoga, ch. 4, aphorism 33; https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
         },
         "review": "sampled"
       },

@@ -33,3 +33,8 @@ What the first 17 agent runs did. This log is the evidence for [`data-agent-runb
 |---|---|---|---|---|
 | 18 | qwen2.5-coder:7b (Ollama, 22 GB RAM, about 6 tok/s) | Kena Müller from a stub (benchmark: answer known) | FAIL, 3/3 tries | Put a regex in the literal `slice`; wrong `counts` shape and id template; the Python error gave it nothing to act on → added a schema check with plain messages, the harness now finds the id mapping itself, and the prompt has one worked example |
 | 19 | same | same benchmark, after those fixes | **OK on try 1 (about 2 min)** | 35/35 texts identical to the hand-made parser's output. The model wrote parsing rules only |
+| 20 | qwen2.5-coder:7b | **New data:** Yoga Sutras, Vivekananda 1896 aphorism translation (4 Wikisource pages) | Parsing OK on try 1. The id mapping failed: Vivekananda numbers padas 3 and 4 as 56 and 33 (gold 55 and 34) | The model cannot fix edition numbering, and should not. Added `engine/align.py`, a global alignment against the Woods translation |
+| 21 | qwen2.5-coder:7b + aligner | same | OK on try 1; 194 records | The aligner was right on pada 3 (3.22 is an extra aphorism) but one place off on pada 4. A person corrected it: Vivekananda omits gold 4.16. Rows near a gap are now flagged REVIEW in the TOML, and a person must check them |
+| 22 | (derived, no model) | Vivekananda's comment from the same pages | 174 records | Config derived mechanically from the reviewed translation config (`verse.keep = "continuations"`, Devanagari lines skipped). The audit's 5-gram check gave a false fail on a 4-word record; fixed |
+
+**Process slip:** the lead started run 20 before adding its backlog item. `DATA-YS-02` was added afterwards. Rule for the loop: S0 must refuse a work order with no backlog ID.
