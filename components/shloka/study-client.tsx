@@ -14,6 +14,7 @@ import AdhyayaShareLink from './adhyaya-share-link'
 import SemanticExplorerDrawer from './semantic-explorer-drawer'
 import VerseBaseTranslation from './verse-base-translation'
 import VerseCommentarySection from './verse-commentary-section'
+import { SourcedTranslations, VerseTextCredit } from './provenance'
 import BedtimePlayer from '@/components/audio/bedtime-player'
 import { getKnowledgeTokensByScriptureAndVerse } from '@/lib/vedic-science'
 import { trackScholarSelection, trackLanguagePreference, trackBookmarkToggle } from '@/lib/analytics'
@@ -817,19 +818,22 @@ export default function StudyClient({
             return av - bv
           }).map((verse: unknown) => {
             const v = verse as Record<string, unknown>
+            const chapterVerseIds = new Set(verses.map((x: unknown) => String((x as Record<string, unknown>).id)))
             const layers = (v.layers || []) as Record<string, unknown>[]
             const meaning = String(v.translation || '')
 
             // Commentary layers — filter by selected scholar base key and language (Lean template: only show if explicitly selected)
             const candidateCommentaries = layers?.filter((l: unknown) => {
               const layer = l as Record<string, unknown>
-              if (scholarSelection.length === 0) return false // Lean template: hide commentaries if none selected
               if (layer.type !== 'commentary') return false
               if (!layer.author || !layer.content) return false
               if (languageSelection !== 'all') {
                 if (!layer.lang) return false
                 if (layer.lang !== languageSelection) return false
               }
+              // UI-PROV-01: every sourced layer is shown, whatever the scholar filter says
+              if (layer.source) return true
+              if (scholarSelection.length === 0) return false // Lean template: hide unsourced commentaries if none selected
               return scholarSelection.includes(normalizeScholarKey(layer.author as string))
             }) || []
 
@@ -840,6 +844,8 @@ export default function StudyClient({
                 const commentary = c as Record<string, unknown>
                 return {
                   ...commentary,
+                  // Render a covers group once: on covered verses shown on this page, point to the first verse
+                  _pointer: typeof commentary.inherited_from === 'string' && chapterVerseIds.has(commentary.inherited_from),
                   _relevanceScore: calculateTextOverlapScore(meaning as string, commentary.content as string),
                 }
               })
@@ -950,9 +956,13 @@ export default function StudyClient({
                     ) : null}
                   </div>
                 ) : null}
+                {v.original ? <VerseTextCredit textSlug={textSlug} /> : null}
+
+                {/* UI-PROV-01: sourced translations with provenance */}
+                <SourcedTranslations layers={layers} />
 
                 {/* Universal Translation (Always in English) */}
-                {(() => {
+                {!layers.some((l) => l.type === 'translation' && l.source) && (() => {
                   let englishTranslation = String(v.translation || v.meaning || '');
                   // Fallback: search layers if top-level translation is empty
                   if (!englishTranslation || englishTranslation.toLowerCase() === 'undefined') {

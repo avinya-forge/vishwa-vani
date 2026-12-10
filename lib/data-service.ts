@@ -242,6 +242,7 @@ export class VedicDataService {
       const fromLayers = normalizeLayers(v.layers);
       return fromLayers.length > 0 ? fromLayers : normalizeLayers(v.commentaries);
     }));
+    const inheritedByIndex = this.collectInheritedLayers(verses, allLayers as unknown as Record<string, unknown>[][]);
     return verses.map((verse, index) => {
       const v = verse as Record<string, unknown>;
       const layers = allLayers[index];
@@ -253,7 +254,10 @@ export class VedicDataService {
         original: (v.original || v.original_sanskrit || v.sanskrit) as string,
         transliteration: (v.transliteration || v.iast) as string | undefined,
         translation: (v.translation || cleanMeaning(v.meaning) || layers.find((l) => l.type === 'translation')?.content) as string | undefined,
-        layers: this.pruneLayersToTwoAuthors(layers as unknown as Record<string, unknown>[]),
+        layers: [
+          ...this.pruneLayersToTwoAuthors(layers as unknown as Record<string, unknown>[]),
+          ...(inheritedByIndex[index] || [])
+        ],
         uiMetadata: {
           readingTime: this.calculateReadingTime(verse as Record<string, unknown>),
           complexityScore: this.calculateComplexity(verse as Record<string, unknown>),
@@ -303,7 +307,37 @@ export class VedicDataService {
     };
   }
 
-  // Prunes layers to enforce the 2-author limit (Lean UI principle)
+  // UI-PROV-01: a passage stored on the first verse of a `covers` group is also attached
+  // (flag `inherited_from`) to the other verses of the group that have no own layer from that source.
+  private collectInheritedLayers(verses: unknown[], allLayers: Record<string, unknown>[][]): NVFLayer[][] {
+    const idOf = (verse: unknown) => {
+      const v = verse as Record<string, unknown>;
+      return String(v.id || v.verse_id || '');
+    };
+    const indexById = new Map<string, number>();
+    verses.forEach((verse, i) => indexById.set(idOf(verse), i));
+    const result: NVFLayer[][] = verses.map(() => []);
+    const hasOwn = (i: number, layer: Record<string, unknown>) =>
+      allLayers[i].some((o) => {
+        const a = o.source as Record<string, unknown> | undefined;
+        const b = layer.source as Record<string, unknown>;
+        return a?.source_id === b.source_id && o.type === layer.type && !o.inherited_from;
+      });
+    allLayers.forEach((layers, i) => {
+      for (const layer of layers) {
+        if (!layer.source || !Array.isArray(layer.covers)) continue;
+        for (const coveredId of layer.covers as string[]) {
+          const j = indexById.get(coveredId);
+          if (j === undefined || j === i || hasOwn(j, layer)) continue;
+          result[j].push({ ...(layer as unknown as NVFLayer), inherited_from: idOf(verses[i]) });
+        }
+      }
+    });
+    return result;
+  }
+
+  // Prunes unsourced layers to the 2-author limit (Lean UI principle).
+  // Layers with a `source` (UI-PROV-01) are never dropped.
   private pruneLayersToTwoAuthors(layers: Record<string, unknown>[]): NVFLayer[] {
     if (!layers || !Array.isArray(layers)) return [];
 
@@ -311,7 +345,7 @@ export class VedicDataService {
     const prunedLayers: NVFLayer[] = [];
 
     for (const layer of layers) {
-      if (!layer.author) {
+      if (layer.source || !layer.author) {
           prunedLayers.push(layer as unknown as NVFLayer);
           continue;
       }

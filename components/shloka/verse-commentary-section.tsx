@@ -1,5 +1,6 @@
 import React from 'react';
 import RatingTelemetry from './rating-telemetry';
+import { CoversNote, ProvenanceLine } from './provenance';
 
 interface VerseCommentarySectionProps {
   commentaries: unknown[];
@@ -61,9 +62,19 @@ export default function VerseCommentarySection({
               <span className="text-sm">{meta.icon}</span>
               <span className="text-[9px] font-black uppercase tracking-widest text-orange-700 dark:text-orange-500 break-words">{meta.label}</span>
             </div>
-            <p className="text-stone-700 dark:text-stone-300 leading-[1.8] text-[15px] sm:text-[17px] font-serif whitespace-pre-line break-words overflow-wrap-anywhere text-pretty">
+            <CoversNote layer={comment} />
+            {comment._pointer ? (
+              <p data-testid="covers-pointer" className="text-[12px] text-stone-500 dark:text-stone-400">
+                Commentary shown under verse {String(comment.inherited_from).split('_').slice(1).join('.')}.
+              </p>
+            ) : (
+            <>
+            <p className={`text-stone-700 dark:text-stone-300 leading-[1.8] text-[15px] sm:text-[17px] ${comment.script === 'iast' ? 'font-sans' : 'font-serif'} whitespace-pre-line break-words overflow-wrap-anywhere text-pretty`}>
               {cleanText(comment.content as string)}
             </p>
+            </>
+            )}
+            <ProvenanceLine layer={comment} />
             <div className="mt-3">
               <RatingTelemetry verseId={verseId} scholarId={comment.author as string} language={(comment.lang as string) || 'en'} />
             </div>
