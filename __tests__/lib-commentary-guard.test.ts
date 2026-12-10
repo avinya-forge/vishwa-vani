@@ -59,3 +59,12 @@ describe('commentary guard (CONT-006, CONT-007)', () => {
     expect(out[0]).toEqual([])
   })
 })
+
+
+describe('sourced layers', () => {
+  it('never hides a layer that carries provenance, even if its key repeats', () => {
+    const sourced = { author: 'x', lang: 'en', type: 'commentary', content: 'Same opening words repeated across many verses here.', source: { source_id: 's' } } as any;
+    const lists = Array.from({ length: 6 }, () => [sourced]);
+    expect(filterOriginalLayers(lists).every((l) => l.length === 1)).toBe(true);
+  });
+});

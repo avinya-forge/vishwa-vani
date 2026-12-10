@@ -66,6 +66,8 @@ export function countLayerKeys(layerLists: NVFLayer[][]): Map<string, number> {
 }
 
 export function isTemplatedLayer(layer: NVFLayer, counts: Map<string, number>): boolean {
+  // A layer with provenance came from a named edition through the PIPE-001 pipeline; never hide it.
+  if (layer.source) return false;
   if (isPlaceholderText(layer.content)) return true;
   if (!layer.author) return false;
   const k = layerKey(layer);
