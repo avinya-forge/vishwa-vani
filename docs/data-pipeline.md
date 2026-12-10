@@ -178,3 +178,55 @@ Where:
 3. **Public-Domain Verification:** All English translations older than 95 years (published prior to 1929, including SBE, KMG, Griffith, Whitney) are fully verified as public domain in both the US and UK. Newer commentaries are included strictly under fair dealing / academic citation with explicit publisher provenance.
 ---
 
+
+---
+
+## 8. Sourced-data pipeline (PIPE-001, 10 Dec 2026)
+
+This section replaces the layering step of Stage 3: gold layers now come only from named, licence-checked sources. No unsourced layer survives promotion.
+
+```
+data/1-bronze/<book>/<source-id>/        raw downloads + SOURCE_FILES.txt   (untrusted, never executed)
+data/sources/<source-id>.json            one per edition
+data/sources/registry.json               generated (SRC-001)
+data/2-silver/<book>/sourced/<id>.jsonl  one record per verse per source
+data/3-gold/<book>/*.json                served shards; `layers` rebuilt from silver
+```
+
+### Commands (repo root, Python 3.12, standard library only)
+
+```
+python3 -I scripts/pipeline/validate_sourced.py [--book B]    # exit 1 on errors; per-source table
+python3 -I scripts/pipeline/build_registry.py [--check]       # writes data/sources/registry.json (sorted, deterministic)
+python3 -I scripts/pipeline/promote_sourced.py --book B [--dry-run]
+uv run --python 3.12 --with pytest python -m pytest -q scripts/pipeline/tests
+```
+
+Workflow for a new source: add the parser and bronze files, write `data/sources/<id>.json` and the `.jsonl`, run the validator (fix every ERROR, read every WARN), run `build_registry.py`, run `promote_sourced.py --book B --dry-run`, then without `--dry-run`. All three scripts are idempotent.
+
+### What the validator checks
+
+- Errors (fail the run): source and record schema and types; `kind`, `lang`, `licence` values; licence `not-allowed`; record `kind`/`lang`/`licence` equal to the source file; file stem equals `source_id`; `verse_id` (and every `covers` id) exists in gold; no duplicate `(verse_id, source_id)`; no identical text on two verses of a translation or commentary source; text is NFC; `coverage.records` equals the record count; silver file without a source file.
+- Warnings (never fail): gold verses with neither a record nor a listed gap (counted per chapter); `coverage.expected` differs from the gold verse count; for `verse_text` sources, the Devanagari (NFC; spaces, punctuation, danda, digits and ZWJ removed) differs from gold `original` (ids listed; gold is never edited).
+
+### What promotion does
+
+For a book with at least one translation or commentary record, every gold verse gets:
+- `layers` = only sourced layers: `{author, author_name, author_label (= work), lang, type, content, source{source_id, work, edition, translator_or_editor, year, licence, source_ref}, review}`, plus `covers` for group commentaries. Order: translations before commentaries, then `en, sa, hi, mr`, then `source_id`.
+- `translation` = first sourced `en` translation, else `""`. `translation_hi` / `translation_mr` (if the key exists) likewise from `hi` / `mr` translations.
+- `meaning`, `meaning_hi`, `meaning_mr` set to `""` when they contain "the spiritual principle or aspect".
+- the legacy `commentaries` key removed (the data service falls back to it when `layers` is empty) and `ai_metadata.stats.layers_count` updated.
+- `original`, `transliteration` and all other keys untouched. Format kept (indent 2, `ensure_ascii=False`, original trailing newline). `verse_text` records only print a comparison report.
+
+It validates first and refuses to write on errors (`--force` overrides). With no sourced records it prints a no-op message. A book is promoted as a whole: verses without a sourced record end with empty `layers`.
+
+### How the app consumes gold (checked on this branch)
+
+- `lib/data-service.ts` `loadFromJson` reads `data/manifest.json` (book needs `status: "GOLD"`), then the shard `data/3-gold/<book>/<shard>.json` from disk at request time for every book with `storage: 'json'` in `lib/texts.ts` (bhagavad-gita, isha-upanishad, kena-upanishad and yoga-sutras all do). Results are cached in memory per process.
+- `public/vedic-lake.db` is read only for books with `storage: 'lake'` (`lib/server-lake.ts`); none of the four MVP books. It is built and synced by `scripts/seed_knowledge_tokens_db.js`, `scripts/migrate_knowledge_tokens_db.py` and `scripts/sync_turso.js`; nothing copies gold shards into it. **Promoting a JSON book does not need a DB rebuild.** It needs a redeploy (shards ship with the build) or a server restart (cache).
+- `lib/schema.ts` `validateVerse` checks only `_id, chapter, verse, slok, transliteration`, allows extra keys, uses no zod and is not on the gold read path. The new `source`, `review` and `covers` layer keys do not break it. `types/nvf.ts` `NVFLayer` has no such fields (extra JSON keys are harmless at runtime); add them before the UI shows provenance (CONT-008).
+- Effects on sourced layers, no app code changed: `pruneLayersToTwoAuthors` / `prunePayload` serve only the first 2 authors per verse (translations are ordered first); `lib/commentary-guard.ts` hides a layer when 5 or more layers in one chapter share author + language + first 50 characters (digits masked), so a real commentary that opens every verse alike needs an allow-list entry; `translation` falls back to `cleanMeaning(meaning)`, then the first translation layer. `data/3-gold/bhagavad-gita/commentaries/*.json` is a separate legacy folder that promotion does not touch and the chapter loader does not read.
+
+### Git note
+
+`.gitignore` ignores `/data/1-bronze/` and `/data/2-silver/*` (except `stotras`). Sourced silver and bronze files need `git add -f` or an ignore-rule change.
