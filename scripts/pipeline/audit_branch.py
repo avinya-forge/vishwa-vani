@@ -71,9 +71,13 @@ def bronze_text(path: Path) -> str:
     return raw
 
 
-def match_share(text: str, raw_shingles: set, n: int = 5) -> float:
-    """Share of the record's word 5-grams found in the bronze text (running heads break only a few)."""
-    sh = shingles(words(text), n)
+def match_share(text: str, raw_shingles: set, n: int = 5, raw_joined: str = "") -> float:
+    """Share of the record's word 5-grams found in the bronze text (running heads break only a few).
+    Records shorter than n words are checked as a whole word sequence in `raw_joined`."""
+    ws = words(text)
+    if len(ws) < n:
+        return 1.0 if raw_joined and f" {' '.join(ws)} " in raw_joined else 0.0
+    sh = shingles(ws, n)
     return sum(x in raw_shingles for x in sh) / len(sh) if sh else 1.0
 
 
@@ -106,9 +110,10 @@ def main(argv: list[str]) -> int:
         recs = [json.loads(l) for l in (ROOT / p).read_text(encoding="utf8").splitlines() if l.strip()]
         book, sid = p.split("/")[2], Path(p).stem
         bdir = ROOT / "data/1-bronze" / book / sid
-        raw_sh = shingles(words("\n".join(bronze_text(f) for f in sorted(bdir.glob("*")) if f.is_file())))
+        raw_words = words("\n".join(bronze_text(f) for f in sorted(bdir.glob("*")) if f.is_file()))
+        raw_sh, raw_joined = shingles(raw_words), " " + " ".join(raw_words) + " "
         sample = random.Random(20261211).sample(recs, min(20, len(recs)))
-        scores = [match_share(r["text"], raw_sh) for r in sample]
+        scores = [match_share(r["text"], raw_sh, raw_joined=raw_joined) for r in sample]
         bad = [f"{r['verse_id']}={sc:.0%}" for r, sc in zip(sample, scores) if sc < 0.5]
         warn = [f"{r['verse_id']}={sc:.0%}" for r, sc in zip(sample, scores) if 0.5 <= sc < 0.85]
         report(not bad, f"text-from-source {sid}: {len(sample)} sampled, min {min(scores):.0%}; under 50% (not from source?): {bad}")

@@ -23,3 +23,8 @@ def test_stray_angle_bracket_in_ocr_text_is_kept(tmp_path):
     f = tmp_path / "x_djvu.txt"
     f.write_text("a < b and later c > d and text", encoding="utf8")
     assert "later" in bronze_text(f)
+
+
+def test_short_record_checked_as_word_sequence():
+    raw = words("24. Ignorance is its cause. And more text follows here.")
+    assert match_share("Ignorance is its cause.", shingles(raw), raw_joined=" " + " ".join(raw) + " ") == 1.0
