@@ -1,0 +1,23 @@
+{
+ "source_id": "ys-woods-1914-sutra-en",
+ "book": "yoga-sutras",
+ "kind": "translation",
+ "lang": "en",
+ "author": "James Haughton Woods",
+ "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), sutra translation",
+ "edition": "Harvard University Press, Cambridge, Mass., 1914; OCR text from archive.org item yogasystemofpata00wooduoft",
+ "translator_or_editor": "J. H. Woods",
+ "year": 1914,
+ "licence": "public-domain",
+ "licence_evidence": "Published 1914 in the USA (pre-1929, public domain in the US); Woods died 1935 (public domain in life+70 countries since 2006). archive.org item yogasystemofpata00wooduoft is the 1914 edition.",
+ "urls": [
+  "https://archive.org/download/yogasystemofpata00wooduoft/yogasystemofpata00wooduoft_djvu.txt"
+ ],
+ "retrieved_at": "2026-12-10T16:27:20Z",
+ "parser": "scripts/sources/ys_woods_1914_sutra_en.py",
+ "coverage": {
+  "expected": 195,
+  "records": 195,
+  "gaps": []
+ }
+}
