@@ -23,7 +23,7 @@ def main():
         recs.append({"verse_id": v, "source_id": SID, "kind": "verse_text", "lang": "sa", "author": "patanjali", "author_name": "Patañjali",
                      "work": "Yogasūtra (Pātañjalayogaśāstra, sūtra text) - GRETIL, IAST transliteration",
                      "edition": "Kāśinātha Śāstrī Āgāśe, Ānandāśrama Sanskrit Series 47, Pune 1904; GRETIL e-text input by Philipp A. Maas (2020-07-31)",
-                     "year": 1904, "licence": "public-domain-work-digital-edition-terms-checked",
+                     "year": 1904, "licence": "cc-by-nc-sa-4.0",
                      "source_ref": f"GRETIL sa_pataJjali-yogasUtra-with-bhASya.txt marker ys_{p}.{s}", "text": C.nfc(res[(p, s)]["sutra"]), "review": "sampled"})
     out = os.path.join(C.ROOT, "data/2-silver", C.BOOK, "sourced", SID + ".jsonl")
     os.makedirs(os.path.dirname(out), exist_ok=True)

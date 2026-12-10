@@ -1,0 +1,20 @@
+# LIC-002: GRETIL copyright verification (10 Dec 2026)
+
+Rule (DATA.md wave 2): a GRETIL file is `cc-by-nc-sa-4.0` only when the printed edition it was keyed from is named and is public domain (published before 1929 and/or editor dead more than 70 years). A modern critical edition, or an unknown edition, is `not-allowed`.
+All seven headers carry the same GRETIL licence: "This e-text was provided to GRETIL in good faith that no copyright rights have been infringed ... Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License." The TEI XML headers (`gretil.sub.uni-goettingen.de/gretil/corpustei/<file>.xml`) were also read: for the Gita and Isha files `sourceDesc/bibl` is empty.
+
+| source_id | Printed edition keyed from (header) | Editor | Year | Editor death | Evidence URL | Decision |
+|---|---|---|---|---|---|---|
+| ys-sutra-text-sa | K. S. Agase (ed.), Patanjalayogasutrani with Vyasabhasya and Vacaspati tika, Pune, Anandashramamudranalaya (Anandashrama Sanskrit Series 47); input by Philipp A. Maas | Kasinatha Sastri Agase | 1904 | not found (pandit active 1890s-1920s) | https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_pataJjali-yogasUtra.txt ; series at https://archive.org/details/Anandashram_Samskrita_Granthavali_Anandashram_Sanskrit_Series | ALLOWED, `cc-by-nc-sa-4.0` (class a: published before 1929) |
+| ys-vyasa-bhashya-sa | same edition (header "Source" field) | Kasinatha Sastri Agase | 1904 | not found | https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_pataJjali-yogasUtra-with-bhASya.txt | ALLOWED, `cc-by-nc-sa-4.0` (class a) |
+| gita-shankara-bhashya-sa | none named (Source "-", empty bibl); input Gaudiya Grantha Mandira from bhgsbh_u.htm | unknown | unknown | unknown | https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bhagavadgItA-comm.xml | NOT ALLOWED (class c) |
+| gita-ramanuja-bhashya-sa | none named; input Sadanori Ishitobi, downloaded 22.12.2002, from ramgbhau.htm | unknown | unknown | unknown | https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAnuja-bhagavadgItAbhASya.xml | NOT ALLOWED (class c) |
+| gita-sridhara-subodhini-sa | none named; input Gaudiya Grantha Mandira from bhg4c__u.htm | unknown | unknown | unknown | https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bhagavadgItA-4comm.xml | NOT ALLOWED (class c) |
+| isha-verse-text-sa | base edition not named; Sansknet Project input; mula "checked against" Limaye-Vadekar, Eighteen Principal Upanisads vol. 1, Poona 1958 | V. P. Limaye, R. D. Vadekar (check text) | 1958 | not found (called "late") | https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_IzopaniSad-or-IzAvAsyopaniSadkANva-recension-comm.xml ; https://ebooks.tirumala.org/downloads/the_upanisads.pdf | NOT ALLOWED (class b/c) |
+| isha-shankara-bhashya-sa | none named; Sansknet input, header says "The text of the commentary is not proofread!" | unknown | unknown | unknown | same XML as above | NOT ALLOWED (class c) |
+
+## Notes
+- Editor death years: web searches found no dates for Agase, Limaye or Vadekar. For the two Yoga files the decision rests on the publication year (1904 is before 1929); the death year is recorded as not found, not guessed.
+- The Yoga e-text is Maas's input of the 1904 Anandashrama edition, not his 2006 critical edition. The CC BY-NC-SA 4.0 layer is the GRETIL digital edition; attribution: Philipp A. Maas, GRETIL (SUB Goettingen).
+- Not-allowed sources: the silver `.jsonl`, the bronze text and the old per-source reports were removed from this branch. The source json (with evidence) is kept under `data/sources/not-allowed/`; `SOURCE_FILES.txt` (url, sha256) stays in each bronze folder. The shared parser `scripts/sources/gita_sanskrit_commentaries_gretil.py` and the Isha parsers stay so the files can be re-ingested if an edition is later identified as public domain.
+- Possible route to re-open the Gita and Isha files: ask GRETIL / Gaudiya Grantha Mandira which print edition they keyed, or use pre-1929 archive.org editions (Anandashrama, Nirnayasagar) instead.

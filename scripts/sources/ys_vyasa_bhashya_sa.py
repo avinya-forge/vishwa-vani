@@ -28,7 +28,7 @@ def main():
         recs.append({"verse_id": v, "source_id": SID, "kind": "commentary", "lang": "sa", "author": "vyasa", "author_name": "Vyāsa",
                      "work": "Yogabhāṣya / Pātañjalayogaśāstra (Vyāsa's bhāṣya on the Yogasūtra) - GRETIL, IAST transliteration",
                      "edition": "Kāśinātha Śāstrī Āgāśe, Ānandāśrama Sanskrit Series 47, Pune 1904; GRETIL e-text input by Philipp A. Maas (2020-07-31)",
-                     "year": 1904, "licence": "public-domain-work-digital-edition-terms-checked",
+                     "year": 1904, "licence": "cc-by-nc-sa-4.0",
                      "source_ref": f"GRETIL sa_pataJjali-yogasUtra-with-bhASya.txt, text between ys_{p}.{s} and the next sutra marker (leading introductory phrase before the sutra, if any, included)",
                      "text": text, "review": "sampled"})
     out = os.path.join(C.ROOT, "data/2-silver", C.BOOK, "sourced", SID + ".jsonl")
