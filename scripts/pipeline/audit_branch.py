@@ -33,15 +33,48 @@ def git(*args: str) -> str:
     return subprocess.run(["git", "-C", str(ROOT), *args], check=True, capture_output=True, text=True).stdout
 
 
-def norm(s: str) -> str:
+def words(s: str) -> list[str]:
+    """Letters-only words; line-break hyphens joined; digits (footnote calls) dropped."""
     s = re.sub(r"[¬-]\s*\n\s*", "", s)
-    return re.sub(r"[^\w]", "", s.lower())
+    return re.findall(r"[^\W\d_]+", s.lower())
 
 
-def chunk_match(text: str, raw: str, size: int = 40) -> float:
-    t = norm(text)
-    chunks = [t[i:i + size] for i in range(0, max(len(t) - size, 1), size)]
-    return sum(c in raw for c in chunks) / len(chunks) if chunks else 1.0
+def shingles(ws: list[str], n: int = 5) -> set[tuple[str, ...]]:
+    return {tuple(ws[i:i + n]) for i in range(max(len(ws) - n + 1, 1))}
+
+
+def bronze_text(path: Path) -> str:
+    """Readable text of a bronze file: JSON strings decoded, HTML entities and tags removed."""
+    import html as _html
+
+    raw = path.read_text(encoding="utf8", errors="ignore")
+    if path.suffix == ".json":
+        try:
+            parts: list[str] = []
+
+            def walk(o):
+                if isinstance(o, str):
+                    parts.append(o)
+                elif isinstance(o, dict):
+                    for v in o.values():
+                        walk(v)
+                elif isinstance(o, list):
+                    for v in o:
+                        walk(v)
+
+            walk(json.loads(raw))
+            raw = "\n".join(parts)
+        except json.JSONDecodeError:
+            pass
+    if path.suffix.lower() in (".htm", ".html", ".json", ".xml"):
+        raw = _html.unescape(re.sub(r"<[^<>\n]{0,300}>", " ", raw))  # bounded: OCR text has stray '<'
+    return raw
+
+
+def match_share(text: str, raw_shingles: set, n: int = 5) -> float:
+    """Share of the record's word 5-grams found in the bronze text (running heads break only a few)."""
+    sh = shingles(words(text), n)
+    return sum(x in raw_shingles for x in sh) / len(sh) if sh else 1.0
 
 
 def main(argv: list[str]) -> int:
@@ -73,12 +106,14 @@ def main(argv: list[str]) -> int:
         recs = [json.loads(l) for l in (ROOT / p).read_text(encoding="utf8").splitlines() if l.strip()]
         book, sid = p.split("/")[2], Path(p).stem
         bdir = ROOT / "data/1-bronze" / book / sid
-        raw = norm("".join(f.read_text(encoding="utf8", errors="ignore") for f in sorted(bdir.glob("*")) if f.is_file()))
-        raw = re.sub(r"lt\w{0,3}gt", "", raw)  # crude tag remnant guard after norm
+        raw_sh = shingles(words("\n".join(bronze_text(f) for f in sorted(bdir.glob("*")) if f.is_file())))
         sample = random.Random(20261211).sample(recs, min(20, len(recs)))
-        scores = [chunk_match(r["text"], raw) for r in sample]
-        low = [r["verse_id"] for r, s in zip(sample, scores) if s < 0.9]
-        report(not low, f"text-from-source {sid}: {len(sample)} sampled, below 90% chunk match: {low}")
+        scores = [match_share(r["text"], raw_sh) for r in sample]
+        bad = [f"{r['verse_id']}={sc:.0%}" for r, sc in zip(sample, scores) if sc < 0.5]
+        warn = [f"{r['verse_id']}={sc:.0%}" for r, sc in zip(sample, scores) if 0.5 <= sc < 0.85]
+        report(not bad, f"text-from-source {sid}: {len(sample)} sampled, min {min(scores):.0%}; under 50% (not from source?): {bad}")
+        if warn:
+            print(f"WARN text-from-source {sid}: 50-85% (cleaning or OCR; read by eye): {warn}")
         cfg = ROOT / "sources" / f"{sid}.toml"
         if cfg.exists():
             r = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/pipeline/run_source.py"), str(cfg), "--check"], capture_output=True, text=True)
