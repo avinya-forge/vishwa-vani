@@ -1,0 +1,28 @@
+{
+  "source_id": "isha-muller-1879-en",
+  "book": "isha-upanishad",
+  "kind": "translation",
+  "lang": "en",
+  "author": "F. Max Muller",
+  "work": "The Upanishads, Part 1: Vagasaneyi-Samhita-Upanishad (Isa), translation",
+  "edition": "Sacred Books of the East vol. 1, Oxford 1879 (sacred-texts.com transcription)",
+  "translator_or_editor": "F. Max Muller",
+  "year": 1879,
+  "licence": "public-domain",
+  "licence_evidence": "Published 1879; Max Muller died 1900; public domain worldwide. Transcription at sacred-texts.com (page meta: 'Public Domain and Creative Commons'; the site publishes SBE as public-domain e-text).",
+  "urls": [
+    "https://archive.sacred-texts.com/hin/sbe01/sbe01243.htm"
+  ],
+  "retrieved_at": "2026-12-10T16:26:42Z",
+  "parser": "scripts/sources/isha_muller_1879_en.py",
+  "coverage": {
+    "expected": 19,
+    "records": 18,
+    "gaps": [
+      {
+        "verse_id": "isha-upanishad_1_0",
+        "reason": "Muller's translation has no separate rendering of the invocation 'purnam adah ...' / shanti path"
+      }
+    ]
+  }
+}
