@@ -1,0 +1,6 @@
+url=https://archive.sacred-texts.com/hin/sbe01/sbe01243.htm
+file=sbe01243.htm
+retrieved_at=2026-12-10T16:26:42Z
+sha256=ff454123637085f90c5d0aa7752140d00527e34fe9417fc41fb72b62b7605581
+bytes=36162
+

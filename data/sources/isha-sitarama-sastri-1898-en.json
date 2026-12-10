@@ -1,0 +1,24 @@
+{
+  "source_id": "isha-sitarama-sastri-1898-en",
+  "book": "isha-upanishad",
+  "kind": "commentary",
+  "lang": "en",
+  "author": "S. Sitarama Sastri (translator of Sri Sankara's commentary)",
+  "work": "The Upanishads and Sri Sankara's Commentary, Vol. 1: Isa, Kena and Mundaka - Isavasyopanishad (English translation of Shankara's bhashya)",
+  "edition": "Madras: V. C. Seshacharri / G. A. Natesan & Co., 1898 (archive.org in.gov.ignca.5463, OCR djvu.txt, uncorrected)",
+  "translator_or_editor": "S. Sitarama Sastri",
+  "year": 1898,
+  "licence": "public-domain",
+  "licence_evidence": "Published Madras 1898; translator S. Sitarama Sastri, B.A. (d. 1920s or earlier); work first published 1898 in India - public domain worldwide (more than 100 years after publication; archive.org scan from the Indian Government Archaeological Library digitisation).",
+  "urls": [
+    "https://archive.org/download/in.gov.ignca.5463/5463_djvu.txt",
+    "https://archive.org/details/in.gov.ignca.5463"
+  ],
+  "retrieved_at": "2026-12-10T16:27:37Z",
+  "parser": "scripts/sources/isha_sitarama_sastri_1898_en.py",
+  "coverage": {
+    "expected": 19,
+    "records": 19,
+    "gaps": []
+  }
+}
