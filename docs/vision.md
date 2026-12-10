@@ -57,6 +57,7 @@ Corpus: Bhagavad Gita, Yoga Sutras, Isha Upanishad, Kena Upanishad. Other books 
 - Self-hosted infrastructure (Oracle Cloud, pgvector) before there is load that needs it.
 - "Scientific facts" extracted from scripture and presented as empirical results.
 - Text from copyrighted translations (for example BBT, modern Gita Press editions) without a licence.
+- Commercial use. **Licence rule (owner, 10 Dec 2026):** Vishwa-Vani is non-commercial, with no ads, payments or paid tiers. Allowed sources, in order of preference: public domain (pre-1929, or the author dead more than 70 years); CC BY-SA (Wikisource); CC BY-NC-SA (GRETIL), after the printed edition behind the file is checked for editorial copyright (`LIC-002`). Every source is credited on the verse page.
 
 ## How we measure progress
 Each capability is scored 0, 0.25, 0.5, 0.75 or 1, based on evidence in the code. The tracked number is the mean over C1–C11. See the status block and scorecard in [`docs/roadmap.md`](./roadmap.md). Technical decisions are in the ADRs (`docs/ADR-*.md`) and [`docs/architecture.md`](./architecture.md).
