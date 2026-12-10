@@ -1,10 +1,12 @@
 {
   "registry": "SRC-001",
   "generated_from": "data/sources/*.json",
-  "count": 6,
+  "count": 8,
   "books": {
     "bhagavad-gita": [
-      "gita-telang-1882-en"
+      "gita-besant-1922-en",
+      "gita-telang-1882-en",
+      "gita-verse-text-sa-wikisource"
     ],
     "isha-upanishad": [
       "isha-sitarama-sastri-1898-en",
@@ -19,6 +21,48 @@
     ]
   },
   "sources": [
+    {
+      "source_id": "gita-besant-1922-en",
+      "book": "bhagavad-gita",
+      "kind": "translation",
+      "lang": "en",
+      "author": "Annie Besant",
+      "work": "The Bhagavad-Gita, or The Lord's Song",
+      "edition": "4th edition, Madras: G. A. Natesan, 1922 (translation first published 1895); Wikisource transcription",
+      "translator_or_editor": "Annie Besant",
+      "year": 1922,
+      "licence": "public-domain",
+      "licence_evidence": "Translation by Annie Besant (sole translator; died 20 Sep 1933). UK: life+70 expired 31 Dec 2003, public domain. US: this 4th edition was published in 1922 (before 1930), public domain; the 1895 first edition likewise. Archive.org marks the scan NOT_IN_COPYRIGHT. The Sanskrit text and Devanagari (Vyasa) are not ingested. NOT the joint 1905 Besant and Bhagavan Das work (Das died 1958; UK life+70 runs to end of 2028). Digital edition: English Wikisource transcription (index 'Bhagavad Gita - Annie Besant 4th edition.djvu'); Wikisource states contributions are CC BY-SA 4.0, but a verbatim transcription of a public-domain text adds no new copyright; OWNER may wish to credit Wikisource. robots.txt of en.wikisource.org was read; the MediaWiki parse API is the supported route (/w/api.php). Footnotes are excluded.",
+      "urls": [
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_1",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_2",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_3",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_4",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_5",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_6",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_7",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_8",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_9",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_10",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_12",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_13",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_14",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_15",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_16",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_17",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_18"
+      ],
+      "retrieved_at": "2026-12-10T16:34:26Z",
+      "parser": "scripts/sources/gita_besant_1922_en.py",
+      "coverage": {
+        "expected": 700,
+        "records": 698,
+        "gold_ids_covered": 700,
+        "gaps": []
+      }
+    },
     {
       "source_id": "gita-telang-1882-en",
       "book": "bhagavad-gita",
@@ -61,6 +105,49 @@
         "gaps": [
           "bhagavad-gita_13_1-2 (Telang omits Arjuna's opening question, source 13.1)"
         ]
+      }
+    },
+    {
+      "source_id": "gita-verse-text-sa-wikisource",
+      "book": "bhagavad-gita",
+      "kind": "verse_text",
+      "lang": "sa",
+      "author": "Vyasa",
+      "work": "Bhagavadgita (Sanskrit Wikisource)",
+      "edition": "Sanskrit Wikisource, भगवद्गीता/<chapter> pages (18), revisions listed in data/sources/reports/gita-verse-text-sa-wikisource.md",
+      "translator_or_editor": "Sanskrit Wikisource contributors (year = year of latest page revision)",
+      "year": 2026,
+      "licence": "cc-by-sa-4.0",
+      "licence_evidence": "Sanskrit Wikisource text is available under CC BY-SA 4.0 (footer of each page: https://sa.wikisource.org/wiki/Wikisource:Copyrights; terms https://creativecommons.org/licenses/by-sa/4.0/). Attribution required: credit Sanskrit Wikisource contributors, link the page and revision (history pages list authors), indicate changes, share alike. Revision ids: ch1=343151; ch2=408369; ch3=216838; ch4=335464; ch5=413698; ch6=216842; ch7=416795; ch8=417779; ch9=334069; ch10=333448; ch11=333355; ch12=333675; ch13=216831; ch14=333879; ch15=371660; ch16=216848; ch17=216849; ch18=216850.",
+      "urls": [
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%85%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A5%81%E0%A4%A8%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%BE%E0%A4%A6%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%B8%E0%A4%BE%E0%A4%99%E0%A5%8D%E0%A4%96%E0%A5%8D%E0%A4%AF%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%B8%E0%A4%82%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%B8%E0%A4%82%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%86%E0%A4%A4%E0%A5%8D%E0%A4%AE%E0%A4%B8%E0%A4%82%E0%A4%AF%E0%A4%AE%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%B0%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%97%E0%A5%81%E0%A4%B9%E0%A5%8D%E0%A4%AF%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%B5%E0%A4%BF%E0%A4%AD%E0%A5%82%E0%A4%A4%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B0%E0%A5%82%E0%A4%AA%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%A8%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%AD%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%87%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%87%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%B5%E0%A4%BF%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%97%E0%A5%81%E0%A4%A3%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AF%E0%A4%B5%E0%A4%BF%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%AE%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%A6%E0%A5%88%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%81%E0%A4%B0%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AA%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BF%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AF%E0%A4%B5%E0%A4%BF%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%AE%E0%A5%8B%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%B8%E0%A4%82%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2"
+      ],
+      "retrieved_at": "2026-12-10T16:32:04Z",
+      "parser": "scripts/sources/gita_verse_text_sa_wikisource.py",
+      "coverage": {
+        "expected": 700,
+        "records": 699,
+        "gaps": [
+          "bhagavad-gita_13_1-2"
+        ],
+        "gap_notes": "Arjuna question 13.1 absent in Wikisource (34-verse numbering)"
       }
     },
     {

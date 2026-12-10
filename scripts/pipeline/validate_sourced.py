@@ -17,7 +17,7 @@ from pathlib import Path
 
 KINDS = ("verse_text", "translation", "commentary")
 LANGS = ("sa", "en", "hi", "mr")
-LICENCES = ("public-domain", "public-domain-work-digital-edition-terms-checked", "not-allowed")
+LICENCES = ("public-domain", "public-domain-work-digital-edition-terms-checked", "cc-by-sa-4.0", "not-allowed")  # cc-by-sa-4.0: LIC-001 default (Wikisource), attribution required
 SOURCE_REQUIRED = {
     "source_id": str, "book": str, "kind": str, "lang": str, "author": str, "work": str,
     "edition": str, "translator_or_editor": str, "year": int, "licence": str,
