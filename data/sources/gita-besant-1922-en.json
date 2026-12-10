@@ -1,0 +1,42 @@
+{
+  "source_id": "gita-besant-1922-en",
+  "book": "bhagavad-gita",
+  "kind": "translation",
+  "lang": "en",
+  "author": "Annie Besant",
+  "work": "The Bhagavad-Gita, or The Lord's Song",
+  "edition": "4th edition, Madras: G. A. Natesan, 1922 (translation first published 1895); Wikisource transcription",
+  "translator_or_editor": "Annie Besant",
+  "year": 1922,
+  "licence": "public-domain",
+  "licence_evidence": "Translation by Annie Besant (sole translator; died 20 Sep 1933). UK: life+70 expired 31 Dec 2003, public domain. US: this 4th edition was published in 1922 (before 1930), public domain; the 1895 first edition likewise. Archive.org marks the scan NOT_IN_COPYRIGHT. The Sanskrit text and Devanagari (Vyasa) are not ingested. NOT the joint 1905 Besant and Bhagavan Das work (Das died 1958; UK life+70 runs to end of 2028). Digital edition: English Wikisource transcription (index 'Bhagavad Gita - Annie Besant 4th edition.djvu'); Wikisource states contributions are CC BY-SA 4.0, but a verbatim transcription of a public-domain text adds no new copyright; OWNER may wish to credit Wikisource. robots.txt of en.wikisource.org was read; the MediaWiki parse API is the supported route (/w/api.php). Footnotes are excluded.",
+  "urls": [
+    "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)",
+    "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_1",
+    "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_2",
+    "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_3",
+    "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_4",
+    "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_5",
+    "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_6",
+    "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_7",
+    "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_8",
+    "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_9",
+    "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_10",
+    "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11",
+    "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_12",
+    "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_13",
+    "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_14",
+    "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_15",
+    "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_16",
+    "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_17",
+    "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_18"
+  ],
+  "retrieved_at": "2026-12-10T16:34:26Z",
+  "parser": "scripts/sources/gita_besant_1922_en.py",
+  "coverage": {
+    "expected": 700,
+    "records": 698,
+    "gold_ids_covered": 700,
+    "gaps": []
+  }
+}
