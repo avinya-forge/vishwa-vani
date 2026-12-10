@@ -18,11 +18,11 @@
  "parser": "scripts/sources/kena_sitarama_sastri_1898_en.py",
  "coverage": {
   "expected": 35,
-  "records": 8,
+  "records": 27,
   "gaps": [
-   "Records only for Sastri mantras (1)-(8) = Kh1.1-9 (Sastri (3) covers Kh1.3+1.4, record on 1_3 with covers 1_3,1_4)",
-   "Kh2-Kh4 (Sastri (9)-(34); Sastri merges Kh3.1+3.2 as (14)) not emitted: no gold id in book format",
-   "OCR is noisy (e.g. 'tlie', 'Atmcm'); review=ocr-unreviewed; no wording corrected"
+   "Sastri numbers 34 mantras; he merges only Kh1.3+1.4 into his (3): record on 1_3 with covers [1_3,1_4]",
+   "Sastri gives no commentary between translations (16)-(19), (20)-(23) and (24)-(25): one commentary follows each run, stored on the first verse of the run with covers (1_17..1_20, 1_21..1_24, 1_25..1_26). The 27 records cover all 35 verses",
+   "OCR is noisy (e.g. 'tlie', 'Atmcm'); no wording corrected"
   ]
  }
 }

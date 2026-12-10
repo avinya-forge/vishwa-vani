@@ -16,13 +16,10 @@ BASE = "https://archive.sacred-texts.com/hin/sbe01/"
 PAGES = {1: "sbe01176.htm", 2: "sbe01177.htm", 3: "sbe01178.htm", 4: "sbe01179.htm"}
 EXPECTED = {1: 9, 2: 5, 3: 12, 4: 9}
 
-# Explicit khanda.verse -> gold id mapping. Gold (data/3-gold/kena-upanishad) holds only
-# Kh1.1-9 as whole verses with proper ids kena-upanishad_1_1.._1_9. Gold entries 1_10..1_34
-# carry the id prefix "kena_" (not "kena-upanishad_"): half-lines duplicating Kh1.3-9 (1_10-1_23),
-# halves of Kh2.1-5 (1_24-1_33) and Kh3.1 (1_34). They are NOT mapped (ids not in book format;
-# duplicates). Everything not listed here is reported as a gap. After a gold repair to
-# sequential ids (1_10-14 = Kh2, 1_15-26 = Kh3, 1_27-35 = Kh4) extend MAP and re-run.
-MAP = {(1, v): f"kena-upanishad_1_{v}" for v in range(1, 10)}
+# Explicit khanda.verse -> gold id mapping. Gold (rebuilt by DATA-KENA-02, scripts/sources/kena_rebuild_gold.py)
+# holds 35 whole verses with sequential ids in khanda order: Kh1.1-9 -> 1_1..1_9, Kh2.1-5 -> 1_10..1_14,
+# Kh3.1-12 -> 1_15..1_26, Kh4.1-9 -> 1_27..1_35.
+MAP = {(k, v): f"kena-upanishad_1_{sum(EXPECTED[i] for i in range(1, k)) + v}" for k in EXPECTED for v in range(1, EXPECTED[k] + 1)}
 
 
 def fetch():
