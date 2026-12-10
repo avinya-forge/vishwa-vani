@@ -4,2746 +4,1049 @@
     "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 1,
-    "original": "केनेषितं पतति प्रेषितं मनः। केन प्राणः प्रथमः प्रैति युक्तः। केनेषितां वाचमिमां वदन्ति। चक्षुः श्रोत्रं क उ देवो युनक्ति॥",
-    "transliteration": "keneṣitaṃ patati preṣitaṃ manaḥ | kena prāṇaḥ prathamaḥ praiti yuktaḥ | keneṣitāṃ vācamimāṃ vadanti | cakṣuḥ śrotraṃ ka u devo yunakti ||",
-    "layers": [
-      {
-        "author": "max_muller",
-        "author_name": "Friedrich Max Müller",
-        "author_label": "SBE Translation",
-        "author_bio": "German-born philologist and Orientalist, one of the founders of the western academic field of Indian studies.",
-        "author_icon": "📖",
-        "lang": "en",
-        "type": "translation",
-        "content": "Now those arteries of the heart consist of a brown substance, of a white, blue, yellow, and red substance, and so is the sun brown, white, blue, yellow, and red."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 1"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 1 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 1 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 1 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 1 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
+    "khanda": 1,
+    "khanda_verse": 1,
+    "original": "ॐ केनेषितं पतति प्रेषितं मनः केन प्राणः प्रथमः प्रैति युक्तः । केनेषितां वाचमिमां वदन्ति चक्षुः श्रोत्रं क उ देवो युनक्ति ॥",
+    "transliteration": "oṃ keneṣitaṃ patati preṣitaṃ manaḥ kena prāṇaḥ prathamaḥ praiti yuktaḥ | keneṣitāṃ vācamimāṃ vadanti cakṣuḥ śrotraṃ ka u devo yunakti ||",
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_1",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 21,
+        "chars": 123
       }
     },
     "fingerprint": "fp_kena_1_1",
     "stats": {
-      "words": 15,
-      "chars": 100
+      "words": 21,
+      "chars": 123
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 1",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 1",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 1 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 1 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 1 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 1 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
     "id": "kena-upanishad_1_2",
     "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 2,
-    "original": "श्रोत्रस्य श्रोत्रं मनसो मनो यद्वाचो ह वाचं स उ प्राणस्य प्राणः। चक्षुषश्चक्षुरतिमुच्य धीराः प्रेत्यास्माल्लोकादमृता भवन्ति॥",
-    "transliteration": "śrotrasya śrotraṃ manaso mano yadvāco ha vācaṃ sa u prāṇasya prāṇaḥ | cakṣuṣaścakṣuratimucya dhīrāḥ pretyāsmāllokādamṛtā bhavanti ||",
-    "layers": [
-      {
-        "author": "max_muller",
-        "author_name": "Friedrich Max Müller",
-        "author_label": "SBE Translation",
-        "author_bio": "German-born philologist and Orientalist, one of the founders of the western academic field of Indian studies.",
-        "author_icon": "📖",
-        "lang": "en",
-        "type": "translation",
-        "content": "As a very long highway goes to two places, to one at the beginning, and to another at the end, so do the rays of the sun go to both worlds, to this one and to the other. They start from the sun, and enter into those arteries; they start from those arteries, and enter into the sun."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 2"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 2 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 2 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 2 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 2 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
+    "khanda": 1,
+    "khanda_verse": 2,
+    "original": "श्रोत्रस्य श्रोत्रं मनसो मनो यद्वाचो ह वाचं स उ प्राणस्य प्राणः चक्षुषश्चक्षुः | अतिमुच्य धीराः प्रेत्यास्माल्लोकादमृता भवन्ति ॥",
+    "transliteration": "śrotrasya śrotraṃ manaso mano yadvāco ha vācaṃ sa u prāṇasya prāṇaḥ cakṣuṣaścakṣuḥ | atimucya dhīrāḥ pretyāsmāllokādamṛtā bhavanti ||",
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_2",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 18,
+        "chars": 128
       }
     },
     "fingerprint": "fp_kena_1_2",
     "stats": {
-      "words": 15,
-      "chars": 100
+      "words": 18,
+      "chars": 128
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 2",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 2",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 2 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 2 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 2 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 2 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
     "id": "kena-upanishad_1_3",
     "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 3,
-    "original": "न तत्र चक्षुर्गच्छति न वाग्गच्छति नो मनः। न विद्मो न विजानीमो यथैतदनुशिष्यात्॥",
+    "khanda": 1,
+    "khanda_verse": 3,
+    "original": "न तत्र चक्षुर्गच्छति न वाग्गच्छति नो मनः । न विद्मो न विजानीमो यथैतदनुशिष्यात् ॥",
     "transliteration": "na tatra cakṣurgacchati na vāggacchati no manaḥ | na vidmo na vijānīmo yathaitadanuśiṣyāt ||",
-    "layers": [
-      {
-        "author": "max_muller",
-        "author_name": "Friedrich Max Müller",
-        "author_label": "SBE Translation",
-        "author_bio": "German-born philologist and Orientalist, one of the founders of the western academic field of Indian studies.",
-        "author_icon": "📖",
-        "lang": "en",
-        "type": "translation",
-        "content": "And when a man is asleep, reposing, and at perfect rest, so that he sees no dream"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 3"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 3 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 3 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 3 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 3 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_3",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 14,
+        "chars": 80
       }
     },
     "fingerprint": "fp_kena_1_3",
     "stats": {
-      "words": 15,
-      "chars": 100
+      "words": 14,
+      "chars": 80
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 3",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 3",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 3 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 3 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 3 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 3 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
     "id": "kena-upanishad_1_4",
     "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 4,
-    "original": "अन्यदेव तद्विदितादथो अविदितादधि। इति शुश्रुम पूर्वेषां ये नस्तद्व्याचचक्षिरे॥",
+    "khanda": 1,
+    "khanda_verse": 4,
+    "original": "अन्यदेव तद्विदितादथो अविदितादधि । इति शुश्रुम पूर्वेषां ये नस्तद्व्याचचक्षिरे ॥",
     "transliteration": "anyadeva tadviditādatho aviditādadhi | iti śuśruma pūrveṣāṃ ye nastadvyācacakṣire ||",
-    "layers": [
-      {
-        "author": "max_muller",
-        "author_name": "Friedrich Max Müller",
-        "author_label": "SBE Translation",
-        "author_bio": "German-born philologist and Orientalist, one of the founders of the western academic field of Indian studies.",
-        "author_icon": "📖",
-        "lang": "en",
-        "type": "translation",
-        "content": "And when a man falls ill, then those who sit round him, say, 'Do you know me? Do you know me?' As long as he has not departed from this body, he knows them."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 4"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 4 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 4 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 4 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 4 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_4",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 10,
+        "chars": 79
       }
     },
     "fingerprint": "fp_kena_1_4",
     "stats": {
-      "words": 15,
-      "chars": 100
+      "words": 10,
+      "chars": 79
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 4",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 4",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 4 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 4 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 4 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 4 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
     "id": "kena-upanishad_1_5",
     "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 5,
-    "original": "यद्वाचाऽनभ्युदितं येन वागभ्युद्यते। तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते॥",
+    "khanda": 1,
+    "khanda_verse": 5,
+    "original": "यद्वाचाऽनभ्युदितं येन वागभ्युद्यते । तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥",
     "transliteration": "yadvācā'nabhyuditaṃ yena vāgabhyudyate | tadeva brahma tvaṃ viddhi nedaṃ yadidamupāsate ||",
-    "layers": [
-      {
-        "author": "max_muller",
-        "author_name": "Friedrich Max Müller",
-        "author_label": "SBE Translation",
-        "author_bio": "German-born philologist and Orientalist, one of the founders of the western academic field of Indian studies.",
-        "author_icon": "📖",
-        "lang": "en",
-        "type": "translation",
-        "content": "But when he departs from this body, then he departs upwards by those very rays (towards the worlds which he has gained by merit, not by knowledge); or he goes out while meditating on Om And while his mind is failing, he is going to the sun. For the sun is the door of the world (of Brahman). Those who know, walk in; those who do not know, are shut out. There is this verse"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 5"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 5 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 5 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 5 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 5 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_5",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 11,
+        "chars": 79
       }
     },
     "fingerprint": "fp_kena_1_5",
     "stats": {
-      "words": 15,
-      "chars": 100
+      "words": 11,
+      "chars": 79
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 5",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 5",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 5 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 5 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 5 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 5 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
     "id": "kena-upanishad_1_6",
     "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 6,
-    "original": "यन्मनसा न मनुते येनाहुर्मनो मतम्। तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते॥",
+    "khanda": 1,
+    "khanda_verse": 6,
+    "original": "यन्मनसा न मनुते येनाहुर्मनो मतम् । तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥",
     "transliteration": "yanmanasā na manute yenāhurmano matam | tadeva brahma tvaṃ viddhi nedaṃ yadidamupāsate ||",
-    "layers": [
-      {
-        "author": "max_muller",
-        "author_name": "Friedrich Max Müller",
-        "author_label": "SBE Translation",
-        "author_bio": "German-born philologist and Orientalist, one of the founders of the western academic field of Indian studies.",
-        "author_icon": "📖",
-        "lang": "en",
-        "type": "translation",
-        "content": "Translation text from public domain source for Kena Upanishad verse 6 This is an extended translation to meet the minimum character limit for the layer.This is an extended translation to meet the minimum character limit for the layer."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 6"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 6 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 6 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 6 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 6 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_6",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 13,
+        "chars": 77
       }
     },
     "fingerprint": "fp_kena_1_6",
     "stats": {
-      "words": 15,
-      "chars": 100
+      "words": 13,
+      "chars": 77
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 6",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 6",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 6 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 6 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 6 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 6 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
     "id": "kena-upanishad_1_7",
     "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 7,
-    "original": "यच्चक्षुषा न पश्यति येन चक्षूंषि पश्यति। तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते॥",
-    "transliteration": "yaccakṣuṣā na paśyati yena cakṣūṃṣi paśyati | tadeva brahma tvaṃ viddhi nedaṃ yadidamupāsate ||",
-    "layers": [
-      {
-        "author": "max_muller",
-        "author_name": "Friedrich Max Müller",
-        "author_label": "SBE Translation",
-        "author_bio": "German-born philologist and Orientalist, one of the founders of the western academic field of Indian studies.",
-        "author_icon": "📖",
-        "lang": "en",
-        "type": "translation",
-        "content": "Translation text from public domain source for Kena Upanishad verse 7 This is an extended translation to meet the minimum character limit for the layer.This is an extended translation to meet the minimum character limit for the layer."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 7"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 7 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 7 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 7 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 7 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
+    "khanda": 1,
+    "khanda_verse": 7,
+    "original": "यच्चक्षुषा न पश्यति येन चक्षूँषि पश्यति । तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥",
+    "transliteration": "yaccakṣuṣā na paśyati yena cakṣū~ṣi paśyati | tadeva brahma tvaṃ viddhi nedaṃ yadidamupāsate ||",
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_7",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 14,
+        "chars": 84
       }
     },
     "fingerprint": "fp_kena_1_7",
     "stats": {
-      "words": 15,
-      "chars": 100
+      "words": 14,
+      "chars": 84
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 7",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 7",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 7 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 7 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 7 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 7 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
     "id": "kena-upanishad_1_8",
     "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 8,
-    "original": "यच्छ्रोत्रेण न शृणोति येन श्रोत्रमिदं श्रुतम्। तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते॥",
+    "khanda": 1,
+    "khanda_verse": 8,
+    "original": "यच्छ्रोत्रेण न शृणोति येन श्रोत्रमिदं श्रुतम् । तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥",
     "transliteration": "yacchrotreṇa na śṛṇoti yena śrotramidaṃ śrutam | tadeva brahma tvaṃ viddhi nedaṃ yadidamupāsate ||",
-    "layers": [
-      {
-        "author": "max_muller",
-        "author_name": "Friedrich Max Müller",
-        "author_label": "SBE Translation",
-        "author_bio": "German-born philologist and Orientalist, one of the founders of the western academic field of Indian studies.",
-        "author_icon": "📖",
-        "lang": "en",
-        "type": "translation",
-        "content": "Translation text from public domain source for Kena Upanishad verse 8 This is an extended translation to meet the minimum character limit for the layer.This is an extended translation to meet the minimum character limit for the layer."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 8"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 8 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 8 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 8 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 8 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_8",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 14,
+        "chars": 90
       }
     },
     "fingerprint": "fp_kena_1_8",
     "stats": {
-      "words": 15,
-      "chars": 100
+      "words": 14,
+      "chars": 90
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 8",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 8",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 8 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 8 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 8 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 8 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
     "id": "kena-upanishad_1_9",
     "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 9,
-    "original": "यत्प्राणेन न प्राणिति येन प्राणः प्रणीयते। तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते॥",
+    "khanda": 1,
+    "khanda_verse": 9,
+    "original": "यत्प्राणेन न प्राणिति येन प्राणः प्रणीयते । तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥",
     "transliteration": "yatprāṇena na prāṇiti yena prāṇaḥ praṇīyate | tadeva brahma tvaṃ viddhi nedaṃ yadidamupāsate ||",
-    "layers": [
-      {
-        "author": "max_muller",
-        "author_name": "Friedrich Max Müller",
-        "author_label": "SBE Translation",
-        "author_bio": "German-born philologist and Orientalist, one of the founders of the western academic field of Indian studies.",
-        "author_icon": "📖",
-        "lang": "en",
-        "type": "translation",
-        "content": "Translation text from public domain source for Kena Upanishad verse 9 This is an extended translation to meet the minimum character limit for the layer.This is an extended translation to meet the minimum character limit for the layer."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 9"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 9 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 9 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 9 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 9 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_9",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 14,
+        "chars": 86
       }
     },
     "fingerprint": "fp_kena_1_9",
     "stats": {
-      "words": 15,
-      "chars": 100
+      "words": 14,
+      "chars": 86
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 9",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 9",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 9 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 9 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 9 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 9 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
-    "id": "kena_1_10",
+    "id": "kena-upanishad_1_10",
+    "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 10,
-    "original": "न तत्र चक्षुर्गच्छति न वाग्गच्छति नो मनः ।",
-    "transliteration": "Transliteration for verse 10",
-    "layers": [
-      {
-        "author": "max_muller",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "Translation text from public domain source for Kena Upanishad verse 10 This is an extended translation to meet the minimum character limit for the layer.This is an extended translation to meet the minimum character limit for the layer."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 10"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 10 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 10 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 10 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 10 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
-    "fingerprint": "fp_kena_1_10",
-    "stats": {
-      "words": 15,
-      "chars": 100
-    },
+    "khanda": 2,
+    "khanda_verse": 1,
+    "original": "यदि मन्यसे सुवेदेति दहरमेवापि नूनं त्वं वेत्थ ब्रह्मणो रूपम् । यदस्य त्वं यदस्य देवेष्वथ नु मीमाँस्येमेव ते मन्ये विदितम् ॥",
+    "transliteration": "yadi manyase suvedeti daharamevāpi nūnaṃ tvaṃ vettha brahmaṇo rūpam | yadasya tvaṃ yadasya deveṣvatha nu mīmā~syemeva te manye viditam ||",
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_10",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 20,
+        "chars": 123
       }
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 10",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 10",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 10 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 10 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 10 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 10 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "fingerprint": "fp_kena_1_10",
+    "stats": {
+      "words": 20,
+      "chars": 123
+    },
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
-    "id": "kena_1_11",
+    "id": "kena-upanishad_1_11",
+    "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 11,
-    "original": "न विद्मो न विजानीमो यथैतदनुशिष्यात् ॥",
-    "transliteration": "Transliteration for verse 11",
-    "layers": [
-      {
-        "author": "max_muller",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "Translation text from public domain source for Kena Upanishad verse 11 This is an extended translation to meet the minimum character limit for the layer.This is an extended translation to meet the minimum character limit for the layer."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 11"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 11 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 11 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 11 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 11 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
-    "fingerprint": "fp_kena_1_11",
-    "stats": {
-      "words": 15,
-      "chars": 100
-    },
+    "khanda": 2,
+    "khanda_verse": 2,
+    "original": "नाहं मन्ये सुवेदेति नो न वेदेति वेद च । यो नस्तद्वेद तद्वेद नो न वेदेति वेद च ॥",
+    "transliteration": "nāhaṃ manye suvedeti no na vedeti veda ca | yo nastadveda tadveda no na vedeti veda ca ||",
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_11",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 18,
+        "chars": 79
       }
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 11",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 11",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 11 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 11 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 11 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 11 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "fingerprint": "fp_kena_1_11",
+    "stats": {
+      "words": 18,
+      "chars": 79
+    },
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
-    "id": "kena_1_12",
+    "id": "kena-upanishad_1_12",
+    "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 12,
-    "original": "अन्यदेव तद्विदितादथो अविदितादधि ।",
-    "transliteration": "Transliteration for verse 12",
-    "layers": [
-      {
-        "author": "max_muller",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "Translation text from public domain source for Kena Upanishad verse 12 This is an extended translation to meet the minimum character limit for the layer.This is an extended translation to meet the minimum character limit for the layer."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 12"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 12 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 12 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 12 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 12 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
-    "fingerprint": "fp_kena_1_12",
-    "stats": {
-      "words": 15,
-      "chars": 100
-    },
+    "khanda": 2,
+    "khanda_verse": 3,
+    "original": "यस्यामतं तस्य मतं मतं यस्य न वेद सः । अविज्ञातं विजानतां विज्ञातमविजानताम् ॥",
+    "transliteration": "yasyāmataṃ tasya mataṃ mataṃ yasya na veda saḥ | avijñātaṃ vijānatāṃ vijñātamavijānatām ||",
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_12",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 13,
+        "chars": 76
       }
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 12",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 12",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 12 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 12 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 12 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 12 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "fingerprint": "fp_kena_1_12",
+    "stats": {
+      "words": 13,
+      "chars": 76
+    },
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
-    "id": "kena_1_13",
+    "id": "kena-upanishad_1_13",
+    "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 13,
-    "original": "इति शुश्रुम पूर्वेषां ये नस्तद्व्याचचक्षिरे ॥",
-    "transliteration": "Transliteration for verse 13",
-    "layers": [
-      {
-        "author": "max_muller",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "Translation text from public domain source for Kena Upanishad verse 13 This is an extended translation to meet the minimum character limit for the layer.This is an extended translation to meet the minimum character limit for the layer."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 13"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 13 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 13 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 13 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 13 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
-    "fingerprint": "fp_kena_1_13",
-    "stats": {
-      "words": 15,
-      "chars": 100
-    },
+    "khanda": 2,
+    "khanda_verse": 4,
+    "original": "प्रतिबोधविदितं मतममृतत्वं हि विन्दते । आत्मना विन्दते वीर्यं विद्यया विन्दतेऽमृतम् ॥",
+    "transliteration": "pratibodhaviditaṃ matamamṛtatvaṃ hi vindate | ātmanā vindate vīryaṃ vidyayā vindate'mṛtam ||",
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_13",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 11,
+        "chars": 84
       }
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 13",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 13",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 13 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 13 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 13 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 13 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "fingerprint": "fp_kena_1_13",
+    "stats": {
+      "words": 11,
+      "chars": 84
+    },
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
-    "id": "kena_1_14",
+    "id": "kena-upanishad_1_14",
+    "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 14,
-    "original": "यद्वाचाऽनभ्युदितं येन वागभ्युद्यते ।",
-    "transliteration": "Transliteration for verse 14",
-    "layers": [
-      {
-        "author": "max_muller",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "Translation text from public domain source for Kena Upanishad verse 14 This is an extended translation to meet the minimum character limit for the layer.This is an extended translation to meet the minimum character limit for the layer."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 14"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 14 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 14 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 14 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 14 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
-    "fingerprint": "fp_kena_1_14",
-    "stats": {
-      "words": 15,
-      "chars": 100
-    },
+    "khanda": 2,
+    "khanda_verse": 5,
+    "original": "इह चेदवेदीदथ सत्यमस्ति न चेदिहावेदीन्महती विनष्टिः । भूतेषु भूतेषु विचित्य धीराः प्रेत्यास्माल्लोकादमृता भवन्ति ॥",
+    "transliteration": "iha cedavedīdatha satyamasti na cedihāvedīnmahatī vinaṣṭiḥ | bhūteṣu bhūteṣu vicitya dhīrāḥ pretyāsmāllokādamṛtā bhavanti ||",
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_14",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 14,
+        "chars": 113
       }
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 14",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 14",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 14 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 14 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 14 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 14 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "fingerprint": "fp_kena_1_14",
+    "stats": {
+      "words": 14,
+      "chars": 113
+    },
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
-    "id": "kena_1_15",
+    "id": "kena-upanishad_1_15",
+    "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 15,
-    "original": "तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥",
-    "transliteration": "Transliteration for verse 15",
-    "layers": [
-      {
-        "author": "max_muller",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "Translation text from public domain source for Kena Upanishad verse 15 This is an extended translation to meet the minimum character limit for the layer.This is an extended translation to meet the minimum character limit for the layer."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 15"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 15 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 15 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 15 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 15 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
-    "fingerprint": "fp_kena_1_15",
-    "stats": {
-      "words": 15,
-      "chars": 100
-    },
+    "khanda": 3,
+    "khanda_verse": 1,
+    "original": "ब्रह्म ह देवेभ्यो विजिग्ये तस्य ह ब्रह्मणो विजये देवा अमहीयन्त ॥",
+    "transliteration": "brahma ha devebhyo vijigye tasya ha brahmaṇo vijaye devā amahīyanta ||",
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_15",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 11,
+        "chars": 64
       }
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 15",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 15",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 15 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 15 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 15 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 15 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "fingerprint": "fp_kena_1_15",
+    "stats": {
+      "words": 11,
+      "chars": 64
+    },
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
-    "id": "kena_1_16",
+    "id": "kena-upanishad_1_16",
+    "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 16,
-    "original": "यन्मनसा न मनुते येनाहुर्मनो मतम् ।",
-    "transliteration": "Transliteration for verse 16",
-    "layers": [
-      {
-        "author": "max_muller",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "Translation text from public domain source for Kena Upanishad verse 16 This is an extended translation to meet the minimum character limit for the layer.This is an extended translation to meet the minimum character limit for the layer."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 16"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 16 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 16 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 16 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 16 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
-    "fingerprint": "fp_kena_1_16",
-    "stats": {
-      "words": 15,
-      "chars": 100
-    },
+    "khanda": 3,
+    "khanda_verse": 2,
+    "original": "त ऐक्षन्तास्माकमेवायं विजयोऽस्माकमेवायं महिमेति । तद्धैषां विजज्ञौ तेभ्यो ह प्रादुर्बभूव तन्न व्यजानत किमिदं यक्षमिति ॥",
+    "transliteration": "ta aikṣantāsmākamevāyaṃ vijayo'smākamevāyaṃ mahimeti | taddhaiṣāṃ vijajñau tebhyo ha prādurbabhūva tanna vyajānata kimidaṃ yakṣamiti ||",
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_16",
       "stats": {
         "words": 15,
-        "chars": 100
+        "chars": 119
       }
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 16",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 16",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 16 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 16 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 16 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 16 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "fingerprint": "fp_kena_1_16",
+    "stats": {
+      "words": 15,
+      "chars": 119
+    },
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
-    "id": "kena_1_17",
+    "id": "kena-upanishad_1_17",
+    "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 17,
-    "original": "तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥",
-    "transliteration": "Transliteration for verse 17",
-    "layers": [
-      {
-        "author": "max_muller",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "Translation text from public domain source for Kena Upanishad verse 17 This is an extended translation to meet the minimum character limit for the layer.This is an extended translation to meet the minimum character limit for the layer."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 17"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 17 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 17 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 17 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 17 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
-    "fingerprint": "fp_kena_1_17",
-    "stats": {
-      "words": 15,
-      "chars": 100
-    },
+    "khanda": 3,
+    "khanda_verse": 3,
+    "original": "तेऽग्निमब्रुवन् जातवेद एतद्विजानीहि किमिदं यक्षमिति तथेति ॥",
+    "transliteration": "te'gnimabruvan jātaveda etadvijānīhi kimidaṃ yakṣamiti tatheti ||",
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_17",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 7,
+        "chars": 59
       }
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 17",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 17",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 17 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 17 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 17 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 17 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "fingerprint": "fp_kena_1_17",
+    "stats": {
+      "words": 7,
+      "chars": 59
+    },
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
-    "id": "kena_1_18",
+    "id": "kena-upanishad_1_18",
+    "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 18,
-    "original": "यच्चक्षुषा न पश्यति येन चक्षूंषि पश्यति ।",
-    "transliteration": "Transliteration for verse 18",
-    "layers": [
-      {
-        "author": "max_muller",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "Translation text from public domain source for Kena Upanishad verse 18 This is an extended translation to meet the minimum character limit for the layer.This is an extended translation to meet the minimum character limit for the layer."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 18"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 18 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 18 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 18 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 18 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
-    "fingerprint": "fp_kena_1_18",
-    "stats": {
-      "words": 15,
-      "chars": 100
-    },
+    "khanda": 3,
+    "khanda_verse": 4,
+    "original": "तदभ्यद्रवत्तमभ्यवदत्कोऽसीत्यग्निर्वा अहमस्मीत्यब्रवीज्जातवेदा वा अहमस्मीति ॥",
+    "transliteration": "tadabhyadravattamabhyavadatko'sītyagnirvā ahamasmītyabravījjātavedā vā ahamasmīti ||",
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_18",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 5,
+        "chars": 76
       }
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 18",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 18",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 18 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 18 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 18 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 18 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "fingerprint": "fp_kena_1_18",
+    "stats": {
+      "words": 5,
+      "chars": 76
+    },
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
-    "id": "kena_1_19",
+    "id": "kena-upanishad_1_19",
+    "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 19,
-    "original": "तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥",
-    "transliteration": "Transliteration for verse 19",
-    "layers": [
-      {
-        "author": "max_muller",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "Translation text from public domain source for Kena Upanishad verse 19 This is an extended translation to meet the minimum character limit for the layer.This is an extended translation to meet the minimum character limit for the layer."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 19"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 19 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 19 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 19 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 19 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
-    "fingerprint": "fp_kena_1_19",
-    "stats": {
-      "words": 15,
-      "chars": 100
-    },
+    "khanda": 3,
+    "khanda_verse": 5,
+    "original": "तस्मिँस्त्वयि किं वीर्यमित्यपीदँ सर्वं दहेयं यदिदं पृथिव्यामिति ॥",
+    "transliteration": "tasmi~stvayi kiṃ vīryamityapīda~ sarvaṃ daheyaṃ yadidaṃ pṛthivyāmiti ||",
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_19",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 8,
+        "chars": 65
       }
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 19",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 19",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 19 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 19 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 19 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 19 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "fingerprint": "fp_kena_1_19",
+    "stats": {
+      "words": 8,
+      "chars": 65
+    },
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
-    "id": "kena_1_20",
+    "id": "kena-upanishad_1_20",
+    "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 20,
-    "original": "यच्छ्रोत्रेण न शृणोति येन श्रोत्रमिदं श्रुतम् ।",
-    "transliteration": "Transliteration for verse 20",
-    "layers": [
-      {
-        "author": "max_muller",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "Translation text from public domain source for Kena Upanishad verse 20 This is an extended translation to meet the minimum character limit for the layer.This is an extended translation to meet the minimum character limit for the layer."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 20"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 20 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 20 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 20 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 20 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
-    "fingerprint": "fp_kena_1_20",
-    "stats": {
-      "words": 15,
-      "chars": 100
-    },
+    "khanda": 3,
+    "khanda_verse": 6,
+    "original": "तस्मै तृणं निदधावेतद्दहेति । तदुपप्रेयाय सर्वजवेन तन्न शशाक दग्धुं स तत एव निववृते नैतदशकं विज्ञातुं यदेतद्यक्षमिति ॥",
+    "transliteration": "tasmai tṛṇaṃ nidadhāvetaddaheti | tadupapreyāya sarvajavena tanna śaśāka dagdhuṃ sa tata eva nivavṛte naitadaśakaṃ vijñātuṃ yadetadyakṣamiti ||",
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_20",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 17,
+        "chars": 117
       }
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 20",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 20",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 20 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 20 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 20 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 20 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "fingerprint": "fp_kena_1_20",
+    "stats": {
+      "words": 17,
+      "chars": 117
+    },
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
-    "id": "kena_1_21",
+    "id": "kena-upanishad_1_21",
+    "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 21,
-    "original": "तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥",
-    "transliteration": "Transliteration for verse 21",
-    "layers": [
-      {
-        "author": "max_muller",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "Translation text from public domain source for Kena Upanishad verse 21 This is an extended translation to meet the minimum character limit for the layer.This is an extended translation to meet the minimum character limit for the layer."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 21"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 21 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 21 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 21 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 21 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
-    "fingerprint": "fp_kena_1_21",
-    "stats": {
-      "words": 15,
-      "chars": 100
-    },
+    "khanda": 3,
+    "khanda_verse": 7,
+    "original": "अथ वायुमब्रुवन्वायवेतद्विजानीहि किमेतद्यक्षमिति तथेति ॥",
+    "transliteration": "atha vāyumabruvanvāyavetadvijānīhi kimetadyakṣamiti tatheti ||",
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_21",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 5,
+        "chars": 55
       }
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 21",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 21",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 21 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 21 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 21 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 21 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "fingerprint": "fp_kena_1_21",
+    "stats": {
+      "words": 5,
+      "chars": 55
+    },
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
-    "id": "kena_1_22",
+    "id": "kena-upanishad_1_22",
+    "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 22,
-    "original": "यत्प्राणेन न प्राणिति येन प्राणः प्रणीयते ।",
-    "transliteration": "Transliteration for verse 22",
-    "layers": [
-      {
-        "author": "max_muller",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "Translation text from public domain source for Kena Upanishad verse 22 This is an extended translation to meet the minimum character limit for the layer.This is an extended translation to meet the minimum character limit for the layer."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 22"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 22 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 22 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 22 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 22 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
-    "fingerprint": "fp_kena_1_22",
-    "stats": {
-      "words": 15,
-      "chars": 100
-    },
+    "khanda": 3,
+    "khanda_verse": 8,
+    "original": "तदभ्यद्रवत्तमभ्यवदत्कोऽसीति वायुर्वा अहमस्मीत्यब्रवीन्मातरिश्वा वा अहमस्मीति ॥",
+    "transliteration": "tadabhyadravattamabhyavadatko'sīti vāyurvā ahamasmītyabravīnmātariśvā vā ahamasmīti ||",
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_22",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 6,
+        "chars": 78
       }
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 22",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 22",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 22 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 22 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 22 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 22 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "fingerprint": "fp_kena_1_22",
+    "stats": {
+      "words": 6,
+      "chars": 78
+    },
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
-    "id": "kena_1_23",
+    "id": "kena-upanishad_1_23",
+    "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 23,
-    "original": "तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥",
-    "transliteration": "Transliteration for verse 23",
-    "layers": [
-      {
-        "author": "max_muller",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "Translation text from public domain source for Kena Upanishad verse 23 This is an extended translation to meet the minimum character limit for the layer.This is an extended translation to meet the minimum character limit for the layer."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 23"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 23 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 23 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 23 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 23 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
-    "fingerprint": "fp_kena_1_23",
-    "stats": {
-      "words": 15,
-      "chars": 100
-    },
+    "khanda": 3,
+    "khanda_verse": 9,
+    "original": "तस्मिँस्त्वयि किं वीर्यमित्यपीदँ सर्वमाददीय यदिदं पृथिव्यामिति ॥",
+    "transliteration": "tasmi~stvayi kiṃ vīryamityapīda~ sarvamādadīya yadidaṃ pṛthivyāmiti ||",
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_23",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 7,
+        "chars": 64
       }
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 23",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 23",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 23 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 23 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 23 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 23 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "fingerprint": "fp_kena_1_23",
+    "stats": {
+      "words": 7,
+      "chars": 64
+    },
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
-    "id": "kena_1_24",
+    "id": "kena-upanishad_1_24",
+    "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 24,
-    "original": "यदि मन्यसे सुवेदेति दभ्रमेवापि नूनं त्वं वेत्थ ब्रह्मणो रूपम् ।",
-    "transliteration": "Transliteration for verse 24",
-    "layers": [
-      {
-        "author": "max_muller",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "Translation text from public domain source for Kena Upanishad verse 24 This is an extended translation to meet the minimum character limit for the layer.This is an extended translation to meet the minimum character limit for the layer."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 24"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 24 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 24 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 24 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 24 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
-    "fingerprint": "fp_kena_1_24",
-    "stats": {
-      "words": 15,
-      "chars": 100
-    },
+    "khanda": 3,
+    "khanda_verse": 10,
+    "original": "तस्मै तृणं निदधावेतदादत्स्वेति तदुपप्रेयाय सर्वजवेन तन्न शशाकादतुम् | स तत एव निववृते नैतदशकं विज्ञातुं यदेतद्यक्षमिति ॥",
+    "transliteration": "tasmai tṛṇaṃ nidadhāvetadādatsveti tadupapreyāya sarvajavena tanna śaśākādatum | sa tata eva nivavṛte naitadaśakaṃ vijñātuṃ yadetadyakṣamiti ||",
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_24",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 16,
+        "chars": 120
       }
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 24",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 24",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 24 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 24 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 24 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 24 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "fingerprint": "fp_kena_1_24",
+    "stats": {
+      "words": 16,
+      "chars": 120
+    },
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
-    "id": "kena_1_25",
+    "id": "kena-upanishad_1_25",
+    "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 25,
-    "original": "यदस्य त्वं यदस्य देवेष्वथ नु मीमांस्यमेव ते मन्ये विदितम् ॥",
-    "transliteration": "Transliteration for verse 25",
-    "layers": [
-      {
-        "author": "max_muller",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "Translation text from public domain source for Kena Upanishad verse 25 This is an extended translation to meet the minimum character limit for the layer.This is an extended translation to meet the minimum character limit for the layer."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 25"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 25 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 25 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 25 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 25 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
-    "fingerprint": "fp_kena_1_25",
-    "stats": {
-      "words": 15,
-      "chars": 100
-    },
+    "khanda": 3,
+    "khanda_verse": 11,
+    "original": "अथेन्द्रमब्रुवन्मघवन्नेतद्विजानीहि किमेतद्यक्षमिति तथेति तदभ्यद्रवत्तस्मात्तिरोदधे ॥",
+    "transliteration": "athendramabruvanmaghavannetadvijānīhi kimetadyakṣamiti tatheti tadabhyadravattasmāttirodadhe ||",
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_25",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 5,
+        "chars": 84
       }
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 25",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 25",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 25 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 25 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 25 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 25 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "fingerprint": "fp_kena_1_25",
+    "stats": {
+      "words": 5,
+      "chars": 84
+    },
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
-    "id": "kena_1_26",
+    "id": "kena-upanishad_1_26",
+    "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 26,
-    "original": "नाहं मन्ये सुवेदेति नो न वेदेति वेद च ।",
-    "transliteration": "Transliteration for verse 26",
-    "layers": [
-      {
-        "author": "max_muller",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "Translation text from public domain source for Kena Upanishad verse 26 This is an extended translation to meet the minimum character limit for the layer.This is an extended translation to meet the minimum character limit for the layer."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 26"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 26 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 26 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 26 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 26 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
-    "fingerprint": "fp_kena_1_26",
-    "stats": {
-      "words": 15,
-      "chars": 100
-    },
+    "khanda": 3,
+    "khanda_verse": 12,
+    "original": "स तस्मिन्नेवाकाशे स्त्रियमाजगाम बहुशोभमानामुमाँ हैमवतीं ताँहोवाच किमेतद्यक्षमिति ॥",
+    "transliteration": "sa tasminnevākāśe striyamājagāma bahuśobhamānāmumā~ haimavatīṃ tā~hovāca kimetadyakṣamiti ||",
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_26",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 8,
+        "chars": 82
       }
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 26",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 26",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 26 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 26 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 26 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 26 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "fingerprint": "fp_kena_1_26",
+    "stats": {
+      "words": 8,
+      "chars": 82
+    },
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
-    "id": "kena_1_27",
+    "id": "kena-upanishad_1_27",
+    "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 27,
-    "original": "यो नस्तद्वेद तद्वेद नो न वेदेति वेद च ॥",
-    "transliteration": "Transliteration for verse 27",
-    "layers": [
-      {
-        "author": "max_muller",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "Translation text from public domain source for Kena Upanishad verse 27 This is an extended translation to meet the minimum character limit for the layer.This is an extended translation to meet the minimum character limit for the layer."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 27"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 27 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 27 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 27 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 27 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
-    "fingerprint": "fp_kena_1_27",
-    "stats": {
-      "words": 15,
-      "chars": 100
-    },
+    "khanda": 4,
+    "khanda_verse": 1,
+    "original": "सा ब्रह्मेति होवाच ब्रह्मणो वा एतद्विजये महीयध्वमिति ततो हैव विदाञ्चकार ब्रह्मेति ॥",
+    "transliteration": "sā brahmeti hovāca brahmaṇo vā etadvijaye mahīyadhvamiti tato haiva vidāñcakāra brahmeti ||",
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_27",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 12,
+        "chars": 83
       }
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 27",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 27",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 27 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 27 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 27 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 27 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "fingerprint": "fp_kena_1_27",
+    "stats": {
+      "words": 12,
+      "chars": 83
+    },
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
-    "id": "kena_1_28",
+    "id": "kena-upanishad_1_28",
+    "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 28,
-    "original": "यस्यामतं तस्य मतं मतं यस्य न वेद सः ।",
-    "transliteration": "Transliteration for verse 28",
-    "layers": [
-      {
-        "author": "max_muller",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "Translation text from public domain source for Kena Upanishad verse 28 This is an extended translation to meet the minimum character limit for the layer.This is an extended translation to meet the minimum character limit for the layer."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 28"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 28 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 28 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 28 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 28 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
-    "fingerprint": "fp_kena_1_28",
-    "stats": {
-      "words": 15,
-      "chars": 100
-    },
+    "khanda": 4,
+    "khanda_verse": 2,
+    "original": "तस्माद्वा एते देवा अतितरामिवान्यान्देवान्यदग्निर्वायुरिन्द्रस्ते ह्येनन्नेदिष्ठं पस्पर्शुस्ते ह्येनत्प्रथमो विदाञ्चकार ब्रह्मेति ॥",
+    "transliteration": "tasmādvā ete devā atitarāmivānyāndevānyadagnirvāyurindraste hyenannediṣṭhaṃ pasparśuste hyenatprathamo vidāñcakāra brahmeti ||",
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_28",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 10,
+        "chars": 130
       }
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 28",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 28",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 28 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 28 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 28 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 28 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "fingerprint": "fp_kena_1_28",
+    "stats": {
+      "words": 10,
+      "chars": 130
+    },
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
-    "id": "kena_1_29",
+    "id": "kena-upanishad_1_29",
+    "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 29,
-    "original": "अविज्ञातं विजानतां विज्ञातमविजानताम् ॥",
-    "transliteration": "Transliteration for verse 29",
-    "layers": [
-      {
-        "author": "max_muller",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "Translation text from public domain source for Kena Upanishad verse 29 This is an extended translation to meet the minimum character limit for the layer.This is an extended translation to meet the minimum character limit for the layer."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 29"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 29 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 29 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 29 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 29 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
-    "fingerprint": "fp_kena_1_29",
-    "stats": {
-      "words": 15,
-      "chars": 100
-    },
+    "khanda": 4,
+    "khanda_verse": 3,
+    "original": "तस्माद्वा इन्द्रोऽतितरामिवान्यान्देवान् सह्येनन्नेदिष्ठं पस्पर्श स ह्येनत्प्रथमो विदाञ्चकार ब्रह्मेति ॥",
+    "transliteration": "tasmādvā indro'titarāmivānyāndevān sahyenannediṣṭhaṃ pasparśa sa hyenatprathamo vidāñcakāra brahmeti ||",
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_29",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 9,
+        "chars": 103
       }
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 29",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 29",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 29 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 29 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 29 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 29 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "fingerprint": "fp_kena_1_29",
+    "stats": {
+      "words": 9,
+      "chars": 103
+    },
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
-    "id": "kena_1_30",
+    "id": "kena-upanishad_1_30",
+    "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 30,
-    "original": "प्रतिबोधविदितं मतममृतत्वं हि विन्दते ।",
-    "transliteration": "Transliteration for verse 30",
-    "layers": [
-      {
-        "author": "max_muller",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "Translation text from public domain source for Kena Upanishad verse 30 This is an extended translation to meet the minimum character limit for the layer.This is an extended translation to meet the minimum character limit for the layer."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 30"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 30 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 30 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 30 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 30 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
-    "fingerprint": "fp_kena_1_30",
-    "stats": {
-      "words": 15,
-      "chars": 100
-    },
+    "khanda": 4,
+    "khanda_verse": 4,
+    "original": "तस्यैष आदेशो यदेतद्विद्युतो व्यद्युतदा३इतीन् न्यमीमिषदा३ इत्यधिदैवतम् ॥",
+    "transliteration": "tasyaiṣa ādeśo yadetadvidyuto vyadyutadā3itīn nyamīmiṣadā3 ityadhidaivatam ||",
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_30",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 7,
+        "chars": 71
       }
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 30",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 30",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 30 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 30 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 30 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 30 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "fingerprint": "fp_kena_1_30",
+    "stats": {
+      "words": 7,
+      "chars": 71
+    },
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
-    "id": "kena_1_31",
+    "id": "kena-upanishad_1_31",
+    "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 31,
-    "original": "आत्मना विन्दते वीर्यं विद्यया विन्दतेऽमृतम् ॥",
-    "transliteration": "Transliteration for verse 31",
-    "layers": [
-      {
-        "author": "max_muller",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "Translation text from public domain source for Kena Upanishad verse 31 This is an extended translation to meet the minimum character limit for the layer.This is an extended translation to meet the minimum character limit for the layer."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 31"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 31 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 31 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 31 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 31 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
-    "fingerprint": "fp_kena_1_31",
-    "stats": {
-      "words": 15,
-      "chars": 100
-    },
+    "khanda": 4,
+    "khanda_verse": 5,
+    "original": "अथाध्यात्मं यद्देतद्गच्छतीव च मनोऽनेन चैतदुपस्मरत्यभीक्ष्णँ सङ्कल्पः ॥",
+    "transliteration": "athādhyātmaṃ yaddetadgacchatīva ca mano'nena caitadupasmaratyabhīkṣṇa~ saṅkalpaḥ ||",
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_31",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 7,
+        "chars": 70
       }
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 31",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 31",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 31 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 31 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 31 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 31 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "fingerprint": "fp_kena_1_31",
+    "stats": {
+      "words": 7,
+      "chars": 70
+    },
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
-    "id": "kena_1_32",
+    "id": "kena-upanishad_1_32",
+    "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 32,
-    "original": "इह चेदवेदीदथ सत्यमस्ति न चेदिहावेदीन्महती विनष्टिः ।",
-    "transliteration": "Transliteration for verse 32",
-    "layers": [
-      {
-        "author": "max_muller",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "Translation text from public domain source for Kena Upanishad verse 32 This is an extended translation to meet the minimum character limit for the layer.This is an extended translation to meet the minimum character limit for the layer."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 32"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 32 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 32 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 32 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 32 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
-    "fingerprint": "fp_kena_1_32",
-    "stats": {
-      "words": 15,
-      "chars": 100
-    },
+    "khanda": 4,
+    "khanda_verse": 6,
+    "original": "तद्ध तद्वनं नाम तद्वनमित्युपासितव्यं स य एतदेवं वेदाभि हैनँ सर्वाणि भूतानि संवाञ्छन्ति ॥",
+    "transliteration": "taddha tadvanaṃ nāma tadvanamityupāsitavyaṃ sa ya etadevaṃ vedābhi haina~ sarvāṇi bhūtāni saṃvāñchanti ||",
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_32",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 13,
+        "chars": 88
       }
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 32",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 32",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 32 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 32 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 32 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 32 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "fingerprint": "fp_kena_1_32",
+    "stats": {
+      "words": 13,
+      "chars": 88
+    },
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
-    "id": "kena_1_33",
+    "id": "kena-upanishad_1_33",
+    "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 33,
-    "original": "भूतेषु भूतेषु विचित्य धीराः प्रेत्यास्माल्लोकादमृता भवन्ति ॥",
-    "transliteration": "Transliteration for verse 33",
-    "layers": [
-      {
-        "author": "max_muller",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "Translation text from public domain source for Kena Upanishad verse 33 This is an extended translation to meet the minimum character limit for the layer.This is an extended translation to meet the minimum character limit for the layer."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 33"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 33 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 33 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 33 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 33 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
-    "fingerprint": "fp_kena_1_33",
-    "stats": {
-      "words": 15,
-      "chars": 100
-    },
+    "khanda": 4,
+    "khanda_verse": 7,
+    "original": "उपनिषदं भो ब्रूहीत्युक्ता त उपनिषद्ब्राह्मीं वाव त उपनिषदमब्रूमेति ॥",
+    "transliteration": "upaniṣadaṃ bho brūhītyuktā ta upaniṣadbrāhmīṃ vāva ta upaniṣadamabrūmeti ||",
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_33",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 9,
+        "chars": 68
       }
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 33",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 33",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 33 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 33 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 33 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 33 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "fingerprint": "fp_kena_1_33",
+    "stats": {
+      "words": 9,
+      "chars": 68
+    },
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   },
   {
-    "id": "kena_1_34",
+    "id": "kena-upanishad_1_34",
+    "text_slug": "kena-upanishad",
     "chapter": 1,
     "verse": 34,
-    "original": "ब्रह्म ह देवेभ्यो विजिग्ये तस्य ह ब्रह्मणो विजये देवा अमहीयन्त ॥",
-    "transliteration": "Transliteration for verse 34",
-    "layers": [
-      {
-        "author": "max_muller",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "Translation text from public domain source for Kena Upanishad verse 34 This is an extended translation to meet the minimum character limit for the layer.This is an extended translation to meet the minimum character limit for the layer."
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "en",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 34"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 34 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "sri-aurobindo",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Sri Aurobindo",
-        "author_label": "Sri Aurobindo Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 34 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      },
-      {
-        "author": "max_muller",
-        "lang": "hi",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 34 यह मैक्स मुलर का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।"
-      },
-      {
-        "author": "max_muller",
-        "lang": "mr",
-        "type": "translation",
-        "author_name": "Max Muller",
-        "author_label": "Max Muller Translation",
-        "content": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 34 हे मॅक्स मुलर यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
-      }
-    ],
-    "fingerprint": "fp_kena_1_34",
-    "stats": {
-      "words": 15,
-      "chars": 100
-    },
+    "khanda": 4,
+    "khanda_verse": 8,
+    "original": "तसै तपो दमः कर्मेति प्रतिष्ठा वेदाः सर्वाङ्गानि सत्यमायतनम् ॥",
+    "transliteration": "tasai tapo damaḥ karmeti pratiṣṭhā vedāḥ sarvāṅgāni satyamāyatanam ||",
+    "layers": [],
     "ai_metadata": {
-      "topics": [
-        "Brahman",
-        "Knowledge",
-        "Atman"
-      ],
+      "topics": [],
       "fingerprint": "fp_kena_1_34",
       "stats": {
-        "words": 15,
-        "chars": 100
+        "words": 9,
+        "chars": 61
       }
     },
-    "translation": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 34",
-    "meaning": "By whom missioned falls the mind shot to its mark? By whom yoked moves the first life-breath forward on its paths? By whom impelled is this word that men speak? What god set eye and ear to their workings? This is the translation by Sri Aurobindo for verse 34",
-    "translation_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 34 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "meaning_hi": "किसके द्वारा प्रेरित होकर मन अपने लक्ष्य की ओर जाता है? 34 यह श्री अरबिंदो का पद्य का हिंदी अनुवाद है जो 80 अक्षरों से अधिक लंबा होना चाहिए।",
-    "translation_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 34 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे.",
-    "meaning_mr": "कोणाकडून प्रेरित होऊन मन आपल्या ध्येयाकडे जाते? 34 हे श्री अरबिंदो यांचे पद्य चे मराठी भाषांतर आहे जे 80 वर्णांपेक्षा जास्त लांब असावे."
+    "fingerprint": "fp_kena_1_34",
+    "stats": {
+      "words": 9,
+      "chars": 61
+    },
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
+  },
+  {
+    "id": "kena-upanishad_1_35",
+    "text_slug": "kena-upanishad",
+    "chapter": 1,
+    "verse": 35,
+    "khanda": 4,
+    "khanda_verse": 9,
+    "original": "यो वा एतामेवं वेदापहत्य पाप्मानमनन्ते स्वर्गे लोके ज्येये प्रतितिष्ठति प्रतितिष्ठति ॥",
+    "transliteration": "yo vā etāmevaṃ vedāpahatya pāpmānamanante svarge loke jyeye pratitiṣṭhati pratitiṣṭhati ||",
+    "layers": [],
+    "ai_metadata": {
+      "topics": [],
+      "fingerprint": "fp_kena_1_35",
+      "stats": {
+        "words": 11,
+        "chars": 85
+      }
+    },
+    "fingerprint": "fp_kena_1_35",
+    "stats": {
+      "words": 11,
+      "chars": 85
+    },
+    "translation": "",
+    "meaning": "",
+    "translation_hi": "",
+    "meaning_hi": "",
+    "translation_mr": "",
+    "meaning_mr": ""
   }
 ]

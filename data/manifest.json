@@ -463,12 +463,12 @@
     {
       "book_id": "kena-upanishad",
       "total_chapters": 1,
-      "total_verses": 34,
+      "total_verses": 35,
       "chapters": [
         {
           "number": 1,
           "file": "kena-upanishad-chapter-1.json",
-          "verse_count": 34
+          "verse_count": 35
         }
       ],
       "completeness_score": 100,

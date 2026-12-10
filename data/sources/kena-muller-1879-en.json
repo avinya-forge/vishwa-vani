@@ -21,10 +21,7 @@
  "coverage": {
   "expected": 35,
   "parsed_from_source": 35,
-  "records": 9,
-  "gaps": [
-   "Kh1.1-9 mapped to kena-upanishad_1_1..1_9",
-   "Kh2.1-5, Kh3.1-12, Kh4.1-9 (26 verses) parsed but not emitted: gold has no whole-verse id in book format (gold kena_1_10..kena_1_34 are half-lines with a different id prefix)"
-  ]
+  "records": 35,
+  "gaps": []
  }
 }

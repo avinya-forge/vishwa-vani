@@ -1,0 +1,25 @@
+{
+ "source_id": "kena-verse-text-sa-wikisource",
+ "book": "kena-upanishad",
+ "kind": "verse_text",
+ "lang": "sa",
+ "author": "Kena Upanishad (Sanskrit text); page contributors of Sanskrit Wikisource",
+ "work": "केनोपनिषद् (Kena Upanishad), Sanskrit Wikisource",
+ "edition": "Sanskrit Wikisource, page केनोपनिषद् (redirect from केनोपनिषत्), revision 407400 of 2025-02-07T12:33:58Z",
+ "translator_or_editor": "Sanskrit Wikisource contributors",
+ "year": 2025,
+ "licence": "cc-by-sa-4.0",
+ "licence_evidence": "Sanskrit Wikisource text is licensed Creative Commons Attribution-ShareAlike 4.0 (MediaWiki API siteinfo rightsinfo: 'Creative Commons Attribution-Share Alike 4.0', https://creativecommons.org/licenses/by-sa/4.0/). Attribution required: \"Sanskrit Wikisource contributors, केनोपनिषद्, revision 407400 (2025-02-07), https://sa.wikisource.org/w/index.php?title=%E0%A4%95%E0%A5%87%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D&oldid=407400, CC BY-SA 4.0\". Share-alike: the Sanskrit verse text layer (and its IAST transliteration) stays under CC BY-SA 4.0 when redistributed. The Upanishad itself is ancient; the licence covers this digital edition. The page text was changed only by dropping the verse numbers, the shanti-path and colophon lines and one footnote.",
+ "urls": [
+  "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D",
+  "https://sa.wikisource.org/w/index.php?title=%E0%A4%95%E0%A5%87%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D&oldid=407400",
+  "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&titles=केनोपनिषत्&redirects=1&rvprop=ids|timestamp|content&rvslots=main"
+ ],
+ "retrieved_at": "2026-12-10T16:32:10Z",
+ "parser": "scripts/sources/kena_verse_text_sa_wikisource.py",
+ "coverage": {
+  "expected": 35,
+  "records": 35,
+  "gaps": []
+ }
+}

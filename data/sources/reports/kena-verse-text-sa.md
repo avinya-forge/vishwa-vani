@@ -1,3 +1,5 @@
+> Superseded (10 Dec 2026, DATA-KENA-02): the Wikisource text is now ingested as `kena-verse-text-sa-wikisource` under an accepted CC BY-SA 4.0 policy. The mapping below describes the OLD gold (34 entries) and is kept as history.
+
 # kena-verse-text-sa (verse_text, sa) - NOT INGESTED
 Verdict: no source with an acceptable licence was found, so no records were written.
 
