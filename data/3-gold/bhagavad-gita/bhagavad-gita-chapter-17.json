@@ -44,6 +44,24 @@
           "source_ref": "https://archive.sacred-texts.com/hin/sbe08/sbe0819.htm pp. 117 / ch. 17, section \"Arguna said\" (source verses 1-1, bounded by speaker headings; Telang prints no verse numbers)"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "The ignorant, but faithful.\n\n\" The Lord's words (xvi. 24) having given Arjuna an occasion for a question, he said :\n\nIVJioso : not exactly specified. It must refer to those who, endued with faith, i. c, thinking that there is something beyond, — on observing the conduct of the learned, — worship the Gods and the like, unaware of the procedure laid down in the scriptures, the sruti and the smriti. Those, on the other hand, who, while knowing the injunctions of the scripture, set them aside and worship the Gods, &c., contrary to those injunctions, — they cannot indeed be meant here, because of the qualification that they are ' endued with faith '. We cannot suppose that those men are endued with faith who, while knowing the scriptural injunctions about the worship of the Gods, etc., set them aside, without caring for them^^ and engage in the worship of the Gods which is not in accordance with the injunctions. Therefore it is only the persons of the other class described above that are here referred to. Arjuna's question may be thus stated : Is the worship offered by them to the Gods, etc., based in Sattva, or Rajas, or Tainas ?\n\nThe three kinds of Faith.\n\nSeeing that such a general question cannot be answered without reference to the several particular aspects of it, the",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 17 v. 1 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -52,7 +70,7 @@
       "stats": {
         "original_words": 17,
         "translit_words": 16,
-        "layers_count": 2
+        "layers_count": 3
       },
       "fingerprint": "1447b92a8b79c59ff89b75a51168b300"
     }
@@ -131,6 +149,24 @@
           "bhagavad-gita_17_27",
           "bhagavad-gita_17_28"
         ]
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Faith, of which thou hast asked, is of three sorts. It is born of the individual nature (svabhava) : i. e., the sawskara or tendency made up of the self- reproductive latent impressions of the acts — good and bad, Dharma and Adharma — which were done in the past births and which manifested themselves at the time of death. Sattvic : faith in the worship of the Gods (Davas) which is an effect of Sattva. Kdjasic : faith in the worship of the Yakshas and the Rakshasas, which is an effect of Rajas. Tamasic : faith in the worship of the Pretas and the Pisachas, which is an effect of Tamas. Do thou understand the threefold faith which is going to be described.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 17 v. 2 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -139,7 +175,7 @@
       "stats": {
         "original_words": 18,
         "translit_words": 15,
-        "layers_count": 2
+        "layers_count": 3
       },
       "fingerprint": "cbeeb5d6793985e391f168ec0369838c"
     }
@@ -171,6 +207,24 @@
           "source_ref": "Discourse 17, verse 3 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_17"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "As to this threefold Faith,\n\nEach : every livinpf being. Nature (Sattva) : the antaAkara/ia with its specific tendencies or sawskara. Man : Jiva, sawsiirin. So : in accordance with that faith.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 17 v. 3 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -179,7 +233,7 @@
       "stats": {
         "original_words": 16,
         "translit_words": 13,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "0d41b2fd0825b1cc8047fe110cb49528"
     }
@@ -211,6 +265,24 @@
           "source_ref": "Discourse 17, verse 4 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_17"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "So the Sattvic faitli or the hke has to be inferred from its characteristic effects, namely, the worship of the Gods or the like. The Lord says :\n\nHosts of Bhutas : as also the seven iNIatnkas.\n\nMen of Rajasic and Tamasic Faiths.\n\nThus, by a general principle laid down in the scripture, Sattvic and other devotions have been determined through their respective effects. Now only one in a thousand is Sattvic and devoted to the worship of the Gods, while the Rajasic and Tamasic creatures form the majority. How ?",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 17 v. 4 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -219,7 +291,7 @@
       "stats": {
         "original_words": 12,
         "translit_words": 11,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "0ec513fd94a59332cdb5ecdfe19dfc4a"
     }
@@ -291,6 +363,24 @@
           "source_ref": "Discourse 17, verse 6 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_17"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Terrific : causing pain to himself and toother living beings. Endued, etc : This portion of the text may also be interpreted to mean ' possessed of lust, passion and strength.' Elements : organs. Me : Naraya;/a, the Witness of their thoughts and deeds. To v/eaken Mc is to neglect My teaching. Know thou that they are demoniac (asuric) in their resolves, so that you may avoid them. This is a word of advice to Arjuna.\n\nThreefold Food, Worship, Austerity and Gift.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 17 v. 6 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -325,6 +415,24 @@
           "source_ref": "Discourse 17, verse 7 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_17"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Now will be shown what sort of food — which is divided into three classes, viz., that which is savoury and oleaginous, and so on — is dear to the Sattvic, Rajasic and Tamasic men respectively, so that a man may know that he is one of Sattva or of Rajas or of Tamas as indicated by his own partiality for one or another particular class of food — ^such as the savoury and the oleaginous — and then give up the Rajasic and Tamasic food and resort to Sattvic one. Similarly, the object of the threefold division here made of sacrifice and the like according to the Sattva and other gu»as is to show how a man may find out and give up the Rajasic and Tamasic ones and resort exclusively to the Sattvic ones. The Lord says :\n\nEach : Every living being that eats. This : that which is going to be described . Their : of food (ahara), etc.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 17 v. 7 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -333,7 +441,7 @@
       "stats": {
         "original_words": 14,
         "translit_words": 15,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "9ee418fe0a52683d3ea370bd92057af6"
     }
@@ -365,6 +473,24 @@
           "source_ref": "Discourse 17, verse 8 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_17"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "The three kinds of Food.\n\nOleaginous : oily, fatty, ^ubstmiiial : which can last long in the body.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 17 v. 8 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -373,7 +499,7 @@
       "stats": {
         "original_words": 11,
         "translit_words": 8,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "aaaac0e3bc2af5c24ce5e2b152600709"
     }
@@ -405,6 +531,24 @@
           "source_ref": "Discourse 17, verse 9 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_17"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Excessively: should be construed. with all, thus, excessively bitter, excessively hot, &c.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 17 v. 9 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -413,7 +557,7 @@
       "stats": {
         "original_words": 8,
         "translit_words": 5,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "b6f71f7cde39d95a38b5da3778a27011"
     }
@@ -445,6 +589,24 @@
           "source_ref": "Discourse 17, verse 10 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_17"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Stale : Half-cooked. ' Yatayama ' (///. cooked three hours ago) meaning 'powerless' is thus explained, to avoid tautology ; for, the next word ' gatarasa ' (tasteless) means the same, ?. f., ' powerless.' Rotten: the cooked food over which one night has passed. Refuse : left after a meal. Impure : unfit for offering.\n\nThe three kinds of Worship",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 17 v. 10 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -453,7 +615,7 @@
       "stats": {
         "original_words": 14,
         "translit_words": 11,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "e93b3b437b21ab09fab0019e1e9424ba"
     }
@@ -485,6 +647,24 @@
           "source_ref": "Discourse 17, verse 11 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_17"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Now the three sorts of worship will be described :\n\nThat they should mci'cly worship : t'.iat their duty !i(;s in the mere performance of the worship itself, that no personal end has to be achieved by that means.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 17 v. 11 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -493,7 +673,7 @@
       "stats": {
         "original_words": 13,
         "translit_words": 11,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "b7367df0cc4eee01ec40550e6abbfcdc"
     }
@@ -565,6 +745,24 @@
           "source_ref": "Discourse 17, verse 13 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_17"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Distributed : to brahma>vas. Devoid of inantras : with hymns defective in utterance and accent. Gifts : prescribed fees (to priests).",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 17 v. 13 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -573,7 +771,7 @@
       "stats": {
         "original_words": 10,
         "translit_words": 8,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "0df3727e805a3a0222e32ef7785cfde4"
     }
@@ -605,6 +803,24 @@
           "source_ref": "Discourse 17, verse 14 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_17"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Physical Austerity.\n\nNow the three kinds of austerity will be described :\n\nThe bodily austerity : that which is accomplished by the body, i. e., in which the body is the chief of all factors of action, — the doer, etc., — of which the Lord will speak in xviii. 15.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 17 v. 14 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -613,7 +829,7 @@
       "stats": {
         "original_words": 11,
         "translit_words": 10,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "b8481df97a102d67a3440463074b4e0c"
     }
@@ -645,6 +861,24 @@
           "source_ref": "Discourse 17, verse 15 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_17"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Austerity in Speech.\n\nExcitcmcni : p.iin to living beings. Pleasant auJ beneficial : having respectively to do with the seen and the unseen. 'Speech' is specified by the attributes of causing no excitement' and so on. An invariable combination of all these attributes is here meant. That speech addressed to others which, though causing no pain, is devoid of one, two or three of the other atttributes — i.e., is not true, not pleasant and not beneficial — cannot form the austerity of speech ; so, that speech which, though true, is wanting in one, two, or three of the other attributes cannot form the austerity of speech ; so, an agreeable speech which is wanting in one, two or three of the other attributes cannot form the austerity of speech. So, the speech which, though beneficial, is wanting in one, two, or three of the other attributes cannot form the austerity of speech. — What forms the austerity then ? — The speech that is true, that causes no excitement, that is agreeable and good, forms the austerity of speech ; as for example, \" Be tranquil, my son, study (the Vedas) and practise yoga, and this will do thee good.\" Practice of sacred recitation : according to ordinances.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 17 v. 15 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -653,7 +887,7 @@
       "stats": {
         "original_words": 15,
         "translit_words": 11,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "cfb0a22a9b535870d1574fc5ef6c9818"
     }
@@ -685,6 +919,24 @@
           "source_ref": "Discourse 17, verse 16 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_17"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Mental Austerity.\n\nGood-heartedness : the state of mind which may be inferred from its effects, such as the, brightness of the face, &c. Silence : even silence in speech is necessarily preceded by a control of thought, and thus the effect is here put for the\n\nH- i. e. the austerity practised specially plays the leading part.— A. in regard to speech, i. c. in which speech cause, viz., the control of thought. Sclf-conivol : a general (control of the mind. This is to be distinguished from silence\n\n(mauna) which means tlie control of thought so far as it [concerns speech. Piwity of mitiiyc : Honesty of purpose in I dealings with other people.\n\nThe three kinds of Austerity according: to Qunas.\n\nThe Lord proceeds to show that the foregoing austerity, — bodily, vocal and mental, — as practised by men, is divided into classes according to Sattva and other gu//as.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 17 v. 16 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -693,7 +945,7 @@
       "stats": {
         "original_words": 9,
         "translit_words": 10,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "0ca495b8d315381ab1a15bdbee0f7960"
     }
@@ -725,6 +977,24 @@
           "source_ref": "Discourse 17, verse 17 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_17"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Thi'Ci'fold : having respectively to do with the three seats — body, speech, and mind. With faith : believing in the existence of things (taught in the scriptures.)",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 17 v. 17 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -733,7 +1003,7 @@
       "stats": {
         "original_words": 12,
         "translit_words": 11,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "79047d264e5de7d443b26954dbf55f00"
     }
@@ -765,6 +1035,24 @@
           "source_ref": "Discourse 17, verse 18 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_17"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Good reception : in such words as ' Here is a good brahma.na. of great austerities.' Honouy : the act of rising to greet, of making a reverential salutation, &c. Wovship : the washing of feet, adoring and feeding. Unstable : as productive of a transient effect. .",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 17 v. 18 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -773,7 +1061,7 @@
       "stats": {
         "original_words": 14,
         "translit_words": 12,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "81cffcdcb3b42e6bf2a351b9566abd62"
     }
@@ -845,6 +1133,24 @@
           "source_ref": "Discourse 17, verse 20 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_17"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "The three kinds of Gift.\n\nNow the threefold nature of gift will be described.\n\nGiven to one, etc : to one who cannot return the good, or to one from whom, though able to return the good, no such return is expected. Place : Kurukshetra &c. Time : Sa/«- kranti (passage of the sun from one Zodiacal sign to another), etc. Worthy : as learned in the six sciences (angas) &c.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 17 v. 20 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -853,7 +1159,7 @@
       "stats": {
         "original_words": 15,
         "translit_words": 15,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "bebecbe27ef476a1ebb279cc0ada3db8"
     }
@@ -885,6 +1191,24 @@
           "source_ref": "Discourse 17, verse 21 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_17"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "With a view, &=€ : hoping that he (the donee) will in time return the service, or that the gift will secure for himself some (novv^) unseen reward.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 17 v. 21 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -893,7 +1217,7 @@
       "stats": {
         "original_words": 15,
         "translit_words": 14,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "cf600cdc86174b458dbcdc23811f121e"
     }
@@ -925,6 +1249,24 @@
           "source_ref": "Discourse 17, verse 22 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_17"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "At a wrong place and time : at a placa which is not sacred and which is associated with mlechchhas (Non-aryans), with unholy things and the like, and at a time which is not auspicious — i.e., which is not marked with any such speciality as the sun's passage from one zodiacal sign to another.\n\niJnwoythy pcisons : such as fools or rogues. Without respect : [without agreeable speech, without the washing of feet, or ■without worship, though the gift be made in proper time [und place.\n\nHow to perfect the defective acts.\n\nThe following instructions are given with a view to perfecting sacrifices, gifts, austerities, &c.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 17 v. 22 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -933,7 +1275,7 @@
       "stats": {
         "original_words": 9,
         "translit_words": 11,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "a4e613c5b039bb4ffb478543f316f6ec"
     }
@@ -965,6 +1307,24 @@
           "source_ref": "Discourse 17, verse 23 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_17"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Taught : in the Vedanta by the knowers of Brahman. By that etc.: by the triple designation, etc. This is said in praise of (the triple) designation.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 17 v. 23 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -973,7 +1333,7 @@
       "stats": {
         "original_words": 14,
         "translit_words": 16,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "b9cae8bb96aaba15468798e271cae0cf"
     }
@@ -1005,6 +1365,24 @@
           "source_ref": "Discourse 17, verse 24 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_17"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Acts of sacrifice : acts in the form of sacrifice, &c.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 17 v. 24 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -1013,7 +1391,7 @@
       "stats": {
         "original_words": 12,
         "translit_words": 9,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "33b9e79af13de4094d16c423f4e88359"
     }
@@ -1045,6 +1423,24 @@
           "source_ref": "Discourse 17, verse 25 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_17"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "With ' Tat ' : with the utterance of ' Tat ', which is a designation of Brahman. The fruits : oi sacnhce, &c. Acts of gift \\ gUts oi laud, gold, &c.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 17 v. 25 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -1053,7 +1449,7 @@
       "stats": {
         "original_words": 11,
         "translit_words": 10,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "261ffdb20398f902d082dc3ab676ff29"
     }
@@ -1085,6 +1481,24 @@
           "source_ref": "Discourse 17, verses 26-27 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_17"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "The use of ' Om ' and of ' Tat ' has been explained. Now the use of ' Sat ' is given as follows :\n\nIn expressing the reality of an object which is unreal — as for example, the birth of a son who is unreal — and in expressing that a man is one of good conduct who is not so, this designation of the Brahman, viz., the word ' Sat,' is employed. It is also used with reference to the act of marriage and the like*.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 17 v. 26 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -1093,7 +1507,7 @@
       "stats": {
         "original_words": 29,
         "translit_words": 13,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "695911688821084d6d84acf7075c1e2f"
     }
@@ -1123,6 +1537,24 @@
           "year": 1922,
           "licence": "public-domain",
           "source_ref": "Discourse 17, verse 27 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_17"
+        },
+        "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Sdcrijicc : the act of sacrifice. Spoken of : by the learned. These : sacrifice, gift and austerity. Or, ' tadarthiyam karma ' may be interpreted to mean action for the sake of the Lord whose triple designation is the subject of treatment here. These acts of sacrifice, gift and austerity, — even such of them as are not of the Sattvic class and are imperfect, — turn out to be Sattvic and perfect ones, on applying to them with faith the triple designation of Brahman.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 17 v. 27 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
         },
         "review": "sampled"
       }
@@ -1159,6 +1591,24 @@
           "source_ref": "Discourse 17, verse 28 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_17"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Works without faith are fruitless.\n\nBecause all these acts become perfect when done in full faith, therefore,\n\nGiven : to the brahma«as. Deed : such as adoration and obeisance, ^sat : as they are quite outside the path by which I (the Isvara) may be reached. It is nauf^ht : though costing much trouble, it is of no use here as it is despised by the wise ; nor can it produce any effect hereafter.\n\nThe teaching of the discourse summed up.\n\n[ The teaching of this discourse may be thus summed up ; — There are devotees, who, though ignorant of the scriptures, are yet endued with faith, and who, according to the nature of their faith, may be classed as Sattvic, Rajasic, or Tamasic. These should cultivate pure Sattva by avoiding Rajasic and Tamasic kinds of food, worship, gift and austerity, and resorting exclusively to Sattvic ones. When their acts of worship, gift, and austerity are found defective, they may be perfected by uttering the three designations of Brahman, ' Om, ' ' Tat, ' and ' Sat. ' With their reason (buddhi) thus purified, they should engage in the study of scriptures and in the subsequent stages of investigation into the nature of Brahman. Thereby they attain a direct perception of Truth and are finally liberated. ^A. ]",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 17 v. 28 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -1167,7 +1617,7 @@
       "stats": {
         "original_words": 18,
         "translit_words": 18,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "62d90d9bb09057fe9e0b60c77522a133"
     }

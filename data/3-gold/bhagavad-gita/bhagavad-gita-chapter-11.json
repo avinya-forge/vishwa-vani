@@ -50,6 +50,24 @@
           "bhagavad-gita_11_3",
           "bhagavad-gita_11_4"
         ]
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Arjuna's prayer for a vision of the Universal Form.\n\nThe Glories of the Lord have been described. Now, on hearing the Lord's statement that ' I stand supporting the whole world by one part of Myself,' Arjuna was desirous to see with his ow^n eyes that Primal Form of the Lord which is manifested as the universe, and accordingly said :\n\nAdhydtma : that which treats of the distinction between the Self and the non-Self. Delusion: non-discrimination.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 1 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -58,7 +76,7 @@
       "stats": {
         "original_words": 14,
         "translit_words": 14,
-        "layers_count": 2
+        "layers_count": 3
       },
       "fingerprint": "6409e0fa5f2b3a8420dc6659d5181ce4"
     }
@@ -90,6 +108,24 @@
           "source_ref": "Discourse 11, verse 2 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Moreover,\n\nIn detail : not in brevity. Lotus-eyed : having eyes like lotus-leaves.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 2 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -98,7 +134,7 @@
       "stats": {
         "original_words": 14,
         "translit_words": 11,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "4369a1ca4358cfdea260f4ffe16e7275"
     }
@@ -130,6 +166,24 @@
           "source_ref": "Discourse 11, verse 3 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Form &c.\\ that of Vish;m, as possessed of (infinite) wisdom, sovereignty, strength, power, prowess and splendour.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 3 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -138,7 +192,7 @@
       "stats": {
         "original_words": 11,
         "translit_words": 12,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "a7580413b9598616c633f5b764b63df6"
     }
@@ -170,6 +224,24 @@
           "source_ref": "Discourse 11, verse 4 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Then : because I am very anxious to see.\n\nArjuna endowed with heavenly sight where = with to see the Universal Form.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 4 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -178,7 +250,7 @@
       "stats": {
         "original_words": 15,
         "translit_words": 14,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "7714c7d586b5c9e1bc53ba021a22c6e6"
     }
@@ -234,6 +306,24 @@
           "bhagavad-gita_11_7",
           "bhagavad-gita_11_8"
         ]
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Thus implored by Arjuna, the Lord said:\n\nHeavenly: Supernatural. By hundreds and thousands: innumerable. Colours: such as blue, green and the like. Shapes : arrangements of parts.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 5 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -242,7 +332,7 @@
       "stats": {
         "original_words": 15,
         "translit_words": 13,
-        "layers_count": 2
+        "layers_count": 3
       },
       "fingerprint": "2e9c80518fa93f8dd0a27ad9ff178f08"
     }
@@ -274,6 +364,24 @@
           "source_ref": "Discourse 11, verse 6 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Behold the twelve Adityas, the eight Vasus, the eleven Rudras, the two Asvins, the seven heptads of Maruts. Behold also many other marvels never seen before by you or anybody else in this world of man.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 6 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -282,7 +390,7 @@
       "stats": {
         "original_words": 9,
         "translit_words": 10,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "7fd2d2518094eac2eb363983741a54b0"
     }
@@ -314,6 +422,24 @@
           "source_ref": "Discourse 11, verse 7 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Not this alone :\n\nWhatever else : Your success or defeat, about which you have entertained a doubt (ii. 6).",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 7 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -322,7 +448,7 @@
       "stats": {
         "original_words": 12,
         "translit_words": 12,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "d6d4a1c3f4caebbcfc53f7e66b548876"
     }
@@ -358,6 +484,24 @@
           "bhagavad-gita_11_8",
           "bhagavad-gita_11_9"
         ]
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "But,\n\nMe : putting on the Universal Form. This : Praknta, of prak^'iti, natural, (fleshy, of the earth). I give thee a divine eye, by which you will be able to see Me. By that eye, behold My great miraculous power of Yoga, that which belongs to Me as Is vara.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 8 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -366,7 +510,7 @@
       "stats": {
         "original_words": 17,
         "translit_words": 15,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "0c38fcd44ced6d0d4821375b2200e983"
     }
@@ -406,6 +550,24 @@
           "bhagavad-gita_11_13",
           "bhagavad-gita_11_14"
         ]
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "The Lord's manifestation of tlie Universal Form.\n\nKing : Dhntarash^ra. Hari : Naraya;fa. Form : the Universal Form.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 9 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -414,7 +576,7 @@
       "stats": {
         "original_words": 14,
         "translit_words": 14,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "2756b1193692ab1ed6caa33ae2ca13f4"
     }
@@ -486,6 +648,24 @@
           "source_ref": "Discourse 11, verse 11 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Moreover,\n\nWith faces on all sides : as He is the Self of all beings. Such a form He showed; or, such a form did Arjuna see.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 11 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -520,6 +700,24 @@
           "source_ref": "Discourse 11, verse 12 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Here follows an illustration, by an example, of the splendour of the Lord's Universal Form :\n\nIn the shy : in antariksha or the middle loka ; or in the heavenly region, which forms the third (from here). The Mighty Being : the Universal Form. — If no such thing can ever exist, then the splendour of the Universal Form excels all else.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 12 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -528,7 +726,7 @@
       "stats": {
         "original_words": 13,
         "translit_words": 13,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "4935a4b25b6c7e7027c15d6b68fd7a49"
     }
@@ -560,6 +758,24 @@
           "source_ref": "Discourse 11, verse 13 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Moreover,\n\nThere; in that Form. Many groups: Devas, Fitns, men and other sorts of beings. The son of Pdndu : Arjuna. God of Gods: Hari.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 13 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -568,7 +784,7 @@
       "stats": {
         "original_words": 10,
         "translit_words": 10,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "4169ae5671f1e274b97fdd4bc154ba5c"
     }
@@ -600,6 +816,24 @@
           "source_ref": "Discourse 11, verse 14 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Then: having seen Him. The God: putting on the Universal Form. With joined palms : in order to bow down.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 14 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -608,7 +842,7 @@
       "stats": {
         "original_words": 13,
         "translit_words": 10,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "31c1eb253174829cb05bc111a501650d"
     }
@@ -677,6 +911,24 @@
           "bhagavad-gita_11_30",
           "bhagavad-gita_11_31"
         ]
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "How ? — Arjuna declares his own experience, viz., that he sees the Universal Form shewn by the Lord :\n\nVariotis classes of beings : both animate and inanimate, and of various forms. Brahiiid : the Four-faced, the Lord of creatures. He is seated in the centre of the Earth-Lotus, on the Meru which forms the cup or seed-vessel as it were of the Earth-Lotus. Rishis : such as Vasishfha. Serpents: such as Vasuki.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 15 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -685,7 +937,7 @@
       "stats": {
         "original_words": 17,
         "translit_words": 19,
-        "layers_count": 2
+        "layers_count": 3
       },
       "fingerprint": "052502479c7a946dfc5bc990ec40200c"
     }
@@ -797,6 +1049,24 @@
           "source_ref": "Discourse 11, verse 18 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Immeasurable : whose limits cannot be fixed.\n\nVishnu is one with the Unconditioned.\n\nFrom this vision of Thy power of Yoga ( wonder-working ) I infer,\n\nTo be known: by seekers of liberation.\n\nThe Universal Form (continued.)",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 18 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -805,7 +1075,7 @@
       "stats": {
         "original_words": 17,
         "translit_words": 17,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "941994fd62639ee7f77de9412c8c64d0"
     }
@@ -917,6 +1187,24 @@
           "source_ref": "Discourse 11, verse 21 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Now, in order to remove the doubt entertained by Arjuna (ii. 6) as to his success, the Lord proceeds to show that victory for Pa«rfavas is certain. Seeing Him, Arjuna goes on :\n\nThese hosts of Suras : these warriors now fighting, all of them Devas, — the Vasus and others, — who have incarnated themselves as human beings for lightening the earth's burden. They are seen entering into Thee. Some of them only call out to Thee, unable even to flee. Having discovered portents and other forebodings of evil as the war approached, the great i?ishis and Siddhas say ' May it be well for the world ! ' and offer their prayers to Thee in full hymns.\n\nThe wonderfulness of the Universal Form.\n\nMoreover,\n\nA",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 21 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -925,7 +1213,7 @@
       "stats": {
         "original_words": 18,
         "translit_words": 16,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "4d6be78d45dea7be08c7a22f188cbb8c"
     }
@@ -957,6 +1245,24 @@
           "source_ref": "Discourse 11, verse 22 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Ushmapas : a class of Pitns. Gandharvas : such as HS,ha and Huhu. Yakshas ; such as Kubera. Asuras : such as Virochana. Siddhas : such as Kapila.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 22 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -965,7 +1271,7 @@
       "stats": {
         "original_words": 16,
         "translit_words": 16,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "119fd800c183538bbf7c86a9cbae6f13"
     }
@@ -1037,6 +1343,24 @@
           "source_ref": "Discourse 11, verse 24 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "The zDorlds : all living creatures in the world.\n\nHere follows the cause (of my terror) :\n\nMany colours ; fearful, putting on different shapes.\n\nWherefore ? —",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 24 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -1045,7 +1369,7 @@
       "stats": {
         "original_words": 18,
         "translit_words": 15,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "c6b7d5a9f51fc278c8bf4735edc6129f"
     }
@@ -1077,6 +1401,24 @@
           "source_ref": "Discourse 11, verse 25 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Tim's Fins : the fires which consume the worlds at the time of dissolution (pralaya). / know mt the fonv qiiartevs'. I cannot distinguish the East and the West, I cannot discriminate the different quarters.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 25 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -1085,7 +1427,7 @@
       "stats": {
         "original_words": 20,
         "translit_words": 16,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "8f0dfe0b38e6812ab3cf4b995d051528"
     }
@@ -1117,6 +1459,28 @@
           "source_ref": "Discourse 11, verses 26-27 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Arjuna's vision of the defeat of the enemy.\n\nMy fear, too, of defeat at the hands of others is gone ; for,\n\nSons : such as Duryodhana. Ouvs : such as Dhnsh^adyumna. Sticking : like a piece of flesh.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 26-27 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled",
+        "covers": [
+          "bhagavad-gita_11_26-27",
+          "bhagavad-gita_11_27"
+        ]
       }
     ],
     "ai_metadata": {
@@ -1125,7 +1489,7 @@
       "stats": {
         "original_words": 30,
         "translit_words": 14,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "56896d533ffbabbc272cbebd015baf36"
     }
@@ -1374,6 +1738,24 @@
           "bhagavad-gita_11_33",
           "bhagavad-gita_11_34"
         ]
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "The Lord's advent for destruction of worlds.\n\nWarriors ; Bhishma, Dro«a, Kar»a and others.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 32 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -1382,7 +1764,7 @@
       "stats": {
         "original_words": 17,
         "translit_words": 20,
-        "layers_count": 2
+        "layers_count": 3
       },
       "fingerprint": "521560d10dd300f68d78abc754080511"
     }
@@ -1414,6 +1796,24 @@
           "source_ref": "Discourse 11, verse 33 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Such being the case,\n\nFame : that Bhishma and other atirathas (great warriors ) arrayed in the hostile army, unconquerable even to Devas, have been defeated by Arjuna. Such a fame is the result only of good karma. Enemies : such as Duryodhana. Savyasachin : Arjuna who could shoot arrows even with the left hand.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 33 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -1422,7 +1822,7 @@
       "stats": {
         "original_words": 17,
         "translit_words": 17,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "4cb1fb487ee6d171b96ebb075b709a37"
     }
@@ -1454,6 +1854,24 @@
           "source_ref": "Discourse 11, verse 34 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "The Lord speaks of these warriors — whom iVrjuna had any reason to fear — as killed by Himself. Now it is evident why there should be any hesitation (on the part of Arjuna) concerning Dro;/a and Bhishma. Dro/za was his teacher in the science of archery, was possessed of celestial weapons and was especially his (Arjuna's) own dear greatest Guru. Bhishma had his death at his own command and was possessed of celestial weapons. He, once entered into a single combat with Para5u-Rama and was not defeated. As to Jayadratha, his father was engaged in austerity, firmly resolved that \" whoever causes my son's head to drop down on earth, his head too shall fall.\" Kar7/a, too, was furnished with an unerring Sakti (missile) given him by Indra. He was a son of the sun, born of a maiden. Wherefore he is also mentioned by name. Enemies : such as Duryodhana.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 34 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -1462,7 +1880,7 @@
       "stats": {
         "original_words": 22,
         "translit_words": 20,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "a6d48f349bc42b02f234cc17e96cc33c"
     }
@@ -1512,6 +1930,24 @@
           "source_ref": "https://archive.sacred-texts.com/hin/sbe08/sbe0813.htm pp. 96 / ch. 11, section \"Sanjaya said\" (source verses 35-35, bounded by speaker headings; Telang prints no verse numbers)"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Arjuna's adoration of the Universal Form.\n\nSa»jaya said :\n\nWhen a man is overpowered with fear or with love, his eyes become full of tears, owing to the attack of pain or owing to the rise of joy: then his throat is choked up with phlegm, and this again causes indistinctness and dulness in speech. Thus did Arjuna speak in a stammering tone.\n\nSa/ijaya's speech on this occasion is very significant. — How ? — Sa;;jaya hoped that on seeing that his (Dhntarash^ra's) son would certainly be killed for want of support if the unconquerable four, including Drowa, should be killed by Arjuna, Dhntarash^ra might despair of success and bring about peace. Thus he hoped there would be happiness to both. Even to this, Dhntarash/ra did not Usten, owing to mighty Destiny.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 35 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -1520,7 +1956,7 @@
       "stats": {
         "original_words": 18,
         "translit_words": 16,
-        "layers_count": 2
+        "layers_count": 3
       },
       "fingerprint": "7570897baa7f07ce5a5c0a89935f1bfb"
     }
@@ -1583,6 +2019,24 @@
           "bhagavad-gita_11_45",
           "bhagavad-gita_11_46"
         ]
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Praise : description of Thy glory. This verse may be also rendered so as to mean : The Lord is the proper object of delight and love, for the Lord is the Self of all and the Friend of all beings. Siddhas : such as Kapila. It is meet that such should be the case so far as Thou art concerned.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 36 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -1591,7 +2045,7 @@
       "stats": {
         "original_words": 20,
         "translit_words": 18,
-        "layers_count": 2
+        "layers_count": 3
       },
       "fingerprint": "13519633a26bbbd3492c79d8e6496f20"
     }
@@ -1623,6 +2077,24 @@
           "source_ref": "Discourse 11, verse 37 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "For the following reason also the Lord is the object of delight, etc. :\n\nBi'ahma : the Hira/jyagarbha. (Because Thou art the Mighty Being), therefore Thou art the proper object of delight and worship. Thou art the Supreme Being, as revealed in the Vedantas ( Upanishads ) : Thou art the Sat and the A-sat. The existent, as well as the non-existent — i. e., that with reference to which arises our consciousness of non-existence, — form the upadhis (conditions) of the\n\nAkshara, on account of whicli He is spoken of as the 5^^ or the A-sat, the existent or the non-existent. In reality, the Imperishable (Akshara) whom the Veda-knowers speak of transcends the Sat and the A-sat, and He is Thyself and none else.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 37 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -1631,7 +2103,7 @@
       "stats": {
         "original_words": 16,
         "translit_words": 19,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "a3cce8a221acf7385d4a736bdb550751"
     }
@@ -1663,6 +2135,24 @@
           "source_ref": "Discourse 11, verse 38 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "He again extols the Lord thus .\n\nPiiiual God: because Thou art thecreator of the Universe. Piinisha: so called because He lies in the body. Abode: that in which the Universe rests during the Great Pralaya and such other periods. Knowey: of all tlie knowable things. Supreme Abode : of Vish/ai.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 38 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -1671,7 +2161,7 @@
       "stats": {
         "original_words": 20,
         "translit_words": 19,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "76c451114fca632055a55871a64546ff"
     }
@@ -1703,6 +2193,24 @@
           "source_ref": "Discourse 11, verse 39 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Moreover,\n\nPrajapati: such as Kasyapa. Great Grand-Father: the father even of Brahma. Again : This shows Arjuna's dissatisfaction due to his extreme faith and devotion.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 39 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -1711,7 +2219,7 @@
       "stats": {
         "original_words": 15,
         "translit_words": 21,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "1d3fe8276ef1d89985d5ea203fd968f0"
     }
@@ -1743,6 +2251,24 @@
           "source_ref": "Discourse 11, verse 40 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "And,\n\nA\n\nBefore : in the East. On every side : as thou art present in all quarters. A man may be powerful, but he may not dare lo slay the enemies, or he may be slow in daring ; but Thou art infinite both in power and in daring. Pervadest : by Thy One Self. 0 All : without Thee nothing exists.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 40 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -1751,7 +2277,7 @@
       "stats": {
         "original_words": 17,
         "translit_words": 18,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "862034ade381d33b02f4b7b33a8e15fb"
     }
@@ -1783,6 +2309,28 @@
           "source_ref": "Discourse 11, verses 41-42 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Arjuna's prayer for the Lord's forgiveness.\n\nBecause I have been a sinner for want of knowledge of Thy greatness, therefore,\n\nLooking on Thee merely as a friend : owing to misconception. Greatness: The Universal Form as Isvara. Carelessness: the mind being attracted elsewhere. Love : confidence born of affection. That: all those offences.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 41-42 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled",
+        "covers": [
+          "bhagavad-gita_11_41-42",
+          "bhagavad-gita_11_42"
+        ]
       }
     ],
     "ai_metadata": {
@@ -1791,7 +2339,7 @@
       "stats": {
         "original_words": 30,
         "translit_words": 18,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "3d3ea98ec4d5dfaccece161aafdf25e9"
     }
@@ -1857,6 +2405,24 @@
           "source_ref": "Discourse 11, verse 43 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "For,\n\nThy equal exists not : for there cannot be two Isvaras or Lords ; if there were more than one Isvara, the world could not get on as it now does.''= When even Thy equal exists not, how can there exist a being superior to Thee ?",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 43 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -1865,7 +2431,7 @@
       "stats": {
         "original_words": 14,
         "translit_words": 18,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "4a62c0ede54f684e4644a9fd8b6a6b3e"
     }
@@ -1897,6 +2463,24 @@
           "source_ref": "Discourse 11, verse 44 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Because it is so,\n\nAs ihe father, etc. As a father forgives his son's offences.\n\nArjuna's prayer for the Lord's resumption of His usual form.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 44 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -1905,7 +2489,7 @@
       "stats": {
         "original_words": 17,
         "translit_words": 17,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "2ed9956ab4fac84c2171ebb82d615119"
     }
@@ -1937,6 +2521,24 @@
           "source_ref": "Discourse 11, verse 45 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "What was unseen before: the Universal Form never before seen by me or anybody else. Therefore show me only that form (which Thou wearest) as my friend.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 45 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -1945,7 +2547,7 @@
       "stats": {
         "original_words": 20,
         "translit_words": 18,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "1cfe83ba39301a1f45f1b7123d6db7dc"
     }
@@ -1977,6 +2579,24 @@
           "source_ref": "Discourse 11, verse 46 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Thy former form : as the son ofVasudeva. Thousand -armed: referring to the Universal Form manifested at present.\n\nWithdrawing Thy Universal Form,\" do Thou put on Thy former one.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 46 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -1985,7 +2605,7 @@
       "stats": {
         "original_words": 17,
         "translit_words": 14,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "444bed575603ae3202b24bc5d7162b35"
     }
@@ -2040,6 +2660,24 @@
           "bhagavad-gita_11_48",
           "bhagavad-gita_11_49"
         ]
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "The Lord resumes His usual form.\n\nSeeing Arjuna afraid, the Lord withdrew the Universal Form ; and consoling Arjuna with sweet words, He said :\n\nThe Lord praises that Form on the ground that ' Thou (Arjuna) shouldst be considered to have attained all thy ends by this vision of My Form.'",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 47 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -2048,7 +2686,7 @@
       "stats": {
         "original_words": 17,
         "translit_words": 19,
-        "layers_count": 2
+        "layers_count": 3
       },
       "fingerprint": "b7a33558a59d63aae21cb84db9f97266"
     }
@@ -2080,6 +2718,24 @@
           "source_ref": "Discourse 11, verse 48 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Though a regular study of the four Vedas includes that of the sacrifices also, the study of the sacrifices is seperately mentioned in order to imply that a knowledge of the sacrifices is necessary.\"- Rituals : such as Agnihotra. Austeyiiy: such as Chandrayaz/a.f",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 48 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -2088,7 +2744,7 @@
       "stats": {
         "original_words": 18,
         "translit_words": 18,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "62a8183ca941836137f69f7c9f786f31"
     }
@@ -2120,6 +2776,24 @@
           "source_ref": "Discourse 11, verse 49 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Formey form: which issodear to you, — four-arnied, wearing a conch, a discus and a club.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 49 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -2128,7 +2802,7 @@
       "stats": {
         "original_words": 20,
         "translit_words": 21,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "d223a4ebde91f42c25da9fc587eba25d"
     }
@@ -2236,6 +2910,24 @@
           "source_ref": "https://archive.sacred-texts.com/hin/sbe08/sbe0813.htm pp. 99 / ch. 11, section \"Arguna said\" (source verses 51-51, bounded by speaker headings; Telang prints no verse numbers)"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "His own : as born in Vasudeva's family.\n\nDevotion as the sole means to the realization of the Universal form.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 51 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -2244,7 +2936,7 @@
       "stats": {
         "original_words": 17,
         "translit_words": 14,
-        "layers_count": 2
+        "layers_count": 3
       },
       "fingerprint": "cc8be1df0688faf54449453e673bfaa8"
     }
@@ -2300,6 +2992,24 @@
           "bhagavad-gita_11_54",
           "bhagavad-gita_11_55"
         ]
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "Long to behold: though they long to seethe Form, yet they have not seen It as you have done, nor shall they ever see It.\n\nWhy ?",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 52 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -2308,7 +3018,7 @@
       "stats": {
         "original_words": 14,
         "translit_words": 15,
-        "layers_count": 2
+        "layers_count": 3
       },
       "fingerprint": "a6563ad51589795235e847ccbdefd7a3"
     }
@@ -2380,6 +3090,24 @@
           "source_ref": "Discourse 11, verse 54 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "How canst Thou be seen ? — Listen :\n\nForm, be known and seen in reality, and entered into, O harasser of thy foes.\n\nUndistvaded devotion (Bhakti) : that devotion which never seeks any other object except the Lord, and in virtue of which no object other than Vasudeva is cognized by any of the senses. Of this Form: of the Universal Form. By this sort of devotion it is possible not only to know Me as declared in the sastras, but also to intuitively realise Me as I am, and to enter into Me, i.e., to obtain liberation.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 54 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -2388,7 +3116,7 @@
       "stats": {
         "original_words": 15,
         "translit_words": 14,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "f66664d9f9d944bf411a7dfb918c2bb0"
     }
@@ -2420,6 +3148,24 @@
           "source_ref": "Discourse 11, verse 55 / https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11"
         },
         "review": "sampled"
+      },
+      {
+        "author": "adi-shankara",
+        "author_name": "Adi Shankaracharya",
+        "author_label": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+        "lang": "en",
+        "type": "commentary",
+        "content": "The essence of the whole teaching of the Qita.\n\nNow the essential teaching of the whole Gita-5astra which conduces to Highest Bliss will be summed up here, the teaching being such as every one should follow :\n\nMe as the Supreme, who is devoted to Me, who is\n\nfree from attachment, who is without hatred for any\n\nbeing, he comes to Me, O Pan^ava.\n\nA servant works for his master, but he does not look upon that master as the highest goal for him to reach after death ; but My devotee works for Me and also looks on Me as the Supreme Goal ; I am his Supreme Goal. He is devoted to me ; he serves Me alone in all manner of ways, with his heart and soul. He is not attached to wealth, to progeny, to friends, to wife, to kinsmen, or to pleasures ; for them he has no attachment or love. He cherishes no feeling of enmity for any of the creatures, even though these latter may have done great injury to him. Such a man comes to Me. I am his highest Goal, and he seeks nothing else. This is the teaching I have to offer to thee, O Pa;;iava.",
+        "source": {
+          "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+          "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+          "edition": "2nd edition, revised, Mysore 1901 (first edition 1897)",
+          "translator_or_editor": "A. Mahadeva Sastri",
+          "year": 1901,
+          "licence": "public-domain",
+          "source_ref": "ch. 11 v. 55 / https://archive.org/details/bhagavadgitawith00maharich (djvu OCR text)"
+        },
+        "review": "sampled"
       }
     ],
     "ai_metadata": {
@@ -2428,7 +3174,7 @@
       "stats": {
         "original_words": 13,
         "translit_words": 11,
-        "layers_count": 1
+        "layers_count": 2
       },
       "fingerprint": "cfc285e3c633860a249ed1a270350f76"
     }
