@@ -1,0 +1,1 @@
+bhagvadnew.html	url=https://sanskritdocuments.org/doc_giitaa/bhagvadnew.html	retrieved_at=2026-12-10T16:23:31Z	sha256=c44c2ef641d6a540ad62f2ffdbb11bdb1a3a477cf5f8370d5537daeeba4d2b3f	bytes=203503

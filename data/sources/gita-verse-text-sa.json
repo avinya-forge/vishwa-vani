@@ -1,0 +1,24 @@
+{
+  "source_id": "gita-verse-text-sa",
+  "book": "bhagavad-gita",
+  "kind": "verse_text",
+  "lang": "sa",
+  "author": "Vyasa (e-text by volunteers)",
+  "work": "Shrimad Bhagavadgita (Devanagari e-text, bhagvadnew)",
+  "edition": "sanskritdocuments.org doc_giitaa/bhagvadnew, latest update 15 May 2021",
+  "translator_or_editor": "Sanskrit Documents volunteers (proofread: NA, SH, Suryansu Ray, Sowmya Krishnapur)",
+  "year": null,
+  "licence": "public-domain-work-digital-edition-terms-checked",
+  "licence_evidence": "Ancient text (public domain). Site header of bhagvadnew.itx: 'This text is prepared by volunteers and is to be used for personal study and research. The file is not to be copied or reposted for promotion of any website or individuals or for commercial purpose without permission.' robots.txt for '*': Allow /, 'Content-signal: search=yes, ai-train=no, use=reference'. OWNER DECISION NEEDED: the digital edition forbids commercial use without permission.",
+  "urls": [
+    "https://sanskritdocuments.org/doc_giitaa/bhagvadnew.html"
+  ],
+  "parser": "scripts/sources/gita_verse_text_sa.py",
+  "retrieved_at": "2026-12-10T16:26:00Z",
+  "coverage": {
+    "expected": 700,
+    "records": 700,
+    "gold_ids_covered": 700,
+    "gaps": []
+  }
+}
