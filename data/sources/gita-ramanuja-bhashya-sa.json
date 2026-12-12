@@ -1,0 +1,33 @@
+{
+  "source_id": "gita-ramanuja-bhashya-sa",
+  "book": "bhagavad-gita",
+  "kind": "commentary",
+  "lang": "sa",
+  "script": "iast",
+  "author": "Ramanujacharya",
+  "work": "Bhagavadgita-bhashya (Ramanuja)",
+  "edition": "GRETIL e-text, input by Sadanori Ishitobi (from ramgbhau.htm), TEI 2020-07-31; IAST",
+  "translator_or_editor": "GRETIL (Gottingen Register of Electronic Texts in Indian Languages)",
+  "year": null,
+  "period": "c. 11th-12th century CE",
+  "licence": "public-domain-work-digital-edition-terms-checked",
+  "licence_evidence": "GRETIL file header (read 2026-12-10), Licence: 'This e-text was provided to GRETIL in good faith that no copyright rights have been infringed. If anyone wishes to assert copyright over this file, please contact the GRETIL management at gretil(at)sub(dot)uni-goettingen(dot)de. The file will be immediately removed pending resolution of the claim. Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.' The commentary is a pre-modern work (author d. before 1400 CE); the digital edition is CC BY-NC-SA 4.0 (NonCommercial, ShareAlike): OWNER DECISION needed if the app is or becomes commercial. gretil.sub.uni-goettingen.de/robots.txt returns 404 (no restrictions). Gita Supersite / Heritage IITK (HCAL-1.2 forbids systematic harvesting; robots.txt disallows ClaudeBot/anthropic-ai) and sanskritdocuments.org (robots.txt disallows ClaudeBot; volunteer-text terms) were NOT used.",
+  "urls": [
+    "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_rAmAnuja-bhagavadgItAbhASya.txt"
+  ],
+  "retrieved_at": "2026-12-10T16:25:19Z",
+  "parser": "scripts/sources/gita_sanskrit_commentaries_gretil.py",
+  "coverage": {
+    "expected": 700,
+    "records": 607,
+    "gold_ids_covered": 694,
+    "gaps": [
+      "bhagavad-gita_6_20-23",
+      "bhagavad-gita_13_1-2",
+      "bhagavad-gita_14_15",
+      "bhagavad-gita_18_36",
+      "bhagavad-gita_18_44",
+      "bhagavad-gita_18_47"
+    ]
+  }
+}

@@ -1,0 +1,2 @@
+url	retrieved_at	sha256	bytes
+https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_rAmAnuja-bhagavadgItAbhASya.txt	2026-12-10T16:25:19Z	25d423bbe745a1236382547470b249923f08e4dabf5366299b4df39f4278da52	464403
