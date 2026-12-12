@@ -1,0 +1,23 @@
+{
+  "source_id": "tiny-en-1900",
+  "book": "tiny-book",
+  "kind": "translation",
+  "lang": "en",
+  "author": "A",
+  "work": "Work tiny-en-1900",
+  "edition": "Ed 1900",
+  "translator_or_editor": "T. Translator",
+  "year": 1900,
+  "licence": "public-domain",
+  "licence_evidence": "Published 1900.",
+  "urls": [
+    "https://example.org/x"
+  ],
+  "retrieved_at": "2026-12-10T00:00:00Z",
+  "parser": "scripts/sources/x.py",
+  "coverage": {
+    "expected": 3,
+    "records": 3,
+    "gaps": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "source_id": "gita-sridhara-subodhini-sa",
+  "book": "bhagavad-gita",
+  "kind": "commentary",
+  "lang": "sa",
+  "script": "iast",
+  "author": "Sridhara Swami (Subodhini)",
+  "work": "Subodhini tika on the Bhagavadgita (Sridhara part of the 4-commentary e-text)",
+  "edition": "GRETIL e-text, input by Gaudiya Grantha Mandira (from bhg4c__u.htm), TEI 2020-07-31; IAST (printed edition unknown)",
+  "translator_or_editor": "GRETIL (Gottingen Register of Electronic Texts in Indian Languages)",
+  "year": null,
+  "period": "c. 14th century CE",
+  "licence": "not-allowed",
+  "licence_evidence": "GRETIL header licence (read 2026-12-10): 'This e-text was provided to GRETIL in good faith that no copyright rights have been infringed ... Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.' Printed edition: NOT NAMED. The GRETIL header Source field is '-.' and the TEI sourceDesc/bibl is empty (checked in the TEI XML https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bhagavadgItA-4comm.xml); the legacy header names only the input group (Gaudiya Grantha Mandira, file bhg4c__u.htm). No title, editor, place or year is given, and web searches did not identify the edition. Editor death year: unknown (no editor known). Classification (c): unknown edition. The text could derive from a modern critical or twentieth-century printed edition with editorial copyright. Conclusion: not-allowed; silver file, bronze text and report removed from this branch. Re-open if the edition is identified as pre-1929 or the editor as dead more than 70 years.",
+  "urls": [
+    "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bhagavadgItA-4comm.txt"
+  ],
+  "retrieved_at": "2026-12-10T16:25:21Z",
+  "parser": "scripts/sources/gita_sanskrit_commentaries_gretil.py",
+  "coverage": {
+    "expected": 700,
+    "records": 643,
+    "gold_ids_covered": 698,
+    "gaps": [
+      "bhagavad-gita_1_47",
+      "bhagavad-gita_13_1-2"
+    ]
+  }
+}

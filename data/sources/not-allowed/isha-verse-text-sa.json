@@ -1,0 +1,23 @@
+{
+  "source_id": "isha-verse-text-sa",
+  "book": "isha-upanishad",
+  "kind": "verse_text",
+  "lang": "sa",
+  "author": "Isha Upanishad (Kanva recension), GRETIL / Sansknet",
+  "work": "Isopanisad (Isavasyopanisad), Kanva recension, mula text (checked against Limaye-Vadekar, Eighteen Principal Upanisads vol. 1, Poona 1958)",
+  "edition": "GRETIL e-text, plain-text transformation, version 2020-07-31 (input: Sansknet Project)",
+  "translator_or_editor": "Sansknet Project; GRETIL",
+  "year": 2020,
+  "licence": "not-allowed",
+  "licence_evidence": "GRETIL header licence (read 2026-12-10): 'This e-text was provided to GRETIL in good faith that no copyright rights have been infringed ... Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.' Printed edition: the header names no edition the text was keyed from. Input was by members of the Sansknet Project, converted from a custom Devanagari encoding, GRETIL version 2018-08-02. The only edition named is a CHECK reference: the mula text 'has been checked against the ed. by V.P. Limaye and R.D. Vadekar (Eighteen Principal Upanisads, vol. 1, Poona 1958)', a modern critical edition (Vaidika Samshodhana Mandala, 1958; editors' death years not found, both described as 'late' in a Tirumala PDF https://ebooks.tirumala.org/downloads/the_upanisads.pdf; a 1958 edition is not public domain under a 70-year rule or the 1929 cut-off). The mula verses are short (19 verses) and ancient, but the licence rule here is conservative. Classification (b)/(c): modern critical edition used as the check text, base edition unknown. Conclusion: not-allowed; silver file, bronze text and report removed from this branch.",
+  "urls": [
+    "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_IzopaniSad-or-IzAvAsyopaniSadkANva-recension-comm.txt"
+  ],
+  "retrieved_at": "2026-12-10T16:25:58Z",
+  "parser": "scripts/sources/isha_verse_text_sa.py",
+  "coverage": {
+    "expected": 19,
+    "records": 19,
+    "gaps": []
+  }
+}

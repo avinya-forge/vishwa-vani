@@ -1,0 +1,27 @@
+{
+ "source_id": "kena-muller-1879-en",
+ "book": "kena-upanishad",
+ "kind": "translation",
+ "lang": "en",
+ "author": "Friedrich Max Müller",
+ "work": "The Upanishads, Part 1: Talavakâra or Kena-Upanishad (translation)",
+ "edition": "Sacred Books of the East vol. 1, Oxford 1879",
+ "translator_or_editor": "F. Max Müller",
+ "year": 1879,
+ "licence": "public-domain",
+ "licence_evidence": "Published 1879; Müller died 1900; public domain worldwide. Transcription by sacred-texts.com (page meta: copyright 'Public Domain and Creative Commons'; robots.txt allows all agents).",
+ "urls": [
+  "https://archive.sacred-texts.com/hin/sbe01/sbe01176.htm",
+  "https://archive.sacred-texts.com/hin/sbe01/sbe01177.htm",
+  "https://archive.sacred-texts.com/hin/sbe01/sbe01178.htm",
+  "https://archive.sacred-texts.com/hin/sbe01/sbe01179.htm"
+ ],
+ "retrieved_at": "2026-12-10T16:26:21Z",
+ "parser": "scripts/sources/kena_muller_1879_en.py",
+ "coverage": {
+  "expected": 35,
+  "parsed_from_source": 35,
+  "records": 35,
+  "gaps": []
+ }
+}

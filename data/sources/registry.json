@@ -1,0 +1,591 @@
+{
+  "registry": "SRC-001",
+  "generated_from": "data/sources/*.json",
+  "count": 14,
+  "books": {
+    "bhagavad-gita": [
+      "gita-shankara-mahadeva-sastri-1897-en",
+      "gita-besant-1922-en",
+      "gita-telang-1882-en",
+      "gita-verse-text-sa-wikisource"
+    ],
+    "isha-upanishad": [
+      "isha-sitarama-sastri-1898-en",
+      "isha-muller-1879-en"
+    ],
+    "kena-upanishad": [
+      "kena-sitarama-sastri-1898-en",
+      "kena-muller-1879-en",
+      "kena-verse-text-sa-wikisource"
+    ],
+    "yoga-sutras": [
+      "ys-vivekananda-1896-comm-en",
+      "ys-vyasa-bhashya-sa",
+      "ys-vivekananda-1896-en",
+      "ys-woods-1914-sutra-en",
+      "ys-sutra-text-sa"
+    ]
+  },
+  "sources": [
+    {
+      "source_id": "gita-shankara-mahadeva-sastri-1897-en",
+      "book": "bhagavad-gita",
+      "kind": "commentary",
+      "lang": "en",
+      "author": "Adi Shankaracharya (Sankara Bhashya on the Bhagavad-Gita)",
+      "work": "The Bhagavad-Gita with the Commentary of Sri Sankaracharya",
+      "edition": "Second edition, revised and improved with additional notes, Mysore, G. T. A. Printing Works, 1901 (first edition 1897); scan archive.org bhagavadgitawith00maharich",
+      "translator_or_editor": "A. Mahadeva Sastri",
+      "year": 1901,
+      "licence": "public-domain",
+      "licence_evidence": "Published Mysore 1901 (first edition 1897); translator Alladi Mahadeva Sastri died 1926 (archive.org metadata 'd. 1926?'); Shankara lived c. 8th century. Public domain (published before 1931; life+70 expired).",
+      "urls": [
+        "https://archive.org/details/bhagavadgitawith00maharich",
+        "https://archive.org/download/bhagavadgitawith00maharich/bhagavadgitawith00maharich_djvu.txt"
+      ],
+      "retrieved_at": "2026-12-10T16:35:00Z",
+      "parser": "scripts/sources/gita_shankara_mahadeva_sastri_1897_en.py",
+      "coverage": {
+        "expected": 700,
+        "records": 573,
+        "verses_covered": 643,
+        "gaps": [
+          "bhagavad-gita_3_22: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_3_23: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_4_22: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_5_29: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_6_24: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_6_33: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_6_34: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_7_24: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_7_30: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_8_1: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_8_2: part of a Sastri verse group whose first verse has no usable commentary record",
+          "bhagavad-gita_9_7: OCR lost the number line of verse 8; its verse text and commentary are run together with this verse's commentary and cannot be split without hand repair",
+          "bhagavad-gita_9_8: number line lost in OCR (see previous verse)",
+          "bhagavad-gita_9_26: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_9_32: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_10_14: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_10_16: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_10_17: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_10_25: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_10_32: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_10_33: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_10_38: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_10_40: OCR lost the number line of verse 41; its verse text and commentary are run together with this verse's commentary and cannot be split without hand repair",
+          "bhagavad-gita_10_41: number line lost in OCR (see previous verse)",
+          "bhagavad-gita_11_10-11: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_11_16: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_11_17: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_11_19: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_11_20: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_11_23: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_11_28: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_11_29: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_11_30: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_11_31: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_11_50: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_11_53: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_12_2: OCR unreadable (gibberish page); record withheld",
+          "bhagavad-gita_12_18-19: OCR lost the number line of verse 19; its verse text and commentary are run together with this verse's commentary and cannot be split without hand repair",
+          "bhagavad-gita_12_19: number line lost in OCR (see previous verse)",
+          "ch13_v34 (no gold id): verse has no gold id (gold chapter 13 stops at 34 in the 35-verse numbering)",
+          "bhagavad-gita_14_17: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_14_21: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_14_23: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_15_3-4: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_16_3: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_16_10: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_16_15: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_17_5-6: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_17_12: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_17_19: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_18_17: OCR unreadable (gibberish page); record withheld",
+          "bhagavad-gita_18_26: OCR lost the number line of verse 27; its verse text and commentary are run together with this verse's commentary and cannot be split without hand repair",
+          "bhagavad-gita_18_27: number line lost in OCR (see previous verse)",
+          "bhagavad-gita_18_28: OCR unreadable (gibberish page); record withheld",
+          "bhagavad-gita_18_39: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_18_44: no commentary text in source between this verse and the next (only headings/lead-ins, if any)",
+          "bhagavad-gita_18_74: no commentary text in source between this verse and the next (only headings/lead-ins, if any)"
+        ]
+      }
+    },
+    {
+      "source_id": "gita-besant-1922-en",
+      "book": "bhagavad-gita",
+      "kind": "translation",
+      "lang": "en",
+      "author": "Annie Besant",
+      "work": "The Bhagavad-Gita, or The Lord's Song",
+      "edition": "4th edition, Madras: G. A. Natesan, 1922 (translation first published 1895); Wikisource transcription",
+      "translator_or_editor": "Annie Besant",
+      "year": 1922,
+      "licence": "public-domain",
+      "licence_evidence": "Translation by Annie Besant (sole translator; died 20 Sep 1933). UK: life+70 expired 31 Dec 2003, public domain. US: this 4th edition was published in 1922 (before 1930), public domain; the 1895 first edition likewise. Archive.org marks the scan NOT_IN_COPYRIGHT. The Sanskrit text and Devanagari (Vyasa) are not ingested. NOT the joint 1905 Besant and Bhagavan Das work (Das died 1958; UK life+70 runs to end of 2028). Digital edition: English Wikisource transcription (index 'Bhagavad Gita - Annie Besant 4th edition.djvu'); Wikisource states contributions are CC BY-SA 4.0, but a verbatim transcription of a public-domain text adds no new copyright; OWNER may wish to credit Wikisource. robots.txt of en.wikisource.org was read; the MediaWiki parse API is the supported route (/w/api.php). Footnotes are excluded.",
+      "urls": [
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_1",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_2",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_3",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_4",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_5",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_6",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_7",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_8",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_9",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_10",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_11",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_12",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_13",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_14",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_15",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_16",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_17",
+        "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_18"
+      ],
+      "retrieved_at": "2026-12-10T16:34:26Z",
+      "parser": "scripts/sources/gita_besant_1922_en.py",
+      "coverage": {
+        "expected": 700,
+        "records": 698,
+        "gold_ids_covered": 700,
+        "gaps": []
+      }
+    },
+    {
+      "source_id": "gita-telang-1882-en",
+      "book": "bhagavad-gita",
+      "kind": "translation",
+      "lang": "en",
+      "author": "Kashinath Trimbak Telang",
+      "work": "The Bhagavadgita (translation)",
+      "edition": "Sacred Books of the East vol. 8, Oxford 1882",
+      "translator_or_editor": "K. T. Telang",
+      "year": 1882,
+      "licence": "public-domain",
+      "licence_evidence": "Published 1882; author died 1893; public domain worldwide. Transcription hosted at sacred-texts.com (archive.sacred-texts.com), robots.txt allows crawling (Disallow only /cgi-bin/ etc.).",
+      "urls": [
+        "https://archive.sacred-texts.com/hin/sbe08/index.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0803.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0804.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0805.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0806.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0807.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0808.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0809.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0810.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0811.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0812.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0813.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0814.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0815.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0816.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0817.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0818.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0819.htm",
+        "https://archive.sacred-texts.com/hin/sbe08/sbe0820.htm"
+      ],
+      "parser": "scripts/sources/gita_telang_1882_en.py",
+      "retrieved_at": "2026-12-10T16:26:00Z",
+      "coverage": {
+        "expected": 700,
+        "records": 51,
+        "gold_ids_covered": 699,
+        "gaps": [
+          "bhagavad-gita_13_1-2 (Telang omits Arjuna's opening question, source 13.1)"
+        ]
+      }
+    },
+    {
+      "source_id": "gita-verse-text-sa-wikisource",
+      "book": "bhagavad-gita",
+      "kind": "verse_text",
+      "lang": "sa",
+      "author": "Vyasa",
+      "work": "Bhagavadgita (Sanskrit Wikisource)",
+      "edition": "Sanskrit Wikisource, भगवद्गीता/<chapter> pages (18), revisions listed in data/sources/reports/gita-verse-text-sa-wikisource.md",
+      "translator_or_editor": "Sanskrit Wikisource contributors (year = year of latest page revision)",
+      "year": 2026,
+      "licence": "cc-by-sa-4.0",
+      "licence_evidence": "Sanskrit Wikisource text is available under CC BY-SA 4.0 (footer of each page: https://sa.wikisource.org/wiki/Wikisource:Copyrights; terms https://creativecommons.org/licenses/by-sa/4.0/). Attribution required: credit Sanskrit Wikisource contributors, link the page and revision (history pages list authors), indicate changes, share alike. Revision ids: ch1=343151; ch2=408369; ch3=216838; ch4=335464; ch5=413698; ch6=216842; ch7=416795; ch8=417779; ch9=334069; ch10=333448; ch11=333355; ch12=333675; ch13=216831; ch14=333879; ch15=371660; ch16=216848; ch17=216849; ch18=216850.",
+      "urls": [
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%85%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A5%81%E0%A4%A8%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%BE%E0%A4%A6%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%B8%E0%A4%BE%E0%A4%99%E0%A5%8D%E0%A4%96%E0%A5%8D%E0%A4%AF%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%B8%E0%A4%82%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%B8%E0%A4%82%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%86%E0%A4%A4%E0%A5%8D%E0%A4%AE%E0%A4%B8%E0%A4%82%E0%A4%AF%E0%A4%AE%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%B0%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%97%E0%A5%81%E0%A4%B9%E0%A5%8D%E0%A4%AF%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%B5%E0%A4%BF%E0%A4%AD%E0%A5%82%E0%A4%A4%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B0%E0%A5%82%E0%A4%AA%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%A8%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%AD%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%87%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%87%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%B5%E0%A4%BF%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%97%E0%A5%81%E0%A4%A3%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AF%E0%A4%B5%E0%A4%BF%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%AE%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%A6%E0%A5%88%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%81%E0%A4%B0%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AA%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BF%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AF%E0%A4%B5%E0%A4%BF%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&titles=%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%2F%E0%A4%AE%E0%A5%8B%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%B8%E0%A4%82%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83&format=json&formatversion=2"
+      ],
+      "retrieved_at": "2026-12-10T16:32:04Z",
+      "parser": "scripts/sources/gita_verse_text_sa_wikisource.py",
+      "coverage": {
+        "expected": 700,
+        "records": 699,
+        "gaps": [
+          "bhagavad-gita_13_1-2"
+        ],
+        "gap_notes": "Arjuna question 13.1 absent in Wikisource (34-verse numbering)"
+      }
+    },
+    {
+      "source_id": "isha-sitarama-sastri-1898-en",
+      "book": "isha-upanishad",
+      "kind": "commentary",
+      "lang": "en",
+      "author": "S. Sitarama Sastri (translator of Sri Sankara's commentary)",
+      "work": "The Upanishads and Sri Sankara's Commentary, Vol. 1: Isa, Kena and Mundaka - Isavasyopanishad (English translation of Shankara's bhashya)",
+      "edition": "Madras: V. C. Seshacharri / G. A. Natesan & Co., 1898 (archive.org in.gov.ignca.5463, OCR djvu.txt, uncorrected)",
+      "translator_or_editor": "S. Sitarama Sastri",
+      "year": 1898,
+      "licence": "public-domain",
+      "licence_evidence": "Published Madras 1898; translator S. Sitarama Sastri, B.A. (d. 1920s or earlier); work first published 1898 in India - public domain worldwide (more than 100 years after publication; archive.org scan from the Indian Government Archaeological Library digitisation).",
+      "urls": [
+        "https://archive.org/download/in.gov.ignca.5463/5463_djvu.txt",
+        "https://archive.org/details/in.gov.ignca.5463"
+      ],
+      "retrieved_at": "2026-12-10T16:27:37Z",
+      "parser": "scripts/sources/isha_sitarama_sastri_1898_en.py",
+      "coverage": {
+        "expected": 19,
+        "records": 19,
+        "gaps": []
+      }
+    },
+    {
+      "source_id": "isha-muller-1879-en",
+      "book": "isha-upanishad",
+      "kind": "translation",
+      "lang": "en",
+      "author": "F. Max Muller",
+      "work": "The Upanishads, Part 1: Vagasaneyi-Samhita-Upanishad (Isa), translation",
+      "edition": "Sacred Books of the East vol. 1, Oxford 1879 (sacred-texts.com transcription)",
+      "translator_or_editor": "F. Max Muller",
+      "year": 1879,
+      "licence": "public-domain",
+      "licence_evidence": "Published 1879; Max Muller died 1900; public domain worldwide. Transcription at sacred-texts.com (page meta: 'Public Domain and Creative Commons'; the site publishes SBE as public-domain e-text).",
+      "urls": [
+        "https://archive.sacred-texts.com/hin/sbe01/sbe01243.htm"
+      ],
+      "retrieved_at": "2026-12-10T16:26:42Z",
+      "parser": "scripts/sources/isha_muller_1879_en.py",
+      "coverage": {
+        "expected": 19,
+        "records": 18,
+        "gaps": [
+          {
+            "verse_id": "isha-upanishad_1_0",
+            "reason": "Muller's translation has no separate rendering of the invocation 'purnam adah ...' / shanti path"
+          }
+        ]
+      }
+    },
+    {
+      "source_id": "kena-sitarama-sastri-1898-en",
+      "book": "kena-upanishad",
+      "kind": "commentary",
+      "lang": "en",
+      "author": "Sri Sankara (English translation of the commentary)",
+      "work": "The Upanishads and Sri Sankara's Commentary, vol. 1 (Isa, Kena, Mundaka): Kenopanishad",
+      "edition": "Madras: V. C. Seshacharri, G. A. Natesan & Co. printers, 1898 (OCR of Digital Library of India scan)",
+      "translator_or_editor": "S. Sitarama Sastri",
+      "year": 1898,
+      "licence": "public-domain",
+      "licence_evidence": "Published 1898 in Madras; archive.org/DLI metadata dc.rights: 'Out_of_copyright'; pre-1929 publication.",
+      "urls": [
+        "https://archive.org/details/in.ernet.dli.2015.106209",
+        "https://archive.org/download/in.ernet.dli.2015.106209/2015.106209.Upanishads-And-Sri-Sankaras-Commentary-Vol1_djvu.txt"
+      ],
+      "retrieved_at": "2026-12-10T16:27:09Z",
+      "parser": "scripts/sources/kena_sitarama_sastri_1898_en.py",
+      "coverage": {
+        "expected": 35,
+        "records": 27,
+        "gaps": [
+          "Sastri numbers 34 mantras; he merges only Kh1.3+1.4 into his (3): record on 1_3 with covers [1_3,1_4]",
+          "Sastri gives no commentary between translations (16)-(19), (20)-(23) and (24)-(25): one commentary follows each run, stored on the first verse of the run with covers (1_17..1_20, 1_21..1_24, 1_25..1_26). The 27 records cover all 35 verses",
+          "OCR is noisy (e.g. 'tlie', 'Atmcm'); no wording corrected"
+        ]
+      }
+    },
+    {
+      "source_id": "kena-muller-1879-en",
+      "book": "kena-upanishad",
+      "kind": "translation",
+      "lang": "en",
+      "author": "Friedrich Max Müller",
+      "work": "The Upanishads, Part 1: Talavakâra or Kena-Upanishad (translation)",
+      "edition": "Sacred Books of the East vol. 1, Oxford 1879",
+      "translator_or_editor": "F. Max Müller",
+      "year": 1879,
+      "licence": "public-domain",
+      "licence_evidence": "Published 1879; Müller died 1900; public domain worldwide. Transcription by sacred-texts.com (page meta: copyright 'Public Domain and Creative Commons'; robots.txt allows all agents).",
+      "urls": [
+        "https://archive.sacred-texts.com/hin/sbe01/sbe01176.htm",
+        "https://archive.sacred-texts.com/hin/sbe01/sbe01177.htm",
+        "https://archive.sacred-texts.com/hin/sbe01/sbe01178.htm",
+        "https://archive.sacred-texts.com/hin/sbe01/sbe01179.htm"
+      ],
+      "retrieved_at": "2026-12-10T16:26:21Z",
+      "parser": "scripts/sources/kena_muller_1879_en.py",
+      "coverage": {
+        "expected": 35,
+        "parsed_from_source": 35,
+        "records": 35,
+        "gaps": []
+      }
+    },
+    {
+      "source_id": "kena-verse-text-sa-wikisource",
+      "book": "kena-upanishad",
+      "kind": "verse_text",
+      "lang": "sa",
+      "author": "Kena Upanishad (Sanskrit text); page contributors of Sanskrit Wikisource",
+      "work": "केनोपनिषद् (Kena Upanishad), Sanskrit Wikisource",
+      "edition": "Sanskrit Wikisource, page केनोपनिषद् (redirect from केनोपनिषत्), revision 407400 of 2025-02-07T12:33:58Z",
+      "translator_or_editor": "Sanskrit Wikisource contributors",
+      "year": 2025,
+      "licence": "cc-by-sa-4.0",
+      "licence_evidence": "Sanskrit Wikisource text is licensed Creative Commons Attribution-ShareAlike 4.0 (MediaWiki API siteinfo rightsinfo: 'Creative Commons Attribution-Share Alike 4.0', https://creativecommons.org/licenses/by-sa/4.0/). Attribution required: \"Sanskrit Wikisource contributors, केनोपनिषद्, revision 407400 (2025-02-07), https://sa.wikisource.org/w/index.php?title=%E0%A4%95%E0%A5%87%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D&oldid=407400, CC BY-SA 4.0\". Share-alike: the Sanskrit verse text layer (and its IAST transliteration) stays under CC BY-SA 4.0 when redistributed. The Upanishad itself is ancient; the licence covers this digital edition. The page text was changed only by dropping the verse numbers, the shanti-path and colophon lines and one footnote.",
+      "urls": [
+        "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D",
+        "https://sa.wikisource.org/w/index.php?title=%E0%A4%95%E0%A5%87%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D&oldid=407400",
+        "https://sa.wikisource.org/w/api.php?action=query&prop=revisions&titles=केनोपनिषत्&redirects=1&rvprop=ids|timestamp|content&rvslots=main"
+      ],
+      "retrieved_at": "2026-12-10T16:32:10Z",
+      "parser": "scripts/sources/kena_verse_text_sa_wikisource.py",
+      "coverage": {
+        "expected": 35,
+        "records": 35,
+        "gaps": []
+      }
+    },
+    {
+      "source_id": "ys-vivekananda-1896-comm-en",
+      "book": "yoga-sutras",
+      "kind": "commentary",
+      "lang": "en",
+      "author": "Swami Vivekananda",
+      "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+      "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+      "translator_or_editor": "Swami Vivekananda",
+      "year": 1896,
+      "licence": "public-domain",
+      "licence_evidence": "Raja Yoga, first published New York 1896 (Longmans, Green). Swami Vivekananda died 4 July 1902: public domain worldwide (US: published before 1929; UK/EU/India: author dead more than 70 years). Text taken from the English Wikisource transcription of The Complete Works of Swami Vivekananda vol. 1; a faithful transcription of a public-domain text adds no new copyright. Wikisource revision ids are recorded in SOURCE_FILES.txt.",
+      "urls": [
+        "https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Concentration:_Its_Spiritual_Uses",
+        "https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Concentration:_Its_Practice",
+        "https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Powers",
+        "https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+      ],
+      "retrieved_at": "2026-12-10T22:34:11Z",
+      "parser": "sources/ys-vivekananda-1896-comm-en.toml (scripts/pipeline/run_source.py)",
+      "coverage": {
+        "expected": 195,
+        "records": 174,
+        "gaps": [
+          {
+            "verse_id": "yoga-sutras_1_1",
+            "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+          },
+          {
+            "verse_id": "yoga-sutras_1_21",
+            "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+          },
+          {
+            "verse_id": "yoga-sutras_1_22",
+            "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+          },
+          {
+            "verse_id": "yoga-sutras_1_23",
+            "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+          },
+          {
+            "verse_id": "yoga-sutras_1_47",
+            "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+          },
+          {
+            "verse_id": "yoga-sutras_1_5",
+            "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+          },
+          {
+            "verse_id": "yoga-sutras_1_6",
+            "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+          },
+          {
+            "verse_id": "yoga-sutras_2_14",
+            "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+          },
+          {
+            "verse_id": "yoga-sutras_2_29",
+            "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+          },
+          {
+            "verse_id": "yoga-sutras_2_42",
+            "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+          },
+          {
+            "verse_id": "yoga-sutras_3_15",
+            "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+          },
+          {
+            "verse_id": "yoga-sutras_3_23",
+            "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+          },
+          {
+            "verse_id": "yoga-sutras_3_26",
+            "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+          },
+          {
+            "verse_id": "yoga-sutras_3_27",
+            "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+          },
+          {
+            "verse_id": "yoga-sutras_3_28",
+            "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+          },
+          {
+            "verse_id": "yoga-sutras_3_29",
+            "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+          },
+          {
+            "verse_id": "yoga-sutras_3_34",
+            "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+          },
+          {
+            "verse_id": "yoga-sutras_3_36",
+            "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+          },
+          {
+            "verse_id": "yoga-sutras_4_16",
+            "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+          },
+          {
+            "verse_id": "yoga-sutras_4_17",
+            "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+          },
+          {
+            "verse_id": "yoga-sutras_4_28",
+            "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+          }
+        ]
+      }
+    },
+    {
+      "source_id": "ys-vyasa-bhashya-sa",
+      "book": "yoga-sutras",
+      "kind": "commentary",
+      "lang": "sa",
+      "author": "Vyāsa",
+      "work": "Yogabhāṣya (Pātañjalayogaśāstra), IAST, from GRETIL",
+      "edition": "Kāśinātha Śāstrī Āgāśe, Ānandāśrama Sanskrit Series 47, Pune 1904; GRETIL e-text input by Philipp A. Maas, 2020-07-31",
+      "translator_or_editor": "Philipp A. Maas (e-text); K. S. Agashe (edition)",
+      "year": 1904,
+      "licence": "cc-by-nc-sa-4.0",
+      "licence_evidence": "GRETIL header licence (sa_pataJjali-yogasUtra-with-bhASya.txt and sa_pataJjali-yogasUtra.txt, version 2020-07-31, read 2026-12-10): 'This e-text was provided to GRETIL in good faith that no copyright rights have been infringed. If anyone wishes to assert copyright over this file, please contact the GRETIL management at gretil(at)sub(dot)uni-goettingen(dot)de. The file will be immediately removed pending resolution of the claim. Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.' Printed edition named in the header (Source field): Kasinatha Sastri Agase (ed.), Vacaspatimisra-viracita-tika-samvalita-vyasabhasya-sametani Patanjala-yogasutrani, tatha bhojadeva-viracita-rajamartandabhidha-vrtti-sametani Patanjala-yogasutrani, Pune: Anandasramamudranalaya, 1904 (Anandasrama Sanskrit Series 47). E-text input and proofreading: Philipp A. Maas (not his own 2006 critical edition). Editor death year: not found in any source searched (Kasinatha Sastri Agase was a pandit of the Anandashrama press, active 1890s-1920s; no biography with dates located). Not needed for the decision: the edition was published in 1904, before 1929, so it is public domain in the US and well outside any 70-year-after-death term for an editor active 1904 (any death after 1954 would imply a career of 50+ years after this volume; Anandashrama Sanskrit Series volumes are scanned and hosted as public domain at https://archive.org/details/Anandashram_Samskrita_Granthavali_Anandashram_Sanskrit_Series). Patanjali and Vyasa are ancient. Conclusion: class (a), underlying edition public domain; only the GRETIL digital layer (Maas data entry) carries CC BY-NC-SA 4.0, which the owner accepted for this non-commercial project (LIC-001). Attribution: Philipp A. Maas, GRETIL, SUB Goettingen. Verified in LIC-002, see data/sources/reports/lic-002-gretil-verification.md.",
+      "urls": [
+        "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_pataJjali-yogasUtra-with-bhASya.txt"
+      ],
+      "retrieved_at": "2026-12-10T16:25:05Z",
+      "parser": "scripts/sources/ys_vyasa_bhashya_sa.py",
+      "coverage": {
+        "expected": 195,
+        "records": 194,
+        "gaps": [
+          "1.6"
+        ]
+      },
+      "script": "iast"
+    },
+    {
+      "source_id": "ys-vivekananda-1896-en",
+      "book": "yoga-sutras",
+      "kind": "translation",
+      "lang": "en",
+      "author": "Swami Vivekananda",
+      "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms",
+      "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+      "translator_or_editor": "Swami Vivekananda",
+      "year": 1896,
+      "licence": "public-domain",
+      "licence_evidence": "Raja Yoga, first published New York 1896 (Longmans, Green). Swami Vivekananda died 4 July 1902: public domain worldwide (US: published before 1929; UK/EU/India: author dead more than 70 years). Text taken from the English Wikisource transcription of The Complete Works of Swami Vivekananda vol. 1; a faithful transcription of a public-domain text adds no new copyright. Wikisource revision ids are recorded in SOURCE_FILES.txt.",
+      "urls": [
+        "https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Concentration:_Its_Spiritual_Uses",
+        "https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Concentration:_Its_Practice",
+        "https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Powers",
+        "https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+      ],
+      "retrieved_at": "2026-12-10T22:34:11Z",
+      "parser": "sources/ys-vivekananda-1896-en.toml (scripts/pipeline/run_source.py)",
+      "coverage": {
+        "expected": 195,
+        "records": 194,
+        "gaps": [
+          {
+            "verse_id": "yoga-sutras_4_16",
+            "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+          }
+        ]
+      }
+    },
+    {
+      "source_id": "ys-woods-1914-sutra-en",
+      "book": "yoga-sutras",
+      "kind": "translation",
+      "lang": "en",
+      "author": "James Haughton Woods",
+      "work": "The Yoga-System of Patanjali (Harvard Oriental Series 17), sutra translation",
+      "edition": "Harvard University Press, Cambridge, Mass., 1914; OCR text from archive.org item yogasystemofpata00wooduoft",
+      "translator_or_editor": "J. H. Woods",
+      "year": 1914,
+      "licence": "public-domain",
+      "licence_evidence": "Published 1914 in the USA (pre-1929, public domain in the US); Woods died 1935 (public domain in life+70 countries since 2006). archive.org item yogasystemofpata00wooduoft is the 1914 edition.",
+      "urls": [
+        "https://archive.org/download/yogasystemofpata00wooduoft/yogasystemofpata00wooduoft_djvu.txt"
+      ],
+      "retrieved_at": "2026-12-10T16:27:20Z",
+      "parser": "scripts/sources/ys_woods_1914_sutra_en.py",
+      "coverage": {
+        "expected": 195,
+        "records": 195,
+        "gaps": []
+      }
+    },
+    {
+      "source_id": "ys-sutra-text-sa",
+      "book": "yoga-sutras",
+      "kind": "verse_text",
+      "lang": "sa",
+      "author": "Patañjali",
+      "work": "Yogasūtra (sūtra text, IAST) from GRETIL's Yogasūtra with Bhāṣya e-text",
+      "edition": "Kāśinātha Śāstrī Āgāśe, Ānandāśrama Sanskrit Series 47, Pune 1904; GRETIL e-text input by Philipp A. Maas, 2020-07-31",
+      "translator_or_editor": "Philipp A. Maas (e-text); K. S. Agashe (edition)",
+      "year": 1904,
+      "licence": "cc-by-nc-sa-4.0",
+      "licence_evidence": "GRETIL header licence (sa_pataJjali-yogasUtra-with-bhASya.txt and sa_pataJjali-yogasUtra.txt, version 2020-07-31, read 2026-12-10): 'This e-text was provided to GRETIL in good faith that no copyright rights have been infringed. If anyone wishes to assert copyright over this file, please contact the GRETIL management at gretil(at)sub(dot)uni-goettingen(dot)de. The file will be immediately removed pending resolution of the claim. Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.' Printed edition named in the header (Source field): Kasinatha Sastri Agase (ed.), Vacaspatimisra-viracita-tika-samvalita-vyasabhasya-sametani Patanjala-yogasutrani, tatha bhojadeva-viracita-rajamartandabhidha-vrtti-sametani Patanjala-yogasutrani, Pune: Anandasramamudranalaya, 1904 (Anandasrama Sanskrit Series 47). E-text input and proofreading: Philipp A. Maas (not his own 2006 critical edition). Editor death year: not found in any source searched (Kasinatha Sastri Agase was a pandit of the Anandashrama press, active 1890s-1920s; no biography with dates located). Not needed for the decision: the edition was published in 1904, before 1929, so it is public domain in the US and well outside any 70-year-after-death term for an editor active 1904 (any death after 1954 would imply a career of 50+ years after this volume; Anandashrama Sanskrit Series volumes are scanned and hosted as public domain at https://archive.org/details/Anandashram_Samskrita_Granthavali_Anandashram_Sanskrit_Series). Patanjali and Vyasa are ancient. Conclusion: class (a), underlying edition public domain; only the GRETIL digital layer (Maas data entry) carries CC BY-NC-SA 4.0, which the owner accepted for this non-commercial project (LIC-001). Attribution: Philipp A. Maas, GRETIL, SUB Goettingen. Verified in LIC-002, see data/sources/reports/lic-002-gretil-verification.md.",
+      "urls": [
+        "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_pataJjali-yogasUtra-with-bhASya.txt",
+        "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_pataJjali-yogasUtra.txt"
+      ],
+      "retrieved_at": "2026-12-10T16:24:25Z",
+      "parser": "scripts/sources/ys_sutra_text_sa.py",
+      "coverage": {
+        "expected": 195,
+        "records": 195,
+        "gaps": []
+      },
+      "script": "iast"
+    }
+  ]
+}

@@ -1,0 +1,1040 @@
+[
+ {
+  "verse_id": "bhagavad-gita_1_1",
+  "gold_original": "धृतराष्ट्र उवाच\nधर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सव: ।\nमामका: पाण्डवाश्चैव किमकुर्वत सञ्जय ॥ १ ॥",
+  "proposed_original": "धृतराष्ट्र उवाच\nधर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः ।\nमामकाः पाण्डवाश्चैव किमकुर्वत संजय ॥१-१॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अर्जुनविषादयोगः rev 343151) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_1_2",
+  "gold_original": "सञ्जय उवाच\nदृष्ट्वा तु पाण्डवानीकं व्यूढं दुर्योधनस्तदा ।\nआचार्यमुपसङ्गम्य राजा वचनमब्रवीत् ॥ २ ॥",
+  "proposed_original": "सञ्जय उवाच\nदृष्ट्वा तु पाण्डवानीकं व्यूढं दुर्योधनस्तदा ।\nआचार्यमुपसंगम्य राजा वचनमब्रवीत् ॥१-२॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अर्जुनविषादयोगः rev 343151) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_1_7",
+  "gold_original": "अस्माकं तु विशिष्टा ये तान्निबोध द्विजोत्तम ।\nनायका मम सैन्यस्य संज्ञार्थ तान्ब्रवीमि ते ॥ ७ ॥",
+  "proposed_original": "अस्माकं तु विशिष्टा ये तान्निबोध द्विजोत्तम ।\nनायका मम सैन्यस्य संज्ञार्थं तान्ब्रवीमि ते ॥१-७॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अर्जुनविषादयोगः rev 343151) differs from gold after normalisation. Wording/spelling differs. Diff: W 'ं' vs G ''"
+ },
+ {
+  "verse_id": "bhagavad-gita_1_11",
+  "gold_original": "अयनेषु च सर्वेषु यथाभागवमस्थिताः ।\nभीष्ममेवाभिरक्षन्तु भवन्तः सर्व एव हि ॥ ११ ॥",
+  "proposed_original": "अयनेषु च सर्वेषु यथाभागमवस्थिताः ।\nभीष्ममेवाभिरक्षन्तु भवन्तः सर्व एव हि ॥१-११॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अर्जुनविषादयोगः rev 343151) differs from gold after normalisation. Wording/spelling differs. Diff: W '' vs G 'व'; W 'व' vs G ''"
+ },
+ {
+  "verse_id": "bhagavad-gita_1_12",
+  "gold_original": "तस्य सञ्जनयन्हर्षं कुरुवृद्धः पितामहः ।\nसिंहनादं विनद्योच्च‍ैः शङ्खं दध्मौ प्रतापवान् ॥ १२ ॥",
+  "proposed_original": "तस्य संजनयन्हर्षं कुरुवृद्धः पितामहः ।\nसिंहनादं विनद्योच्चैः शङ्खं दध्मौ प्रतापवान् ॥१-१२॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अर्जुनविषादयोगः rev 343151) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_1_19",
+  "gold_original": "स घोषो धार्तराष्ट्राणां हृदयानि व्यदारयत् ।\nनभश्च पृथिवीं चैव तुमुलोऽभ्यनुनादयन् ॥ १९ ॥",
+  "proposed_original": "स घोषो धार्तराष्ट्राणां हृदयानि व्यदारयत् ।\nनभश्च पृथिवीं चैव तुमुलो व्यनुनादयन् ॥१-१९॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अर्जुनविषादयोगः rev 343151) differs from gold after normalisation. Gold ch.1 verse boundaries differ from Wikisource (half-verse offset in vv.21-38, full-verse shift in vv.39-46, duplicates 1_22/1_33/1_38/1_47)"
+ },
+ {
+  "verse_id": "bhagavad-gita_1_20",
+  "gold_original": "अथ व्यवस्थितान्दृष्ट्वा धार्तराष्ट्रान्कपिध्वजः ।\nप्रवृत्ते शस्त्रसम्पाते धनुरुद्यम्य पाण्डवः ।\nहृषीकेशं तदा वाक्यमिदमाह महीपते ॥ २० ॥",
+  "proposed_original": "अथ व्यवस्थितान्दृष्ट्वा धार्तराष्ट्रान्कपिध्वजः ।\nप्रवृत्ते शस्त्रसंपाते धनुरुद्यम्य पाण्डवः ॥१-२०॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अर्जुनविषादयोगः rev 343151) differs from gold after normalisation. Gold ch.1 verse boundaries differ from Wikisource (half-verse offset in vv.21-38, full-verse shift in vv.39-46, duplicates 1_22/1_33/1_38/1_47)"
+ },
+ {
+  "verse_id": "bhagavad-gita_1_21-22",
+  "gold_original": "अर्जुन उवाच\nसेनयोरुभयोर्मध्ये रथं स्थापय मेऽच्युत ।\nयावदेतान्निरीक्षेऽहं योद्‍धुकामानवस्थितान् ॥ २१ ॥\nकैर्मया सह योद्धव्यमस्मिन्‍रणसमुद्यमे ॥ २२ ॥",
+  "proposed_original": "अर्जुन उवाच\nहृषीकेशं तदा वाक्यमिदमाह महीपते ।\nसेनयोरुभयोर्मध्ये रथं स्थापय मेऽच्युत ॥१-२१॥\nयावदेतान्निरिक्षेऽहं योद्‌धुकामानवस्थितान् ।\nकैर्मया सह योद्धव्यमस्मिन् रणसमुद्यमे ॥१-२२॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अर्जुनविषादयोगः rev 343151) differs from gold after normalisation. Gold ch.1 verse boundaries differ from Wikisource (half-verse offset in vv.21-38, full-verse shift in vv.39-46, duplicates 1_22/1_33/1_38/1_47)"
+ },
+ {
+  "verse_id": "bhagavad-gita_1_22",
+  "gold_original": "यावदेतान्निरीक्षेऽहं योद्धुकामानवस्थितान् |\nकैर्मया सह योद्धव्यमस्मिन् रणसमुद्यमे ||१-२२||",
+  "proposed_original": "यावदेतान्निरिक्षेऽहं योद्‌धुकामानवस्थितान् ।\nकैर्मया सह योद्धव्यमस्मिन् रणसमुद्यमे ॥१-२२॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अर्जुनविषादयोगः rev 343151) differs from gold after normalisation. Gold ch.1 verse boundaries differ from Wikisource (half-verse offset in vv.21-38, full-verse shift in vv.39-46, duplicates 1_22/1_33/1_38/1_47)"
+ },
+ {
+  "verse_id": "bhagavad-gita_1_25",
+  "gold_original": "भीष्मद्रोणप्रमुखतः सर्वेषां च महीक्षिताम्  ।\nउवाच पार्थ पश्यैतान्समवेतान्कुरुनिति ॥ २५ ॥",
+  "proposed_original": "भीष्मद्रोणप्रमुखतः सर्वेषां च महीक्षिताम् ।\nउवाच पार्थ पश्यैतान्समवेतान्कुरूनिति ॥१-२५॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अर्जुनविषादयोगः rev 343151) differs from gold after normalisation. Gold ch.1 verse boundaries differ from Wikisource (half-verse offset in vv.21-38, full-verse shift in vv.39-46, duplicates 1_22/1_33/1_38/1_47)"
+ },
+ {
+  "verse_id": "bhagavad-gita_1_26",
+  "gold_original": "तत्रापश्यत्स्थितान्पार्थः पितॄनथ पितामहान्।\nआचार्यान्मातुलान्भ्रातॄन्पुत्रान्पौत्रान्सखींस्तथा।\nश्वश‍ुरान्सुहृदश्चैव सेनयोरुभयोरपि ॥ २६ ॥",
+  "proposed_original": "तत्रापश्यत्स्थितान्पार्थः पितॄनथ पितामहान् ।\nआचार्यान्मातुलान्भ्रातॄन्पुत्रान्पौत्रान्सखींस्तथा ॥१-२६॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अर्जुनविषादयोगः rev 343151) differs from gold after normalisation. Gold ch.1 verse boundaries differ from Wikisource (half-verse offset in vv.21-38, full-verse shift in vv.39-46, duplicates 1_22/1_33/1_38/1_47)"
+ },
+ {
+  "verse_id": "bhagavad-gita_1_27",
+  "gold_original": "तान्समीक्ष्य स कौन्तेयः सर्वान्बन्धूनवस्थितान्  ।\nकृपया परयाविष्टो विषीदन्निदमब्रवीत् ॥ २७ ॥",
+  "proposed_original": "श्वशुरान्सुहृदश्चैव सेनयोरुभयोरपि ।\nतान्समीक्ष्य स कौन्तेयः सर्वान्बन्धूनवस्थितान् ॥१-२७॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अर्जुनविषादयोगः rev 343151) differs from gold after normalisation. Gold ch.1 verse boundaries differ from Wikisource (half-verse offset in vv.21-38, full-verse shift in vv.39-46, duplicates 1_22/1_33/1_38/1_47)"
+ },
+ {
+  "verse_id": "bhagavad-gita_1_28",
+  "gold_original": "अर्जुन उवाच\nदृष्ट्वेमं स्वजनं कृष्ण युयुत्सुं समुपस्थितम्  ।\nसीदन्ति मम गात्राणि मुखं च परिश‍ुष्यति ॥ २८ ॥",
+  "proposed_original": "अर्जुन उवाच\nकृपया परयाविष्टो विषीदन्निदमब्रवीत् ।\nदृष्ट्वेमं स्वजनं कृष्ण युयुत्सुं समुपस्थितम् ॥१-२८॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अर्जुनविषादयोगः rev 343151) differs from gold after normalisation. Gold ch.1 verse boundaries differ from Wikisource (half-verse offset in vv.21-38, full-verse shift in vv.39-46, duplicates 1_22/1_33/1_38/1_47)"
+ },
+ {
+  "verse_id": "bhagavad-gita_1_29",
+  "gold_original": "वेपथुश्च शरीरे मे रोमहर्षश्च जायते ।\nगाण्डीवं स्रंसते हस्तात्त्वक्च‍ैव परिदह्यते ॥ २९ ॥",
+  "proposed_original": "सीदन्ति मम गात्राणि मुखं च परिशुष्यति ।\nवेपथुश्च शरीरे मे रोमहर्षश्च जायते ॥१-२९॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अर्जुनविषादयोगः rev 343151) differs from gold after normalisation. Gold ch.1 verse boundaries differ from Wikisource (half-verse offset in vv.21-38, full-verse shift in vv.39-46, duplicates 1_22/1_33/1_38/1_47)"
+ },
+ {
+  "verse_id": "bhagavad-gita_1_30",
+  "gold_original": "न च शक्न‍ोम्यवस्थातुं भ्रमतीव च मे मनः ।\nनिमित्तानि च पश्यामि विपरीतानि केशव ॥ ३० ॥",
+  "proposed_original": "गाण्डीवं स्रंसते हस्तात्त्वक्चैव परिदह्यते ।\nन च शक्नोम्यवस्थातुं भ्रमतीव च मे मनः ॥१-३०॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अर्जुनविषादयोगः rev 343151) differs from gold after normalisation. Gold ch.1 verse boundaries differ from Wikisource (half-verse offset in vv.21-38, full-verse shift in vv.39-46, duplicates 1_22/1_33/1_38/1_47)"
+ },
+ {
+  "verse_id": "bhagavad-gita_1_31",
+  "gold_original": "न च श्रेयोऽनुपश्यामि हत्वा स्वजनमाहवे ।\nन काङ्क्षे विजयं कृष्ण न च राज्यं सुखानि च ॥ ३१ ॥",
+  "proposed_original": "निमित्तानि च पश्यामि विपरीतानि केशव ।\nन च श्रेयोऽनुपश्यामि हत्वा स्वजनमाहवे ॥१-३१॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अर्जुनविषादयोगः rev 343151) differs from gold after normalisation. Gold ch.1 verse boundaries differ from Wikisource (half-verse offset in vv.21-38, full-verse shift in vv.39-46, duplicates 1_22/1_33/1_38/1_47)"
+ },
+ {
+  "verse_id": "bhagavad-gita_1_32-35",
+  "gold_original": "किं नो राज्येन गोविन्द किं भोगैर्जीवितेन वा ।\nयेषामर्थे काङ्‍‍क्षितं नो राज्यं भोगाः सुखानि च ॥ ३२ ॥\nत इमेऽवस्थिता युद्धे प्राणांस्त्यक्त्वा धनानि च ।\nआचार्याः पितरः पुत्रास्तथैव च पितामहाः ॥ ३3 ॥\nमातुलाः श्वश‍ुराः पौत्राः श्यालाः सम्बन्धिनस्तथा ।\nएतान्न हन्तुमिच्छामि घ्न‍तोऽपि मधुसूदन ॥ ३४ ॥\nअपि त्रैलोक्यराज्यस्य हेतोः किं नु महीकृते ।\nनिहत्य धार्तराष्ट्रान्नः का प्रीतिः स्याज्ज‍नार्दन ॥ ३५ ॥",
+  "proposed_original": "न काङ्क्षे विजयं कृष्ण न च राज्यं सुखानि च ।\nकिं नो राज्येन गोविन्द किं भोगैर्जीवितेन वा ॥१-३२॥\nयेषामर्थे काङ्क्षितं नो राज्यं भोगाः सुखानि च ।\nत इमेऽवस्थिता युद्धे प्राणांस्त्यक्त्वा धनानि च ॥१-३३॥\nआचार्याः पितरः पुत्रास्तथैव च पितामहाः ।\nमातुलाः श्वशुराः पौत्राः श्यालाः संबन्धिनस्तथा ॥१-३४॥\nएतान्न हन्तुमिच्छामि घ्नतोऽपि मधुसूदन ।\nअपि त्रैलोक्यराज्यस्य हेतोः किं नु महीकृते ॥१-३५॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अर्जुनविषादयोगः rev 343151) differs from gold after normalisation. Gold ch.1 verse boundaries differ from Wikisource (half-verse offset in vv.21-38, full-verse shift in vv.39-46, duplicates 1_22/1_33/1_38/1_47)"
+ },
+ {
+  "verse_id": "bhagavad-gita_1_34",
+  "gold_original": "आचार्याः पितरः पुत्रास्तथैव च पितामहाः |\nमातुलाः श्वशुराः पौत्राः श्यालाः सम्बन्धिनस्तथा ||१-३४||",
+  "proposed_original": "आचार्याः पितरः पुत्रास्तथैव च पितामहाः ।\nमातुलाः श्वशुराः पौत्राः श्यालाः संबन्धिनस्तथा ॥१-३४॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अर्जुनविषादयोगः rev 343151) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_1_36",
+  "gold_original": "पापमेवाश्रयेदस्मान्हत्वैतानाततायिनः ।\nतस्मान्नार्हा वयं हन्तुं धार्तराष्ट्रान्सबान्धवान् ।\nस्वजनं हि कथं हत्वा सुखिनः स्याम माधव ॥ ३६ ॥",
+  "proposed_original": "निहत्य धार्तराष्ट्रान्नः का प्रीतिः स्याज्जनार्दन ।\nपापमेवाश्रयेदस्मान्हत्वैतानाततायिनः ॥१-३६॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अर्जुनविषादयोगः rev 343151) differs from gold after normalisation. Gold ch.1 verse boundaries differ from Wikisource (half-verse offset in vv.21-38, full-verse shift in vv.39-46, duplicates 1_22/1_33/1_38/1_47)"
+ },
+ {
+  "verse_id": "bhagavad-gita_1_37-38",
+  "gold_original": "यद्यप्येते न पश्यन्ति लोभोपहतचेतसः ।\nकुलक्षयकृतं दोषं मित्रद्रोहे च पातकम् ॥ ३७ ॥\nकथं न ज्ञेयमस्माभिः पापादस्मन्निवर्तितुम् ।\nकुलक्षयकृतं दोषं प्रपश्यद्भ‍िर्जनार्दन ॥ ३८ ॥",
+  "proposed_original": "तस्मान्नार्हा वयं हन्तुं धार्तराष्ट्रान्स्वबान्धवान् ।\nस्वजनं हि कथं हत्वा सुखिनः स्याम माधव ॥१-३७॥\nयद्यप्येते न पश्यन्ति लोभोपहतचेतसः ।\nकुलक्षयकृतं दोषं मित्रद्रोहे च पातकम् ॥१-३८॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अर्जुनविषादयोगः rev 343151) differs from gold after normalisation. Gold ch.1 verse boundaries differ from Wikisource (half-verse offset in vv.21-38, full-verse shift in vv.39-46, duplicates 1_22/1_33/1_38/1_47)"
+ },
+ {
+  "verse_id": "bhagavad-gita_1_39",
+  "gold_original": "कुलक्षये प्रणश्यन्ति कुलधर्माः सनातनाः ।\nधर्मे नष्टे कुलं कृत्स्नमधर्मोऽभिभवत्युत ॥ ३९ ॥",
+  "proposed_original": "कथं न ज्ञेयमस्माभिः पापादस्मान्निवर्तितुम् ।\nकुलक्षयकृतं दोषं प्रपश्यद्भिर्जनार्दन ॥१-३९॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अर्जुनविषादयोगः rev 343151) differs from gold after normalisation. Gold ch.1 verse boundaries differ from Wikisource (half-verse offset in vv.21-38, full-verse shift in vv.39-46, duplicates 1_22/1_33/1_38/1_47)"
+ },
+ {
+  "verse_id": "bhagavad-gita_1_40",
+  "gold_original": "अधर्माभिभवात्कृष्ण प्रदुष्यन्ति कुलस्त्रियः ।\nस्त्रीषु दुष्टासु वार्ष्णेय जायते वर्णसङ्करः ॥ ४० ॥",
+  "proposed_original": "कुलक्षये प्रणश्यन्ति कुलधर्माः सनातनाः ।\nधर्मे नष्टे कुलं कृत्स्नमधर्मोऽभिभवत्युत ॥१-४०॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अर्जुनविषादयोगः rev 343151) differs from gold after normalisation. Gold ch.1 verse boundaries differ from Wikisource (half-verse offset in vv.21-38, full-verse shift in vv.39-46, duplicates 1_22/1_33/1_38/1_47)"
+ },
+ {
+  "verse_id": "bhagavad-gita_1_41",
+  "gold_original": "सङ्करो नरकायैव कुलघ्न‍ानां कुलस्य च ।\nपतन्ति पितरो ह्येषां लुप्तपिण्डोदकक्रियाः ॥ ४१ ॥",
+  "proposed_original": "अधर्माभिभवात्कृष्ण प्रदुष्यन्ति कुलस्त्रियः ।\nस्त्रीषु दुष्टासु वार्ष्णेय जायते वर्णसंकरः ॥१-४१॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अर्जुनविषादयोगः rev 343151) differs from gold after normalisation. Gold ch.1 verse boundaries differ from Wikisource (half-verse offset in vv.21-38, full-verse shift in vv.39-46, duplicates 1_22/1_33/1_38/1_47)"
+ },
+ {
+  "verse_id": "bhagavad-gita_1_42",
+  "gold_original": "दोषैरेतैः कुलघ्न‍ानां वर्णसङ्करकारकैः ।\nउत्साद्यन्ते जातिधर्माः कुलधर्माश्च शाश्वताः ॥ ४२ ॥",
+  "proposed_original": "संकरो नरकायैव कुलघ्नानां कुलस्य च ।\nपतन्ति पितरो ह्येषां लुप्तपिण्डोदकक्रियाः ॥१-४२॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अर्जुनविषादयोगः rev 343151) differs from gold after normalisation. Gold ch.1 verse boundaries differ from Wikisource (half-verse offset in vv.21-38, full-verse shift in vv.39-46, duplicates 1_22/1_33/1_38/1_47)"
+ },
+ {
+  "verse_id": "bhagavad-gita_1_43",
+  "gold_original": "उत्सन्नकुलधर्माणां मनुष्याणां जनार्दन ।\nनरके नियतं वासो भवतीत्यनुश‍ुश्रुम ॥ ४३ ॥",
+  "proposed_original": "दोषैरेतैः कुलघ्नानां वर्णसंकरकारकैः ।\nउत्साद्यन्ते जातिधर्माः कुलधर्माश्च शाश्वताः ॥१-४३॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अर्जुनविषादयोगः rev 343151) differs from gold after normalisation. Gold ch.1 verse boundaries differ from Wikisource (half-verse offset in vv.21-38, full-verse shift in vv.39-46, duplicates 1_22/1_33/1_38/1_47)"
+ },
+ {
+  "verse_id": "bhagavad-gita_1_44",
+  "gold_original": "अहो बत महत्पापं कर्तुं व्यवसिता वयम् ।\nयद्राज्यसुखलोभेन हन्तुं स्वजनमुद्यताः ॥ ४४ ॥",
+  "proposed_original": "उत्सन्नकुलधर्माणां मनुष्याणां जनार्दन ।\nनरकेऽनियतं वासो भवतीत्यनुशुश्रुम ॥१-४४॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अर्जुनविषादयोगः rev 343151) differs from gold after normalisation. Gold ch.1 verse boundaries differ from Wikisource (half-verse offset in vv.21-38, full-verse shift in vv.39-46, duplicates 1_22/1_33/1_38/1_47)"
+ },
+ {
+  "verse_id": "bhagavad-gita_1_45",
+  "gold_original": "यदि मामप्रतीकारमशस्त्रं शस्त्रपाणयः ।\nधार्तराष्ट्रा रणे हन्युस्तन्मे क्षेमतरं भवेत् ॥ ४५ ॥",
+  "proposed_original": "अहो बत महत्पापं कर्तुं व्यवसिता वयम् ।\nयद्राज्यसुखलोभेन हन्तुं स्वजनमुद्यताः ॥१-४५॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अर्जुनविषादयोगः rev 343151) differs from gold after normalisation. Gold ch.1 verse boundaries differ from Wikisource (half-verse offset in vv.21-38, full-verse shift in vv.39-46, duplicates 1_22/1_33/1_38/1_47)"
+ },
+ {
+  "verse_id": "bhagavad-gita_1_46",
+  "gold_original": "सञ्जय उवाच\nएवमुक्त्वार्जुनः संख्ये रथोपस्थ उपाविशत् ।\nविसृज्य सशरं चापं शोकसंविग्न‍मानसः ॥ ४६ ॥",
+  "proposed_original": "यदि मामप्रतीकारमशस्त्रं शस्त्रपाणयः ।\nधार्तराष्ट्रा रणे हन्युस्तन्मे क्षेमतरं भवेत् ॥१-४६॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अर्जुनविषादयोगः rev 343151) differs from gold after normalisation. Gold ch.1 verse boundaries differ from Wikisource (half-verse offset in vv.21-38, full-verse shift in vv.39-46, duplicates 1_22/1_33/1_38/1_47)"
+ },
+ {
+  "verse_id": "bhagavad-gita_1_47",
+  "gold_original": "सञ्जय उवाच |\nएवमुक्त्वार्जुनः सङ्ख्ये रथोपस्थ उपाविशत् |\nविसृज्य सशरं चापं शोकसंविग्नमानसः ||१-४७||",
+  "proposed_original": "सञ्जय उवाच\nएवमुक्त्वार्जुनः संख्ये रथोपस्थ उपाविशत् ।\nविसृज्य सशरं चापं शोकसंविग्नमानसः ॥१-४७॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अर्जुनविषादयोगः rev 343151) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_2_2",
+  "gold_original": "श्री भगवानुवाच\nकुतस्त्वा कश्मलमिदं विषमे समुपस्थितम् ।\nअनार्यजुष्टमस्वर्ग्यकीर्तिकरमर्जुन ॥ २ ॥",
+  "proposed_original": "श्रीभगवानुवाच\nकुतस्त्वा कश्मलमिदं विषमे समुपस्थितम् ।\nअनार्यजुष्टमस्वर्ग्यमकीर्तिकरमर्जुन ॥२- २॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/साङ्ख्ययोगः rev 408369) differs from gold after normalisation. Wording/spelling differs. Diff: W 'म' vs G ''"
+ },
+ {
+  "verse_id": "bhagavad-gita_2_5",
+  "gold_original": "गुरूनहत्वा हि महानुभावान्\nश्रेयो भोक्तुं भैक्ष्यमपीह लोके ।\nहत्वार्थकामांस्तु गुरूनिहैव\nभुज्ज‍ीय भोगान्‍रुधिरप्रदिग्धान् ॥ ५ ॥",
+  "proposed_original": "गुरूनहत्वा हि महानुभावान् श्रेयो भोक्तुं भैक्ष्यमपीह लोके ।\nहत्वार्थकामांस्तु गुरूनिहैव भुञ्जीय भोगान् रुधिरप्रदिग्धान् ॥२- ५॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/साङ्ख्ययोगः rev 408369) differs from gold after normalisation. Wording/spelling differs. Diff: W 'ं' vs G 'ज्'"
+ },
+ {
+  "verse_id": "bhagavad-gita_2_8",
+  "gold_original": "न हि प्रपश्यामि ममापनुद्याद् -\nयच्छोकमुच्छोषणमिन्द्रियाणाम् ।\nअवाप्य भूभावसपत्‍नमृद्धं\nराज्यं सुराणामपि चाधिपत्यम् ॥ ८ ॥",
+  "proposed_original": "न हि प्रपश्यामि ममापनुद्याद् यच्छोकमुच्छोषणमिन्द्रियाणाम् ।\nअवाप्य भूमावसपत्नमृद्धं राज्यं सुराणामपि चाधिपत्यम् ॥२- ८॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/साङ्ख्ययोगः rev 408369) differs from gold after normalisation. Wording/spelling differs. Diff: W 'म' vs G 'भ'"
+ },
+ {
+  "verse_id": "bhagavad-gita_2_9",
+  "gold_original": "सञ्जय उवाच\nएवमुक्त्वा हृषीकेशं गुडाकेशः परन्तपः ।\nन योत्स्य इति गोविन्दामुक्त्वा तूष्णीं बभूव ह ॥ ९ ॥",
+  "proposed_original": "सञ्जय उवाच\nएवमुक्त्वा हृषीकेशं गुडाकेशः परन्तप ।\nन योत्स्य इति गोविन्दमुक्त्वा तूष्णीं बभूव ह ॥२- ९॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/साङ्ख्ययोगः rev 408369) differs from gold after normalisation. Wording/spelling differs. Diff: W '' vs G 'ः'; W '' vs G 'ा'"
+ },
+ {
+  "verse_id": "bhagavad-gita_2_10",
+  "gold_original": "तमुवाच हृषीकेशः प्रहसन्निव भारत ।\nसेनयोरूभयोर्मध्ये विषीदन्तमिदं वचः ॥ १० ॥",
+  "proposed_original": "तमुवाच हृषीकेशः प्रहसन्निव भारत ।\nसेनयोरुभयोर्मध्ये विषीदन्तमिदं वचः ॥२- १०॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/साङ्ख्ययोगः rev 408369) differs from gold after normalisation. Wording/spelling differs. Diff: W 'ु' vs G 'ू'"
+ },
+ {
+  "verse_id": "bhagavad-gita_2_11",
+  "gold_original": "श्री भगवानुवाच\nअशोच्यनन्वशोचस्त्वं प्रज्ञावादांश्च भाषसे ।\nगतासूनगतासूंश्च नानुशोचन्ति पण्डिताः ॥ ११ ॥",
+  "proposed_original": "श्रीभगवानुवाच\nअशोच्यानन्वशोचस्त्वं प्रज्ञावादांश्च भाषसे ।\nगतासूनगतासूंश्च नानुशोचन्ति पण्डिताः ॥२- ११॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/साङ्ख्ययोगः rev 408369) differs from gold after normalisation. Wording/spelling differs. Diff: W 'ा' vs G ''"
+ },
+ {
+  "verse_id": "bhagavad-gita_2_26",
+  "gold_original": "अथ चैनं नित्यजातं नित्यं वा मन्यसे मृतम् ।\nतथापि त्वं महाबाहो नैनं शोचितुमर्हसि ॥ २६ ॥",
+  "proposed_original": "अथ चैनं नित्यजातं नित्यं वा मन्यसे मृतम् ।\nतथापि त्वं महाबाहो नैवं शोचितुमर्हसि ॥२- २६॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/साङ्ख्ययोगः rev 408369) differs from gold after normalisation. Wording/spelling differs. Diff: W 'व' vs G 'न'"
+ },
+ {
+  "verse_id": "bhagavad-gita_2_33",
+  "gold_original": "अथ चेत्त्वमिमं धर्म्यं सङ्ग्रामं न करिष्यसि ।\nततः स्वधर्मं कीर्तिं च हित्वा पापमवाप्स्यसि ॥ ३३ ॥",
+  "proposed_original": "अथ चेत्त्वमिमं धर्म्यं संग्रामं न करिष्यसि ।\nततः स्वधर्मं कीर्तिं च हित्वा पापमवाप्स्यसि ॥२- ३३॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/साङ्ख्ययोगः rev 408369) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_2_36",
+  "gold_original": "अवाच्यवादांश्च बहून्वदिष्यन्ति तवाहिताः ।\nनिन्दन्तस्तव सामर्थ्य ततो दुःखतरं नु किम् ॥ ३६ ॥",
+  "proposed_original": "अवाच्यवादांश्च बहून्वदिष्यन्ति तवाहिताः ।\nनिन्दन्तस्तव सामर्थ्यं ततो दुःखतरं नु किम् ॥२- ३६॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/साङ्ख्ययोगः rev 408369) differs from gold after normalisation. Wording/spelling differs. Diff: W 'ं' vs G ''"
+ },
+ {
+  "verse_id": "bhagavad-gita_2_37",
+  "gold_original": "हतो वा प्राप्स्यसि स्वर्ग जित्वा वा भोक्ष्यसे महीम् ।\nतस्मादुत्तिष्ठ कौन्तेय युद्धाय कृतनिश्चयः ॥ ३७ ॥",
+  "proposed_original": "हतो वा प्राप्स्यसि स्वर्गं जित्वा वा भोक्ष्यसे महीम् ।\nतस्मादुत्तिष्ठ कौन्तेय युद्धाय कृतनिश्चयः ॥२- ३७॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/साङ्ख्ययोगः rev 408369) differs from gold after normalisation. Wording/spelling differs. Diff: W 'ं' vs G ''"
+ },
+ {
+  "verse_id": "bhagavad-gita_2_41",
+  "gold_original": "व्यवसायात्मिका बुद्धिरेकेह कुरूनन्दन ।\nबहुशाखा ह्यनन्ताश्च बुद्धयोऽव्यवसायिनाम् ॥ ४१ ॥",
+  "proposed_original": "व्यवसायात्मिका बुद्धिरेकेह कुरुनन्दन ।\nबहुशाखा ह्यनन्ताश्च बुद्धयोऽव्यवसायिनाम् ॥२- ४१॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/साङ्ख्ययोगः rev 408369) differs from gold after normalisation. Wording/spelling differs. Diff: W 'ु' vs G 'ू'"
+ },
+ {
+  "verse_id": "bhagavad-gita_2_46",
+  "gold_original": "यावानर्थ उदपाने सर्वतः सम्प्लुतोदके ।\nतावान्सर्वेषु वेदेषु ब्राह्मणस्य विजानतः ॥ ४६ ॥",
+  "proposed_original": "यावानर्थ उदपाने सर्वतः संप्लुतोदके ।\nतावान्सर्वेषु वेदेषु ब्राह्मणस्य विजानतः ॥२- ४६॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/साङ्ख्ययोगः rev 408369) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_2_48",
+  "gold_original": "योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय ।\nसिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते ॥ ४८ ॥",
+  "proposed_original": "योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनंजय ।\nसिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते ॥२- ४८॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/साङ्ख्ययोगः rev 408369) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_2_49",
+  "gold_original": "दूरेण ह्यवरं कर्म बुद्धियोगाद्धनञ्जय ।\nबुद्धौ शरणमन्विच्छ कृपणाः फलहेतवः ॥ ४९ ॥",
+  "proposed_original": "दूरेण ह्यवरं कर्म बुद्धियोगाद्धनंजय ।\nबुद्धौ शरणमन्विच्छ कृपणाः फलहेतवः ॥२- ४९॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/साङ्ख्ययोगः rev 408369) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_2_56",
+  "gold_original": "दुःखेष्वनुद्विग्न‍मनाः सुखेषु विगतस्पृहः ।\nवीतरागभयक्रोधः स्थिधीर्मुनिरुच्यते ॥ ५६ ॥",
+  "proposed_original": "दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः ।\nवीतरागभयक्रोधः स्थितधीर्मुनिरुच्यते ॥२- ५६॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/साङ्ख्ययोगः rev 408369) differs from gold after normalisation. Wording/spelling differs. Diff: W 'त' vs G ''"
+ },
+ {
+  "verse_id": "bhagavad-gita_2_62",
+  "gold_original": "ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते ।\nसङ्गात्सञ्जायते कामः कामात्क्रोधोऽभिजायते ॥ ६२ ॥",
+  "proposed_original": "ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते ।\nसङ्गात्संजायते कामः कामात्क्रोधोऽभिजायते ॥२- ६२॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/साङ्ख्ययोगः rev 408369) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_2_63",
+  "gold_original": "क्रोधाद्भ‍वति सम्मोहः सम्मोहात्स्मृतिविभ्रमः ।\nस्मृतिभ्रंशाद्बुद्धिनाशो बुद्धिनाशात्प्रणश्यति ॥ ६३ ॥",
+  "proposed_original": "क्रोधाद्भवति संमोहः संमोहात्स्मृतिविभ्रमः ।\nस्मृतिभ्रंशाद्बुद्धिनाशो बुद्धिनाशात्प्रणश्यति ॥२- ६३॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/साङ्ख्ययोगः rev 408369) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_2_64",
+  "gold_original": "रागद्वेषविमुक्तैस्तु विषयनिन्द्रियैश्चरन् ।\nआत्मवश्यैर्विधेयात्मा प्रसादमधिगच्छति ॥ ६४ ॥",
+  "proposed_original": "रागद्वेषवियुक्तैस्तु विषयानिन्द्रियैश्चरन् ।\nआत्मवश्यैर्विधेयात्मा प्रसादमधिगच्छति ॥२- ६४॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/साङ्ख्ययोगः rev 408369) differs from gold after normalisation. Wording/spelling differs. Diff: W 'य' vs G 'म'; W 'ा' vs G ''"
+ },
+ {
+  "verse_id": "bhagavad-gita_2_71",
+  "gold_original": "विहाय कामान्यः सर्वान्पुमांश्चरति निःस्पृहः ।\nनिर्ममो निरहङ्कार स शान्तिमधिगच्छति ॥ ७१ ॥",
+  "proposed_original": "विहाय कामान्यः सर्वान् पुमांश्चरति निःस्पृहः ।\nनिर्ममो निरहंकारः स शान्तिमधिगच्छति ॥२- ७१॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/साङ्ख्ययोगः rev 408369) differs from gold after normalisation. Wording/spelling differs. Diff: W 'ः' vs G ''"
+ },
+ {
+  "verse_id": "bhagavad-gita_3_4",
+  "gold_original": "न कर्मणामनारम्भान्नैष्कर्म्य पुरुषोऽश्न‍ुते ।\nन च सन्न्यसनादेव सिद्धिं समधिगच्छति ॥ ४ ॥",
+  "proposed_original": "न कर्मणामनारम्भान्नैष्कर्म्यं पुरुषोऽश्नुते ।\nन च संन्यसनादेव सिद्धिं समधिगच्छति ॥३- ४॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/कर्मयोगः rev 216838) differs from gold after normalisation. Wording/spelling differs. Diff: W 'ं' vs G ''"
+ },
+ {
+  "verse_id": "bhagavad-gita_3_11",
+  "gold_original": "देवान्भावयतातेन ते देवा भावयन्तु वः ।\nपरस्परं भावयन्तः श्रेयः परमवाप्स्यथ ॥ ११ ॥",
+  "proposed_original": "देवान्भावयतानेन ते देवा भावयन्तु वः ।\nपरस्परं भावयन्तः श्रेयः परमवाप्स्यथ ॥३- ११॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/कर्मयोगः rev 216838) differs from gold after normalisation. Wording/spelling differs. Diff: W 'न' vs G 'त'"
+ },
+ {
+  "verse_id": "bhagavad-gita_3_13",
+  "gold_original": "यज्ञशिष्टाशिनः सन्तो मुच्यन्ते सर्वकिल्बिषै ।\nभुञ्जते ते त्वघं पापा ये पचन्त्यात्मकारणात् ॥ १३ ॥",
+  "proposed_original": "यज्ञशिष्टाशिनः सन्तो मुच्यन्ते सर्वकिल्बिषैः ।\nभुञ्जते ते त्वघं पापा ये पचन्त्यात्मकारणात् ॥३- १३॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/कर्मयोगः rev 216838) differs from gold after normalisation. Wording/spelling differs. Diff: W 'ः' vs G ''"
+ },
+ {
+  "verse_id": "bhagavad-gita_3_19",
+  "gold_original": "तस्मादसक्तः सततं कार्यं कर्म समाचर ।\nअसक्तो ह्याचरन्कर्म परमाप्‍नोति पूरूषः ॥ १९ ॥",
+  "proposed_original": "तस्मादसक्तः सततं कार्यं कर्म समाचर ।\nअसक्तो ह्याचरन्कर्म परमाप्नोति पूरुषः ॥३- १९॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/कर्मयोगः rev 216838) differs from gold after normalisation. Wording/spelling differs. Diff: W 'ु' vs G 'ू'"
+ },
+ {
+  "verse_id": "bhagavad-gita_3_20",
+  "gold_original": "कर्मणैव हि संसिद्धिमास्थिता जनकादयः ।\nलोकसङ्ग्रहमेवापि सम्पश्यन्कर्तुमर्हसि ॥ २० ॥",
+  "proposed_original": "कर्मणैव हि संसिद्धिमास्थिता जनकादयः ।\nलोकसंग्रहमेवापि संपश्यन्कर्तुमर्हसि ॥३- २०॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/कर्मयोगः rev 216838) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_3_22",
+  "gold_original": "न मे पार्थास्ति कर्तव्यं त्रिषु लोकेषु किञ्चन ।\nनानवाप्त‍मवाप्त‍व्यं वर्त एव च कर्मणि ॥ २२ ॥",
+  "proposed_original": "न मे पार्थास्ति कर्तव्यं त्रिषु लोकेषु किंचन ।\nनानवाप्तमवाप्तव्यं वर्त एव च कर्मणि ॥३- २२॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/कर्मयोगः rev 216838) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_3_24",
+  "gold_original": "उत्सीदेयुरिमे लोका न कुर्यां कर्म चेदहम् ।\nसङ्करस्य च कर्ता स्यामुपहन्यामिमाः प्रजाः ॥ २४ ॥",
+  "proposed_original": "उत्सीदेयुरिमे लोका न कुर्यां कर्म चेदहम् ।\nसंकरस्य च कर्ता स्यामुपहन्यामिमाः प्रजाः ॥३- २४॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/कर्मयोगः rev 216838) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_3_25",
+  "gold_original": "सक्ताः कर्मण्यविद्वांसो यथा कुर्वन्ति भारत ।\nकुर्याद्विद्वांस्तथासक्तश्चिकीर्षुर्लोकसङ्‍‍ग्रहम् ॥ २५ ॥",
+  "proposed_original": "सक्ताः कर्मण्यविद्वांसो यथा कुर्वन्ति भारत ।\nकुर्याद्विद्वांस्तथासक्तश्चिकीर्षुर्लोकसंग्रहम् ॥३- २५॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/कर्मयोगः rev 216838) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_3_27",
+  "gold_original": "प्रकृतेः क्रियमाणानि गुणैः कर्माणि सर्वशः ।\nअहङ्कारविमूढात्मा कर्ताहमिति मन्यते ॥ २७ ॥",
+  "proposed_original": "प्रकृतेः क्रियमाणानि गुणैः कर्माणि सर्वशः ।\nअहंकारविमूढात्मा कर्ताहमिति मन्यते ॥३- २७॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/कर्मयोगः rev 216838) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_3_29",
+  "gold_original": "प्रकृतेर्गुणसम्मूढाः सज्ज‍न्ते गुणकर्मसु ।\nतानकृत्स्नविदो मन्दान्कृत्स्नविन्न विचालयेत् ॥ २९ ॥",
+  "proposed_original": "प्रकृतेर्गुणसंमूढाः सज्जन्ते गुणकर्मसु ।\nतानकृत्स्नविदो मन्दान्कृत्स्नविन्न विचालयेत् ॥३- २९॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/कर्मयोगः rev 216838) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_3_30",
+  "gold_original": "मयि सर्वाणि कर्माणि सन्न्यस्याध्यात्मचेतसा ।\nनिराशीर्निर्ममो भूत्वा युध्यस्व विगतज्वरः ॥ ३० ॥",
+  "proposed_original": "मयि सर्वाणि कर्माणि संन्यस्याध्यात्मचेतसा ।\nनिराशीर्निर्ममो भूत्वा युध्यस्व विगतज्वरः ॥३- ३०॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/कर्मयोगः rev 216838) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_3_38",
+  "gold_original": "धूमेनाव्रियते वह्निर्यथादर्शो मलेन च ।\nयथोल्बेनावृतो गर्भस्तथा तेनेदमावृत्तम् ॥ ३८ ॥",
+  "proposed_original": "धूमेनाव्रियते वह्निर्यथादर्शो मलेन च ।\nयथोल्बेनावृतो गर्भस्तथा तेनेदमावृतम् ॥३- ३८॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/कर्मयोगः rev 216838) differs from gold after normalisation. Wording/spelling differs. Diff: W '' vs G '्त'"
+ },
+ {
+  "verse_id": "bhagavad-gita_4_2",
+  "gold_original": "एवं परम्पराप्राप्तमिमं राजर्षयो विदुः ।\nस कालेनेह महता योगे नष्टः परन्तप ॥ २ ॥",
+  "proposed_original": "एवं परम्पराप्राप्तमिमं राजर्षयो विदुः ।\nस कालेनेह महता योगो नष्टः परन्तप ॥४-२॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/ज्ञानकर्मसंन्यासयोगः rev 335464) differs from gold after normalisation. Wording/spelling differs. Diff: W 'ो' vs G 'े'"
+ },
+ {
+  "verse_id": "bhagavad-gita_4_6",
+  "gold_original": "अजोऽपि सन्नव्ययात्मा भूतानामीश्वरोऽपि सन् ।\nप्रकृतिं स्वामधिष्ठाय सम्भवाम्यात्ममायया ॥ ६ ॥",
+  "proposed_original": "अजोऽपि सन्नव्ययात्मा भूतानामीश्वरोऽपि सन् ।\nप्रकृतिं स्वामधिष्ठाय संभवाम्यात्ममायया ॥४-६॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/ज्ञानकर्मसंन्यासयोगः rev 335464) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_4_8",
+  "gold_original": "परित्राणाय साधुनां विनाशाय च दुष्कृताम् ।\nधर्मसंस्थानार्थाय सम्भवामि युगे युगे ॥ ८ ॥",
+  "proposed_original": "परित्राणाय साधूनां विनाशाय च दुष्कृताम् ।\nधर्मसंस्थापनार्थाय सम्भवामि युगे युगे ॥४-८॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/ज्ञानकर्मसंन्यासयोगः rev 335464) differs from gold after normalisation. Wording/spelling differs. Diff: W 'ू' vs G 'ु'; W 'प' vs G ''"
+ },
+ {
+  "verse_id": "bhagavad-gita_4_12",
+  "gold_original": "काङ्क्षन्तः कर्मणां सिद्धिं यजन्त इह देवता ।\nक्षिप्रं हि मानुषे लोके सिद्धिर्भवति कर्मजा ॥ १२ ॥",
+  "proposed_original": "काङ्क्षन्तः कर्मणां सिद्धिं यजन्त इह देवताः ।\nक्षिप्रं हि मानुषे लोके सिद्धिर्भवति कर्मजा ॥४-१२॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/ज्ञानकर्मसंन्यासयोगः rev 335464) differs from gold after normalisation. Wording/spelling differs. Diff: W 'ः' vs G ''"
+ },
+ {
+  "verse_id": "bhagavad-gita_4_20",
+  "gold_original": "त्यक्त्वा कर्मफलासङ्गं नित्यतृप्तो निराश्रयः ।\nकर्मण्यभिप्रवृत्तोऽपि नैव किञ्चित्करोति सः ॥ २० ॥",
+  "proposed_original": "त्यक्त्वा कर्मफलासङ्गं नित्यतृप्तो निराश्रयः ।\nकर्मण्यभिप्रवृत्तोऽपि नैव किंचित्करोति सः ॥४-२०॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/ज्ञानकर्मसंन्यासयोगः rev 335464) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_4_29",
+  "gold_original": "अपाने जुह्वति प्राणं प्राणेऽपानं तथापरे ।\nप्राणापानगती रुद्ध्वा प्राणायामपरायणाः ।\nअपरे नियताहाराः प्राणान्प्राणेषु जुह्वति ॥ २९ ॥",
+  "proposed_original": "अपाने जुह्वति प्राणं प्राणेऽपानं तथापरे ।\nप्राणापानगती रुद्ध्वा प्राणायामपरायणाः ॥४-२९॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/ज्ञानकर्मसंन्यासयोगः rev 335464) differs from gold after normalisation. Wording/spelling differs. Diff: W '' vs G 'अपरेनियताहाराःप्राणांप्रा'"
+ },
+ {
+  "verse_id": "bhagavad-gita_4_30",
+  "gold_original": "सर्वेऽप्येते यज्ञविदो यज्ञक्षपितकल्मषाः ।\nयज्ञशिष्टामृतभुजो यान्ति ब्रह्म सनातनम् ॥ ३० ॥",
+  "proposed_original": "अपरे नियताहाराः प्राणान्प्राणेषु जुह्वति ।\nसर्वेऽप्येते यज्ञविदो यज्ञक्षपितकल्मषाः ॥४-३०॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/ज्ञानकर्मसंन्यासयोगः rev 335464) differs from gold after normalisation. Wording/spelling differs. Diff: W 'अपरेनियताहाराःप्राणांप्रा' vs G ''; W '' vs G 'यज्ञशिष्टामृतभुजोयांतिब्र'"
+ },
+ {
+  "verse_id": "bhagavad-gita_4_31",
+  "gold_original": "नायं लोकोऽस्त्ययज्ञस्य कुतोऽन्यः कुरुसत्तम ॥ ३१ ॥",
+  "proposed_original": "यज्ञशिष्टामृतभुजो यान्ति ब्रह्म सनातनम् ।\nनायं लोकोऽस्त्ययज्ञस्य कुतोऽन्यः कुरुसत्तम ॥४-३१॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/ज्ञानकर्मसंन्यासयोगः rev 335464) differs from gold after normalisation. Wording/spelling differs. Diff: W 'यज्ञशिष्टामृतभुजोयांतिब्र' vs G ''"
+ },
+ {
+  "verse_id": "bhagavad-gita_4_35",
+  "gold_original": "यज्ज्ञात्वा न पुनर्मोहमेवं यास्यसि पाण्डव ।\nयेन भूतान्यशेषाणि द्रक्ष्यस्यात्मन्यथो मयि ॥ ३५ ॥",
+  "proposed_original": "यज्ज्ञात्वा न पुनर्मोहमेवं यास्यसि पाण्डव ।\nयेन भूतान्यशेषेण द्रक्ष्यस्यात्मन्यथो मयि ॥४-३५॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/ज्ञानकर्मसंन्यासयोगः rev 335464) differs from gold after normalisation. Wording/spelling differs. Diff: W 'े' vs G 'ा'; W '' vs G 'ि'"
+ },
+ {
+  "verse_id": "bhagavad-gita_4_41",
+  "gold_original": "योगसन्न्यस्तकर्माणं ज्ञानसञ्छिन्नसंशयम् ।\nआत्मवन्तं न कर्माणि निबध्न‍‍न्ति धनञ्जय ॥ ४१ ॥",
+  "proposed_original": "योगसंन्यस्तकर्माणं ज्ञानसंछिन्नसंशयम् ।\nआत्मवन्तं न कर्माणि निबध्नन्ति धनंजय ॥४-४१॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/ज्ञानकर्मसंन्यासयोगः rev 335464) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_5_1",
+  "gold_original": "अर्जुन उवाच\nसन्न्यासं कर्मणां कृष्ण पुनर्योगं च शंससि ।\nयच्छ्रेय एतयोरेकं तन्मे ब्रूहि सुनिश्चितम् ॥ १ ॥",
+  "proposed_original": "अर्जुन उवाच\nसंन्यासं कर्मणां कृष्ण पुनर्योगं च शंससि ।\nयच्छ्रेय एतयोरेकं तन्मे ब्रूहि सुनिश्चितम् ॥५- १॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/कर्मसंन्यासयोगः rev 413698) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_5_2",
+  "gold_original": "श्रीभगवानुवाच\nसन्न्यास: कर्मयोगश्च नि:श्रेयसकरावुभौ ।\nतयोस्तु कर्मसन्न्यासात्कर्मयोगो विशिष्यते ॥ २ ॥",
+  "proposed_original": "संन्यासः कर्मयोगश्च निःश्रेयसकरावुभौ ।\nतयोस्तु कर्मसंन्यासात्कर्मयोगो विशिष्यते ॥५- २॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/कर्मसंन्यासयोगः rev 413698) differs from gold after normalisation. Speaker line (... उवाच) present in only one of gold and Wikisource; verse words equal. Diff: "
+ },
+ {
+  "verse_id": "bhagavad-gita_5_3",
+  "gold_original": "ज्ञेय: स नित्यसन्न्यासी यो न द्वेष्टि न काङ्‍क्षति ।\nनिर्द्वन्द्वो हि महाबाहो सुखं बन्धात्प्रमुच्यते ॥ ३ ॥",
+  "proposed_original": "ज्ञेयः स नित्यसंन्यासी यो न द्वेष्टि न काङ्क्षति ।\nनिर्द्वन्द्वो हि महाबाहो सुखं बन्धात्प्रमुच्यते ॥५- ३॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/कर्मसंन्यासयोगः rev 413698) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_5_5",
+  "gold_original": "यत्सां‍ख्यै: प्राप्यते स्थानं तद्योगैरपि गम्यते ।\nएकं सां‍ख्यं च योगं च य: पश्यति स पश्यति ॥ ५ ॥",
+  "proposed_original": "यत्सांख्यैः प्राप्यते स्थानं तद्योगैरपि गम्यते ।\nएकं सांख्यं च योगं च यः पश्यति स: पश्यति ॥५- ५॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/कर्मसंन्यासयोगः rev 413698) differs from gold after normalisation. Wording/spelling differs. Diff: W 'ः' vs G ''"
+ },
+ {
+  "verse_id": "bhagavad-gita_5_6",
+  "gold_original": "सन्न्यासस्तु महाबाहो दु:खमाप्‍तुमयोगत: ।\nयोगयुक्तो मुनिर्ब्रह्म न चिरेणाधिगच्छति ॥ ६ ॥",
+  "proposed_original": "संन्यासस्तु महाबाहो दुःखमाप्तुमयोगतः ।\nयोगयुक्तो मुनिर्ब्रह्म नचिरेणाधिगच्छति ॥५- ६॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/कर्मसंन्यासयोगः rev 413698) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_5_8-9",
+  "gold_original": "नैव किञ्चित्करोमीति युक्तो मन्येत तत्त्ववित् ।\nपश्यञ्श‍ृण्वन्स्पृशञ्जिघ्रन्नश्न‍न्गच्छन्स्वपन्श्वसन् ॥ ८ ॥\nप्रलपन्विसृजन्गृह्णन्नुन्मिषन्निमिषन्नपि ।\nइन्द्रियाणीन्द्रियार्थेषु वर्तन्त इति धारयन् ॥ ९ ॥",
+  "proposed_original": "नैव किंचित्करोमीति युक्तो मन्येत तत्त्ववित् ।\nपश्यञ्श्रृण्वन्स्पृशञ्जिघ्रन्नश्नन्‌गच्छन्स्वपञ्श्वसन् ॥५- ८॥\nप्रलपन्विसृजन्गृह्णन्नुन्मिषन्निमिषन्नपि ।\nइन्द्रियाणीन्द्रियार्थेषु वर्तन्त इति धारयन् ॥५- ९॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/कर्मसंन्यासयोगः rev 413698) differs from gold after normalisation. Wording/spelling differs. Diff: W '्र' vs G ''"
+ },
+ {
+  "verse_id": "bhagavad-gita_5_13",
+  "gold_original": "सर्वकर्माणि मनसा सन्न्यस्यास्ते सुखं वशी ।\nनवद्वारे पुरे देही नैव कुर्वन्न कारयन् ॥ १३ ॥",
+  "proposed_original": "सर्वकर्माणि मनसा संन्यस्यास्ते सुखं वशी ।\nनवद्वारे पुरे देही नैव कुर्वन्न कारयन् ॥५- १३॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/कर्मसंन्यासयोगः rev 413698) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_5_18",
+  "gold_original": "विद्याविनयसम्पन्ने ब्राह्मणे गवि हस्तिनि ।\nश‍ुनि चैव श्वपाके च पण्डिता: समदर्शिन: ॥ १८ ॥",
+  "proposed_original": "विद्याविनयसंपन्ने ब्राह्मणे गवि हस्तिनि ।\nशुनि चैव श्वपाके च पण्डिताः समदर्शिनः ॥५- १८॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/कर्मसंन्यासयोगः rev 413698) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_5_20",
+  "gold_original": "न प्रहृष्येत्प्रियं प्राप्य नोद्विजेत्प्राप्य चाप्रियम् ।\nस्थिरबुद्धिरसम्मूढो ब्रह्मविद्‍ब्रह्मणि स्थित: ॥ २० ॥",
+  "proposed_original": "न प्रहृष्येत्प्रियं प्राप्य नोद्विजेत्प्राप्य चाप्रियम् ।\nस्थिरबुद्धिरसंमूढो ब्रह्मविद्ब्रह्मणि स्थितः ॥५- २०॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/कर्मसंन्यासयोगः rev 413698) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_5_26",
+  "gold_original": "कामक्रोधविमुक्तानां यतीनां यतचेतसाम् ।\nअभितो ब्रह्मनिर्वाणं वर्तते विदितात्मनाम् ॥ २६ ॥",
+  "proposed_original": "कामक्रोधवियुक्तानां यतीनां यतचेतसाम् ।\nअभितो ब्रह्मनिर्वाणं वर्तते विदितात्मनाम् ॥५- २६॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/कर्मसंन्यासयोगः rev 413698) differs from gold after normalisation. Wording/spelling differs. Diff: W 'य' vs G 'म'"
+ },
+ {
+  "verse_id": "bhagavad-gita_6_1",
+  "gold_original": "श्रीभगवानुवाच\nअनाश्रित: कर्मफलं कार्यं कर्म करोति य: ।\nस सन्न्यासी च योगी च न निरग्न‍िर्न चाक्रिय: ॥ १ ॥",
+  "proposed_original": "श्रीभगवानुवाच\nअनाश्रितः कर्मफलं कार्यं कर्म करोति यः ।\nस संन्यासी च योगी च न निरग्निर्न चाक्रियः ॥६- १॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/आत्मसंयमयोगः rev 216842) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_6_2",
+  "gold_original": "यं सन्न्यासमिति प्राहुर्योगं तं विद्धि पाण्डव ।\nन ह्यसन्न्यस्तसङ्कल्पो योगी भवति कश्चन ॥ २ ॥",
+  "proposed_original": "यं संन्यासमिति प्राहुर्योगं तं विद्धि पाण्डव ।\nन ह्यसंन्यस्तसंकल्पो योगी भवति कश्चन ॥६- २॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/आत्मसंयमयोगः rev 216842) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_6_4",
+  "gold_original": "यदा हि नेन्द्रियार्थेषु न कर्मस्वनुषज्ज‍ते ।\nसर्वसङ्कल्पसन्न्यासी योगारूढस्तदोच्यते ॥ ४ ॥",
+  "proposed_original": "यदा हि नेन्द्रियार्थेषु न कर्मस्वनुषज्जते ।\nसर्वसंकल्पसंन्यासी योगारूढस्तदोच्यते ॥६- ४॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/आत्मसंयमयोगः rev 216842) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_6_8",
+  "gold_original": "ज्ञानविज्ञानतृप्‍तात्मा कूटस्थो विजितेन्द्रिय: ।\nयुक्त इत्युच्यते योगी समलोष्ट्राश्मकाञ्चन: ॥ ८ ॥",
+  "proposed_original": "ज्ञानविज्ञानतृप्तात्मा कूटस्थो विजितेन्द्रियः ।\nयुक्त इत्युच्यते योगी समलोष्टाश्मकाञ्चनः ॥६- ८॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/आत्मसंयमयोगः rev 216842) differs from gold after normalisation. Wording/spelling differs. Diff: W '' vs G '्र'"
+ },
+ {
+  "verse_id": "bhagavad-gita_6_11-12",
+  "gold_original": "श‍ुचौ देशे प्रतिष्ठाप्य स्थिरमासनमात्मन: ।\nनात्युच्छ्रितं नातिनीचं चैलाजिनकुशोत्तरम् ॥ ११ ॥\nतत्रैकाग्रं मन: कृत्वा यतचित्तेन्द्रियक्रिय ।\nउपविश्यासने युञ्‍ज्याद्योगमात्मविश‍ुद्धये ॥ १२ ॥",
+  "proposed_original": "शुचौ देशे प्रतिष्ठाप्य स्थिरमासनमात्मनः ।\nनात्युच्छ्रितं नातिनीचं चैलाजिनकुशोत्तरम् ॥६- ११॥\nतत्रैकाग्रं मनः कृत्वा यतचित्तेन्द्रियक्रियः ।\nउपविश्यासने युञ्ज्याद्योगमात्मविशुद्धये ॥६- १२॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/आत्मसंयमयोगः rev 216842) differs from gold after normalisation. Wording/spelling differs. Diff: W 'ः' vs G ''"
+ },
+ {
+  "verse_id": "bhagavad-gita_6_18",
+  "gold_original": "यदा विनियतं चित्तमात्मन्येवावतिष्ठते ।\nनिस्पृह: सर्वकामेभ्यो युक्त इत्युच्यते तदा ॥ १८ ॥",
+  "proposed_original": "यदा विनियतं चित्तमात्मन्येवावतिष्ठते ।\nनिःस्पृहः सर्वकामेभ्यो युक्त इत्युच्यते तदा ॥६- १८॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/आत्मसंयमयोगः rev 216842) differs from gold after normalisation. Wording/spelling differs. Diff: W 'ः' vs G ''"
+ },
+ {
+  "verse_id": "bhagavad-gita_6_20-23",
+  "gold_original": "यत्रोपरमते चित्तं निरुद्धं योगसेवया ।\nयत्र चैवात्मनात्मानं पश्यन्नात्मनि तुष्यति ॥ २० ॥\nसुखमात्यन्तिकं यत्तद्‍बुद्धिग्राह्यमतीन्द्रियम् ।\nवेत्ति यत्र न चैवायं स्थितश्चलति तत्त्वत: ॥ २१ ॥\nयं लब्ध्वा चापरं लाभं मन्यते नाधिकं तत: ।\nयस्मिन्स्थितो न दु:खेन गुरुणापि विचाल्यते ॥ २२ ॥\nतं विद्याद्दु:खसंयोगवियोगं योगसंज्ञितम् ॥ २३ ॥",
+  "proposed_original": "यत्रोपरमते चित्तं निरुद्धं योगसेवया ।\nयत्र चैवात्मनात्मानं पश्यन्नात्मनि तुष्यति ॥६- २०॥\nसुखमात्यन्तिकं यत्तद् बुद्धिग्राह्यमतीन्द्रियम् ।\nवेत्ति यत्र न चैवायं स्थितश्चलति तत्त्वतः ॥६- २१॥\nयं लब्ध्वा चापरं लाभं मन्यते नाधिकं ततः ।\nयस्मिन्स्थितो न दुःखेन गुरुणापि विचाल्यते ॥६- २२॥\nतं विद्याद्‌दुःखसंयोगवियोगं योगसंज्ञितम् ।\nस निश्चयेन योक्तव्यो योगोऽनिर्विण्णचेतसा ॥६- २३॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/आत्मसंयमयोगः rev 216842) differs from gold after normalisation. Wording/spelling differs. Diff: W 'सनिश्चयेनयोक्तव्योयोगोनिर' vs G ''"
+ },
+ {
+  "verse_id": "bhagavad-gita_6_24",
+  "gold_original": "स निश्चयेन योक्तव्यो योगोऽनिर्विण्णचेतसा ।\nसङ्कल्पप्रभवान्कामांस्त्यक्त्वा सर्वानशेषत: ।\nमनसैवेन्द्रियग्रामं विनियम्य समन्तत: ॥ २४ ॥",
+  "proposed_original": "संकल्पप्रभवान्कामांस्त्यक्त्वा सर्वानशेषतः ।\nमनसैवेन्द्रियग्रामं विनियम्य समन्ततः ॥६- २४॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/आत्मसंयमयोगः rev 216842) differs from gold after normalisation. Wording/spelling differs. Diff: W '' vs G 'सनिश्चयेनयोक्तव्योयोगोनिर'"
+ },
+ {
+  "verse_id": "bhagavad-gita_6_25",
+  "gold_original": "शनै: शनैरुपरमेद्‍बुद्ध्या धृतिगृहीतया ।\nआत्मसंस्थं मन: कृत्वा न किञ्चिदपि चिन्तयेत् ॥ २५ ॥",
+  "proposed_original": "शनैः शनैरुपरमेद्‌बुद्ध्या धृतिगृहीतया ।\nआत्मसंस्थं मनः कृत्वा न किंचिदपि चिन्तयेत् ॥६- २५॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/आत्मसंयमयोगः rev 216842) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_6_26",
+  "gold_original": "यतो यतो निश्चलति मनश्चञ्चलमस्थिरम् ।\nततस्ततो नियम्यैतदात्मन्येव वशं नयेत् ॥ २६ ॥",
+  "proposed_original": "यतो यतो निश्चरति मनश्चञ्चलमस्थिरम् ।\nततस्ततो नियम्यैतदात्मन्येव वशं नयेत् ॥६- २६॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/आत्मसंयमयोगः rev 216842) differs from gold after normalisation. Wording/spelling differs. Diff: W 'र' vs G 'ल'"
+ },
+ {
+  "verse_id": "bhagavad-gita_7_4",
+  "gold_original": "भूमिरापोऽनलो वायु: खं मनो बुद्धिरेव च ।\nअहङ्कार इतीयं मे भिन्ना प्रकृतिरष्टधा ॥ ४ ॥",
+  "proposed_original": "भूमिरापोऽनलो वायुः खं मनो बुद्धिरेव च ।\nअहंकार इतीयं मे भिन्ना प्रकृतिरष्टधा ॥७- ४॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/ज्ञानविज्ञानयोगः rev 416795) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_7_7",
+  "gold_original": "मत्त: परतरं नान्यत्किञ्चिदस्ति धनञ्जय ।\nमयि सर्वमिदं प्रोतं सूत्रे मणिगणा इव ॥ ७ ॥",
+  "proposed_original": "मत्तः परतरं नान्यत्किंचिदस्ति धनंजय ।\nमयि सर्वमिदं प्रोतं सूत्रे मणिगणा इव ॥७- ७॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/ज्ञानविज्ञानयोगः rev 416795) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_7_27",
+  "gold_original": "इच्छाद्वेषसमुत्थेन द्वन्द्वमोहेन भारत ।\nसर्वभूतानि सम्मोहं सर्गे यान्ति परन्तप ॥ २७ ॥",
+  "proposed_original": "इच्छाद्वेषसमुत्थेन द्वन्द्वमोहेन भारत ।\nसर्वभूतानि संमोहं सर्गे यान्ति परन्तप ॥७- २७॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/ज्ञानविज्ञानयोगः rev 416795) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_8_7",
+  "gold_original": "तस्मात्सर्वेषु कालेषु मामनुस्मर युध्य च ।\nमय्यर्पितमनोबुद्धिर्मामेवैष्यस्यसंशय: ॥ ७ ॥",
+  "proposed_original": "तस्मात्सर्वेषु कालेषु मामनुस्मर युध्य च ।\nमय्यर्पितमनोबुद्धिर्मामेवैष्यस्यसंशयम् ॥८- ७॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अक्षरब्रह्मयोगः rev 417779) differs from gold after normalisation. Wording/spelling differs. Diff: W 'ं' vs G 'ः'"
+ },
+ {
+  "verse_id": "bhagavad-gita_8_11",
+  "gold_original": "यदक्षरं वेदविदो वदन्ति\nविशन्ति यद्यतयो वीतरागा: ।\nयदिच्छन्तो ब्रह्मचर्यं चरन्ति\nतत्ते पदं सङ्ग्रहेण प्रवक्ष्ये ॥ ११ ॥",
+  "proposed_original": "यदक्षरं वेदविदो वदन्ति\nविशन्ति यद्यतयो वीतरागाः ।\nयदिच्छन्तो ब्रह्मचर्यं चरन्ति\nतत्ते पदं संग्रहेण प्रवक्ष्ये ॥८- ११॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अक्षरब्रह्मयोगः rev 417779) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_8_12",
+  "gold_original": "सर्वद्वाराणि संयम्य मनो हृदि निरुध्य च ।\nमूध्‍न्‍‍र्याधायात्मन: प्राणमास्थितो योगधारणाम् ॥ १२ ॥",
+  "proposed_original": "सर्वद्वाराणि संयम्य मनो हृदि निरुध्य च ।\nमूर्ध्न्याधायात्मनः प्राणमास्थितो योगधारणाम् ॥८- १२॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अक्षरब्रह्मयोगः rev 417779) differs from gold after normalisation. Wording/spelling differs. Diff: W 'र्' vs G ''; W '' vs G 'र्'"
+ },
+ {
+  "verse_id": "bhagavad-gita_8_13",
+  "gold_original": "ॐ इत्येकाक्षरं ब्रह्म व्याहरन्मामनुस्मरन् ।\nय: प्रयाति त्यजन्देहं स याति परमां गतिम् ॥ १३ ॥",
+  "proposed_original": "ओमित्येकाक्षरं ब्रह्म व्याहरन्मामनुस्मरन् ।\nयः प्रयाति त्यजन्देहं स याति परमां गतिम् ॥८- १३॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/अक्षरब्रह्मयोगः rev 417779) differs from gold after normalisation. Wording/spelling differs. Diff: W 'ओमि' vs G 'ॐइ'"
+ },
+ {
+  "verse_id": "bhagavad-gita_9_9",
+  "gold_original": "न च मां तानि कर्माणि निबध्‍नन्ति धनञ्जय ।\nउदासीनवदासीनमसक्तं तेषु कर्मसु ॥ ९ ॥",
+  "proposed_original": "न च मां तानि कर्माणि निबध्नन्ति धनंजय ।\nउदासीनवदासीनमसक्तं तेषु कर्मसु ॥९- ९॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/राजविद्याराजगुह्ययोगः rev 334069) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_9_17",
+  "gold_original": "पिताहमस्य जगतो माता धाता पितामह: ।\nवेद्यं पवित्रम् ॐकार ऋक् साम यजुरेव च ॥ १७ ॥",
+  "proposed_original": "पिताहमस्य जगतो माता धाता पितामहः ।\nवेद्यं पवित्रमोंकार ऋक्साम यजुरेव च ॥९- १७॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/राजविद्याराजगुह्ययोगः rev 334069) differs from gold after normalisation. Wording/spelling differs. Diff: W 'मो' vs G ''; W '' vs G 'ॐ'"
+ },
+ {
+  "verse_id": "bhagavad-gita_9_28",
+  "gold_original": "श‍ुभाश‍ुभफलैरेवं मोक्ष्यसे कर्मबन्धनै: ।\nसन्न्यासयोगयुक्तात्मा विमुक्तो मामुपैष्यसि ॥ २८ ॥",
+  "proposed_original": "शुभाशुभफलैरेवं मोक्ष्यसे कर्मबन्धनैः ।\nसंन्यासयोगयुक्तात्मा विमुक्तो मामुपैष्यसि ॥९- २८॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/राजविद्याराजगुह्ययोगः rev 334069) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_10_3",
+  "gold_original": "यो मामजमनादिं च वेत्ति लोकमहेश्वरम् ।\nअसम्मूढ: स मर्त्येषु सर्वपापै: प्रमुच्यते ॥ ३ ॥",
+  "proposed_original": "यो मामजमनादिं च वेत्ति लोकमहेश्वरम् ।\nअसंमूढः स मर्त्येषु सर्वपापैः प्रमुच्यते ॥१०- ३॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/विभूतियोगः rev 333448) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_10_4-5",
+  "gold_original": "बुद्धिर्ज्ञानमसम्मोह: क्षमा सत्यं दम: शम: ।\nसुखं दु:खं भवोऽभावो भयं चाभयमेव च ॥ ४ ॥\nअहिंसा समता तुष्टिस्तपो दानं यशोऽयश: ।\nभवन्ति भावा भूतानां मत्त एव पृथग्विधा: ॥ ५ ॥",
+  "proposed_original": "बुद्धिर्ज्ञानमसंमोहः क्षमा सत्यं दमः शमः ।\nसुखं दुःखं भवोऽभावो भयं चाभयमेव च ॥१०- ४॥\nअहिंसा समता तुष्टिस्तपो दानं यशोऽयशः ।\nभवन्ति भावा भूतानां मत्त एव पृथग्विधाः ॥१०- ५॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/विभूतियोगः rev 333448) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_10_7",
+  "gold_original": "एतां विभूतिं योगं च मम यो वेत्ति तत्त्वत: ।\nसोऽविकल्पेन योगेन युज्यते नात्र संशय: ॥ ७ ॥",
+  "proposed_original": "एतां विभूतिं योगं च मम यो वेत्ति तत्त्वतः ।\nसोऽविकम्पेन योगेन युज्यते नात्र संशयः ॥१०- ७॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/विभूतियोगः rev 333448) differs from gold after normalisation. Wording/spelling differs. Diff: W 'ं' vs G 'ल्'"
+ },
+ {
+  "verse_id": "bhagavad-gita_10_23",
+  "gold_original": "रुद्राणां शङ्करश्चास्मि वित्तेशो यक्षरक्षसाम् ।\nवसूनां पावकश्चास्मि मेरु: शिखरिणामहम् ॥ २३ ॥",
+  "proposed_original": "रुद्राणां शंकरश्चास्मि वित्तेशो यक्षरक्षसाम् ।\nवसूनां पावकश्चास्मि मेरुः शिखरिणामहम् ॥१०- २३॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/विभूतियोगः rev 333448) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_10_37",
+  "gold_original": "वृष्णीनां वासुदेवोऽस्मि पाण्डवानां धनञ्जय: ।\nमुनीनामप्यहं व्यास: कवीनामुशना कवि: ॥ ३७ ॥",
+  "proposed_original": "वृष्णीनां वासुदेवोऽस्मि पाण्डवानां धनंजयः ।\nमुनीनामप्यहं व्यासः कवीनामुशना कविः ॥१०- ३७॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/विभूतियोगः rev 333448) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_10_41",
+  "gold_original": "यद्यद्विभूतिमत्सत्त्वं श्रीमदूर्जितमेव वा ।\nतत्तदेवावगच्छ त्वं मम तेजोऽशसम्भवम् ॥ ४१ ॥",
+  "proposed_original": "यद्यद्विभूतिमत्सत्त्वं श्रीमदूर्जितमेव वा ।\nतत्तदेवावगच्छ त्वं मम तेजोंऽशसंभवम् ॥१०- ४१॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/विभूतियोगः rev 333448) differs from gold after normalisation. Wording/spelling differs. Diff: W 'ं' vs G ''"
+ },
+ {
+  "verse_id": "bhagavad-gita_11_14",
+  "gold_original": "तत: स विस्मयाविष्टो हृष्टरोमा धनञ्जय: ।\nप्रणम्य शिरसा देवं कृताञ्जलिरभाषत ॥ १४ ॥",
+  "proposed_original": "ततः स विस्मयाविष्टो हृष्टरोमा धनंजयः ।\nप्रणम्य शिरसा देवं कृताञ्जलिरभाषत ॥११- १४॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/विश्वरूपदर्शनयोगः rev 333355) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_11_15",
+  "gold_original": "अर्जुन उवाच\nपश्यामि देवांस्तव देव देहे\nसर्वांस्तथा भूतविशेषसङ्घान् ।\nब्रह्माणमीशं कमलासनस्थ-\nमृषींश्च सर्वानुरगांश्च दिव्यान् ॥ १५ ॥",
+  "proposed_original": "अर्जुन उवाच\nपश्यामि देवांस्तव देव देहे\nसर्वांस्तथा भूतविशेषसंघान् ।\nब्रह्माणमीशं कमलासनस्थ-\nमृषींश्च सर्वानुरगांश्च दिव्यान् ॥११- १५॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/विश्वरूपदर्शनयोगः rev 333355) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_11_21",
+  "gold_original": "अमी हि त्वां सुरसङ्घा विशन्ति\nकेचिद्भ‍ीता: प्राञ्जलयो गृणन्ति ।\nस्वस्तीत्युक्त्वा महर्षिसिद्धसङ्घा:\nस्तुवन्ति त्वां स्तुतिभि: पुष्कलाभि: ॥ २१ ॥",
+  "proposed_original": "अमी हि त्वां सुरसंघा विशन्ति\nकेचिद्भीताः प्राञ्जलयो गृणन्ति ।\nस्वस्तीत्युक्त्वा महर्षिसिद्धसंघाः\nस्तुवन्ति त्वां स्तुतिभिः पुष्कलाभिः ॥११- २१॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/विश्वरूपदर्शनयोगः rev 333355) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_11_22",
+  "gold_original": "रुद्रादित्या वसवो ये च साध्या\nविश्वेऽश्विनौ मरुतश्चोष्मपाश्च ।\nगन्धर्वयक्षासुरसिद्धसङ्घा\nवीक्षन्ते त्वां विस्मिताश्चैव सर्वे ॥ २२ ॥",
+  "proposed_original": "रुद्रादित्या वसवो ये च साध्या\nविश्वेऽश्विनौ मरुतश्चोष्मपाश्च ।\nगन्धर्वयक्षासुरसिद्धसंघा\nवीक्षन्ते त्वां विस्मिताश्चैव सर्वे ॥११- २२॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/विश्वरूपदर्शनयोगः rev 333355) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_11_26-27",
+  "gold_original": "अमी च त्वां धृतराष्ट्रस्य पुत्रा:\nसर्वे सहैवावनिपालसङ्घै: ।\nभीष्मो द्रोण: सूतपुत्रस्तथासौ\nसहास्मदीयैरपि योधमुख्यै: ॥ २६ ॥\nवक्‍त्राणि ते त्वरमाणा विशन्ति\nदंष्ट्राकरालानि भयानकानि ।\nकेचिद्विलग्न‍ा दशनान्तरेषु\nसन्दृश्यन्ते चूर्णितैरुत्तमाङ्गै: ॥ २७ ॥",
+  "proposed_original": "अमी च त्वां धृतराष्ट्रस्य पुत्राः\nसर्वे सहैवावनिपालसंघैः ।\nभीष्मो द्रोणः सूतपुत्रस्तथासौ\nसहास्मदीयैरपि योधमुख्यैः ॥११- २६॥\nवक्त्राणि ते त्वरमाणा विशन्ति\nदंष्ट्राकरालानि भयानकानि ।\nकेचिद्विलग्ना दशनान्तरेषु\nसंदृश्यन्ते चूर्णितैरुत्तमाङ्गैः ॥११- २७॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/विश्वरूपदर्शनयोगः rev 333355) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_11_27",
+  "gold_original": "वक्त्राणि ते त्वरमाणा विशन्ति\nदंष्ट्राकरालानि भयानकानि |\nकेचिद्विलग्ना दशनान्तरेषु\nसन्दृश्यन्ते चूर्णितैरुत्तमाङ्गैः ||११-२७||",
+  "proposed_original": "वक्त्राणि ते त्वरमाणा विशन्ति\nदंष्ट्राकरालानि भयानकानि ।\nकेचिद्विलग्ना दशनान्तरेषु\nसंदृश्यन्ते चूर्णितैरुत्तमाङ्गैः ॥११- २७॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/विश्वरूपदर्शनयोगः rev 333355) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_11_30",
+  "gold_original": "लेलिह्यसे ग्रसमान: समन्ता-\nल्ल‍ोकान्समग्रान्वदनैज्‍‍र्वलद्भ‍िः ।\nतेजोभिरापूर्य जगत्समग्रं\nभासस्तवोग्रा: प्रतपन्ति विष्णो ॥ ३० ॥",
+  "proposed_original": "लेलिह्यसे ग्रसमानः समन्ता-\nल्लोकान्समग्रान्वदनैर्ज्वलद्भिः ।\nतेजोभिरापूर्य जगत्समग्रं\nभासस्तवोग्राः प्रतपन्ति विष्णो ॥११- ३०॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/विश्वरूपदर्शनयोगः rev 333355) differs from gold after normalisation. Wording/spelling differs. Diff: W '' vs G 'ज्'; W '्ज' vs G ''"
+ },
+ {
+  "verse_id": "bhagavad-gita_11_33",
+  "gold_original": "तस्मात्त्वमुत्तिष्ठ यशो लभस्व\nजित्वा शत्रून्भुंक्ष्व राज्यं समृद्धम् ।\nमयैवैते निहता: पूर्वमेव\nनिमित्तमात्रं भव सव्यसाचिन् ॥ ३३ ॥",
+  "proposed_original": "तस्मात्त्वमुत्तिष्ठ यशो लभस्व\nजित्वा शत्रून् भुङ्क्ष्व राज्यं समृद्धम् ।\nमयैवैते निहताः पूर्वमेव\nनिमित्तमात्रं भव सव्यसाचिन् ॥११- ३३॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/विश्वरूपदर्शनयोगः rev 333355) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_11_36",
+  "gold_original": "अर्जुन उवाच\nस्थाने हृषीकेश तव प्रकीर्त्या\nजगत्प्रहृष्यत्यनुरज्यते च ।\nरक्षांसि भीतानि दिशो द्रवन्ति\nसर्वे नमस्यन्ति च सिद्धसङ्घा: ॥ ३६ ॥",
+  "proposed_original": "अर्जुन उवाच\nस्थाने हृषीकेश तव प्रकीर्त्या\nजगत्प्रहृष्यत्यनुरज्यते च ।\nरक्षांसि भीतानि दिशो द्रवन्ति\nसर्वे नमस्यन्ति च सिद्धसंघाः ॥११- ३६॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/विश्वरूपदर्शनयोगः rev 333355) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_11_54",
+  "gold_original": "भक्त्य‍ा त्वनन्यया शक्य अहमेवंविधोऽर्जुन ।\nज्ञातुं द्रष्टुं च तत्त्वेन प्रवेष्टुं च परन्तप ॥ ५४ ॥",
+  "proposed_original": "भक्त्या त्वनन्यया शक्य अहमेवंविधोऽर्जुन ।\nज्ञातुं द्रष्टुं च तत्त्वेन प्रवेष्टुं च परंतप ॥११- ५४॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/विश्वरूपदर्शनयोगः rev 333355) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_12_3-4",
+  "gold_original": "ये त्वक्षरमनिर्देश्यमव्यक्तं पर्युपासते ।\nसर्वत्रगमचिन्त्यं च कूटस्थमचलं ध्रुवम् ॥ ३ ॥\nसन्नियम्येन्द्रियग्रामं सर्वत्र समबुद्धय: ।\nते प्राप्‍नुवन्ति मामेव सर्वभूतहिते रता: ॥ ४ ॥",
+  "proposed_original": "ये त्वक्षरमनिर्देश्यमव्यक्तं पर्युपासते ।\nसर्वत्रगमचिन्त्यं च कूटस्थमचलं ध्रुवम् ॥१२- ३॥\nसंनियम्येन्द्रियग्रामं सर्वत्र समबुद्धयः ।\nते प्राप्नुवन्ति मामेव सर्वभूतहिते रताः ॥१२- ४॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/भक्तियोगः rev 333675) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_12_4",
+  "gold_original": "सन्नियम्येन्द्रियग्रामं सर्वत्र समबुद्धयः |\nते प्राप्नुवन्ति मामेव सर्वभूतहिते रताः ||१२-४||",
+  "proposed_original": "संनियम्येन्द्रियग्रामं सर्वत्र समबुद्धयः ।\nते प्राप्नुवन्ति मामेव सर्वभूतहिते रताः ॥१२- ४॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/भक्तियोगः rev 333675) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_12_6-7",
+  "gold_original": "ये तु सर्वाणि कर्माणि मयि सन्न्यस्य मत्परा: ।\nअनन्येनैव योगेन मां ध्यायन्त उपासते ॥ ६ ॥\nतेषामहं समुद्धर्ता मृत्युसंसारसागरात् ।\nभवामि न चिरात्पार्थ मय्यावेशितचेतसाम् ॥ ७ ॥",
+  "proposed_original": "ये तु सर्वाणि कर्माणि मयि संन्यस्य मत्पराः ।\nअनन्येनैव योगेन मां ध्यायन्त उपासते ॥१२- ६॥\nतेषामहं समुद्धर्ता मृत्युसंसारसागरात् ।\nभवामि नचिरात्पार्थ मय्यावेशितचेतसाम् ॥१२- ७॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/भक्तियोगः rev 333675) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_12_9",
+  "gold_original": "अथ चित्तं समाधातुं न शक्न‍ोषि मयि स्थिरम् ।\nअभ्यासयोगेन ततो मामिच्छाप्‍तुं धनञ्जय ॥ ९ ॥",
+  "proposed_original": "अथ चित्तं समाधातुं न शक्नोषि मयि स्थिरम् ।\nअभ्यासयोगेन ततो मामिच्छाप्तुं धनंजय ॥१२- ९॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/भक्तियोगः rev 333675) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_12_13-14",
+  "gold_original": "अद्वेष्टा सर्वभूतानां मैत्र: करुण एव च ।\nनिर्ममो निरहङ्कार: समदु:खसुख: क्षमी ॥ १३ ॥\nसन्तुष्ट: सततं योगी यतात्मा दृढनिश्चय: ।\nमय्यर्पितमनोबुद्धिर्यो मद्भ‍क्त: स मे प्रिय: ॥ १४ ॥",
+  "proposed_original": "अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च ।\nनिर्ममो निरहंकारः समदुःखसुखः क्षमी ॥१२- १३॥\nसंतुष्टः सततं योगी यतात्मा दृढनिश्चयः ।\nमय्यर्पितमनोबुद्धिर्यो मद्भक्तः स मे प्रियः ॥१२- १४॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/भक्तियोगः rev 333675) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_12_14",
+  "gold_original": "सन्तुष्टः सततं योगी यतात्मा दृढनिश्चयः |\nमय्यर्पितमनोबुद्धिर्यो मद्भक्तः स मे प्रियः ||१२-१४||",
+  "proposed_original": "संतुष्टः सततं योगी यतात्मा दृढनिश्चयः ।\nमय्यर्पितमनोबुद्धिर्यो मद्भक्तः स मे प्रियः ॥१२- १४॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/भक्तियोगः rev 333675) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_12_20",
+  "gold_original": "ये तु धर्मामृतमिदं यथोक्तं पर्युपासते ।\nश्रद्दधाना मत्परमा भक्तास्तेऽतीव मे प्रिया: ॥ २० ॥",
+  "proposed_original": "ये तु धर्म्यामृतमिदं यथोक्तं पर्युपासते ।\nश्रद्दधाना मत्परमा भक्तास्तेऽतीव मे प्रियाः ॥१२- २०॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/भक्तियोगः rev 333675) differs from gold after normalisation. Wording/spelling differs. Diff: W 'ंय' vs G 'म'"
+ },
+ {
+  "verse_id": "bhagavad-gita_13_6-7",
+  "gold_original": "महाभूतान्यहङ्कारो बुद्धिरव्यक्तमेव च ।\nइन्द्रियाणि दशैकं च पञ्च चेन्द्रियगोचरा: ॥ ६ ॥\nइच्छा द्वेष: सुखं दु:खं सङ्घातश्चेतना धृति: ।\nएतत्क्षेत्रं समासेन सविकारमुदाहृतम् ॥ ७ ॥",
+  "proposed_original": "महाभूतान्यहंकारो बुद्धिरव्यक्तमेव च ।\nइन्द्रियाणि दशैकं च पञ्च चेन्द्रियगोचराः ॥१३- ५॥\nइच्छा द्वेषः सुखं दुःखं संघातश्चेतना धृतिः ।\nएतत्क्षेत्रं समासेन सविकारमुदाहृतम् ॥१३- ६॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/क्षेत्रक्षेत्रज्ञविभागयोगः rev 216831) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource. Note: gold 13_N = Wikisource 13.(N-1) (Wikisource lacks Arjuna's question 13.1)"
+ },
+ {
+  "verse_id": "bhagavad-gita_13_8-12",
+  "gold_original": "अमानित्वमदम्भित्वमहिंसा क्षान्तिरार्जवम् ।\nआचार्योपासनं शौचं स्थैर्यमात्मविनिग्रह: ॥ ८ ॥\nइन्द्रियार्थेषु वैराग्यमनहङ्कार एव च ।\nजन्ममृत्युजराव्याधिदु:खदोषानुदर्शनम् ॥ ९ ॥\nअसक्तिरनभिष्वङ्ग: पुत्रदारगृहादिषु ।\nनित्यं च समचित्तत्वमिष्टानिष्टोपपत्तिषु ॥ १० ॥\nमयि चानन्ययोगेन भक्तिरव्यभिचारिणी ।\nविविक्तदेशसेवित्वमरतिर्जनसंसदि ॥ ११ ॥\nअध्यात्मज्ञाननित्यत्वं तत्त्वज्ञानार्थदर्शनम् ।\nएतज्ज्ञानमिति प्रोक्तमज्ञानं यदतोऽन्यथा ॥ १२ ॥",
+  "proposed_original": "अमानित्वमदम्भित्वमहिंसा क्षान्तिरार्जवम् ।\nआचार्योपासनं शौचं स्थैर्यमात्मविनिग्रहः ॥१३- ७॥\nइन्द्रियार्थेषु वैराग्यमनहंकार एव च ।\nजन्ममृत्युजराव्याधिदुःखदोषानुदर्शनम् ॥१३- ८॥\nअसक्तिरनभिष्वङ्गः पुत्रदारगृहादिषु ।\nनित्यं च समचित्तत्वमिष्टानिष्टोपपत्तिषु ॥१३- ९॥\nमयि चानन्ययोगेन भक्तिरव्यभिचारिणी ।\nविविक्तदेशसेवित्वमरतिर्जनसंसदि ॥१३- १०॥\nअध्यात्मज्ञाननित्यत्वं तत्त्वज्ञानार्थदर्शनम् ।\nएतज्ज्ञानमिति प्रोक्तमज्ञानं यदतोऽन्यथा ॥१३- ११॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/क्षेत्रक्षेत्रज्ञविभागयोगः rev 216831) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource. Note: gold 13_N = Wikisource 13.(N-1) (Wikisource lacks Arjuna's question 13.1)"
+ },
+ {
+  "verse_id": "bhagavad-gita_13_20",
+  "gold_original": "प्रकृतिं पुरुषं चैव विद्ध्यनादी उभावपि ।\nविकारांश्च गुणांश्चैव विद्धि प्रकृतिसम्भवान् ॥ २० ॥",
+  "proposed_original": "प्रकृतिं पुरुषं चैव विद्ध्यनादी उभावपि ।\nविकारांश्च गुणांश्चैव विद्धि प्रकृतिसंभवान् ॥१३- १९॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/क्षेत्रक्षेत्रज्ञविभागयोगः rev 216831) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource. Note: gold 13_N = Wikisource 13.(N-1) (Wikisource lacks Arjuna's question 13.1)"
+ },
+ {
+  "verse_id": "bhagavad-gita_13_21",
+  "gold_original": "कार्यकारणकर्तृत्वे हेतु: प्रकृतिरुच्यते ।\nपुरुष: सुखदु:खानां भोक्तृत्वे हेतुरुच्यते ॥ २१ ॥",
+  "proposed_original": "कार्यकरणकर्तृत्वे हेतुः प्रकृतिरुच्यते ।\nपुरुषः सुखदुःखानां भोक्तृत्वे हेतुरुच्यते ॥१३- २०॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/क्षेत्रक्षेत्रज्ञविभागयोगः rev 216831) differs from gold after normalisation. Wording/spelling differs. Diff: W '' vs G 'ा'. Note: gold 13_N = Wikisource 13.(N-1) (Wikisource lacks Arjuna's question 13.1)"
+ },
+ {
+  "verse_id": "bhagavad-gita_13_27",
+  "gold_original": "यावत्सञ्जायते किञ्चित्सत्त्वं स्थावरजङ्गमम् ।\nक्षेत्रक्षेत्रज्ञसंयोगात्तद्विद्धि भरतर्षभ ॥ २७ ॥",
+  "proposed_original": "यावत्संजायते किंचित्सत्त्वं स्थावरजङ्गमम् ।\nक्षेत्रक्षेत्रज्ञसंयोगात्तद्विद्धि भरतर्षभ ॥१३- २६॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/क्षेत्रक्षेत्रज्ञविभागयोगः rev 216831) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource. Note: gold 13_N = Wikisource 13.(N-1) (Wikisource lacks Arjuna's question 13.1)"
+ },
+ {
+  "verse_id": "bhagavad-gita_13_31",
+  "gold_original": "यदा भूतपृथग्भावमेकस्थमनुपश्यति ।\nतत एव च विस्तारं ब्रह्म सम्पद्यते तदा ॥ ३१ ॥",
+  "proposed_original": "यदा भूतपृथग्भावमेकस्थमनुपश्यति ।\nतत एव च विस्तारं ब्रह्म संपद्यते तदा ॥१३- ३०॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/क्षेत्रक्षेत्रज्ञविभागयोगः rev 216831) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource. Note: gold 13_N = Wikisource 13.(N-1) (Wikisource lacks Arjuna's question 13.1)"
+ },
+ {
+  "verse_id": "bhagavad-gita_14_3",
+  "gold_original": "मम योनिर्महद्‍ब्रह्म तस्मिन्गर्भं दधाम्यहम् ।\nसम्भव: सर्वभूतानां ततो भवति भारत ॥ ३ ॥",
+  "proposed_original": "मम योनिर्महद्ब्रह्म तस्मिन्गर्भं दधाम्यहम् ।\nसंभवः सर्वभूतानां ततो भवति भारत ॥१४- ३॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/गुणत्रयविभागयोगः rev 333879) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_14_4",
+  "gold_original": "सर्वयोनिषु कौन्तेय मूर्तय: सम्भवन्ति या: ।\nतासां ब्रह्म महद्योनिरहं बीजप्रद: पिता ॥ ४ ॥",
+  "proposed_original": "सर्वयोनिषु कौन्तेय मूर्तयः संभवन्ति याः ।\nतासां ब्रह्म महद्योनिरहं बीजप्रदः पिता ॥१४- ४॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/गुणत्रयविभागयोगः rev 333879) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_14_5",
+  "gold_original": "सत्त्वं रजस्तम इति गुणा: प्रकृतिसम्भवा: ।\nनिबध्‍नन्ति महाबाहो देहे देहिनमव्ययम् ॥ ५ ॥",
+  "proposed_original": "सत्त्वं रजस्तम इति गुणाः प्रकृतिसंभवाः ।\nनिबध्नन्ति महाबाहो देहे देहिनमव्ययम् ॥१४- ५॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/गुणत्रयविभागयोगः rev 333879) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_14_9",
+  "gold_original": "सत्त्वं सुखे सञ्जयति रज: कर्मणि भारत ।\nज्ञानमावृत्य तु तम: प्रमादे सञ्जयत्युत ॥ ९ ॥",
+  "proposed_original": "सत्त्वं सुखे संजयति रजः कर्मणि भारत ।\nज्ञानमावृत्य तु तमः प्रमादे संजयत्युत ॥१४- ९॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/गुणत्रयविभागयोगः rev 333879) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_14_17",
+  "gold_original": "सत्त्वात्सञ्जायते ज्ञानं रजसो लोभ एव च ।\nप्रमादमोहौ तमसो भवतोऽज्ञानमेव च ॥ १७ ॥",
+  "proposed_original": "सत्त्वात्संजायते ज्ञानं रजसो लोभ एव च ।\nप्रमादमोहौ तमसो भवतोऽज्ञानमेव च ॥१४- १७॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/गुणत्रयविभागयोगः rev 333879) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_14_22-25",
+  "gold_original": "श्रीभगवानुवाच\nप्रकाशं च प्रवृत्तिं च मोहमेव च पाण्डव ।\nन द्वेष्टि सम्प्रवृत्तानि न निवृत्तानि काङ्‍क्षति ॥ २२ ॥\nउदासीनवदासीनो गुणैर्यो न विचाल्यते ।\nगुणा वर्तन्त इत्येवं योऽवतिष्ठति नेङ्गते ॥ २३ ॥\nसमदु:खसुख: स्वस्थ: समलोष्टाश्मकाञ्चन: ।\nतुल्यप्रियाप्रियो धीरस्तुल्यनिन्दात्मसंस्तुति: ॥ २४ ॥\nमानापमानयोस्तुल्यस्तुल्यो मित्रारिपक्षयो: ।\nसर्वारम्भपरित्यागी गुणातीत: स उच्यते ॥ २५ ॥",
+  "proposed_original": "श्रीभगवानुवाच\nप्रकाशं च प्रवृत्तिं च मोहमेव च पाण्डव ।\nन द्वेष्टि संप्रवृत्तानि न निवृत्तानि काङ्क्षति ॥१४- २२॥\nउदासीनवदासीनो गुणैर्यो न विचाल्यते ।\nगुणा वर्तन्त इत्येव योऽवतिष्ठति नेङ्गते ॥१४- २३॥\nसमदुःखसुखः स्वस्थः समलोष्टाश्मकाञ्चनः ।\nतुल्यप्रियाप्रियो धीरस्तुल्यनिन्दात्मसंस्तुतिः ॥१४- २४॥\nमानापमानयोस्तुल्यस्तुल्यो मित्रारिपक्षयोः ।\nसर्वारम्भपरित्यागी गुणातीतः स उच्यते ॥१४- २५॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/गुणत्रयविभागयोगः rev 333879) differs from gold after normalisation. Wording/spelling differs. Diff: W '' vs G 'ं'"
+ },
+ {
+  "verse_id": "bhagavad-gita_14_23",
+  "gold_original": "उदासीनवदासीनो गुणैर्यो न विचाल्यते |\nगुणा वर्तन्त इत्येवं योऽवतिष्ठति नेङ्गते ||१४-२३||",
+  "proposed_original": "उदासीनवदासीनो गुणैर्यो न विचाल्यते ।\nगुणा वर्तन्त इत्येव योऽवतिष्ठति नेङ्गते ॥१४- २३॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/गुणत्रयविभागयोगः rev 333879) differs from gold after normalisation. Wording/spelling differs. Diff: W '' vs G 'ं'"
+ },
+ {
+  "verse_id": "bhagavad-gita_15_1",
+  "gold_original": "श्रीभगवानुवाच\nऊर्ध्वमूलमध:शाखमश्वत्थं प्राहुरव्ययम् ।\nछन्दांसि यस्य पर्णानि यस्तं वेद स वेदवित् ॥ १ ॥",
+  "proposed_original": "ऊर्ध्वमूलमधःशाखमश्वत्थं प्राहुरव्ययम् ।\nछन्दांसि यस्य पर्णानि यस्तं वेद स वेदवित् ॥१५- १॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/पुरुषोत्तमयोगः rev 371660) differs from gold after normalisation. Speaker line (... उवाच) present in only one of gold and Wikisource; verse words equal. Diff: "
+ },
+ {
+  "verse_id": "bhagavad-gita_15_2",
+  "gold_original": "अधश्चोर्ध्वं प्रसृतास्तस्य शाखा\nगुणप्रवृद्धा विषयप्रवाला: ।\nअधश्च मूलान्यनुसन्ततानि\nकर्मानुबन्धीनि मनुष्यलोके ॥ २ ॥",
+  "proposed_original": "अधश्चोर्ध्वं प्रसृतास्तस्य शाखा\nगुणप्रवृद्धा विषयप्रवालाः ।\nअधश्च मूलान्यनुसंततानि\nकर्मानुबन्धीनि मनुष्यलोके ॥१५- २॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/पुरुषोत्तमयोगः rev 371660) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_15_3-4",
+  "gold_original": "न रूपमस्येह तथोपलभ्यते\nनान्तो न चादिर्न च सम्प्रतिष्ठा ।\nअश्वत्थमेनं सुविरूढमूल-\nमसङ्गशस्त्रेण दृढेन छित्त्वा ॥ ३ ॥\nतत: पदं तत्परिमार्गितव्यं\nयस्मिन्गता न निवर्तन्ति भूय: ।\nतमेव चाद्यं पुरुषं प्रपद्ये\nयत: प्रवृत्ति: प्रसृता पुराणी ॥ ४ ॥",
+  "proposed_original": "न रूपमस्येह तथोपलभ्यते\nनान्तो न चादिर्न च संप्रतिष्ठा ।\nअश्वत्थमेनं सुविरूढमूल-\nमसङ्गशस्त्रेण दृढेन छित्त्वा ॥१५- ३॥\nततः पदं तत्परिमार्गितव्यं\nयस्मिन्गता न निवर्तन्ति भूयः ।\nतमेव चाद्यं पुरुषं प्रपद्ये\nयतः प्रवृत्तिः प्रसृता पुराणी ॥१५- ४॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/पुरुषोत्तमयोगः rev 371660) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_15_15",
+  "gold_original": "सर्वस्य चाहं हृदि सन्निविष्टो\nमत्त: स्मृतिर्ज्ञानमपोहनं च ।\nवेदैश्च सर्वैरहमेव वेद्यो\nवेदान्तकृद्वेदविदेव चाहम् ॥ १५ ॥",
+  "proposed_original": "सर्वस्य चाहं हृदि संनिविष्टो\nमत्तः स्मृतिर्ज्ञानमपोहनं च ।\nवेदैश्च सर्वैरहमेव वेद्यो\nवेदान्तकृद्वेदविदेव चाहम् ॥१५- १५॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/पुरुषोत्तमयोगः rev 371660) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_15_19",
+  "gold_original": "यो मामेवमसम्मूढो जानाति पुरुषोत्तमम् ।\nस सर्वविद्भ‍जति मां सर्वभावेन भारत ॥ १९ ॥",
+  "proposed_original": "यो मामेवमसंमूढो जानाति पुरुषोत्तमम् ।\nस सर्वविद्भजति मां सर्वभावेन भारत ॥१५- १९॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/पुरुषोत्तमयोगः rev 371660) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_16_1-3",
+  "gold_original": "श्रीभगवानुवाच\nअभयं सत्त्वसंश‍ुद्धिर्ज्ञानयोगव्यवस्थिति: ।\nदानं दमश्च यज्ञश्च स्वाध्यायस्तप आर्जवम् ॥ १ ॥\nअहिंसा सत्यमक्रोधस्त्याग: शान्तिरपैश‍ुनम् ।\nदया भूतेष्वलोलुप्‍त्वं मार्दवं ह्रीरचापलम् ॥ २ ॥\nतेज: क्षमा धृति: शौचमद्रोहो नातिमानिता ।\nभवन्ति सम्पदं दैवीमभिजातस्य भारत ॥ ३ ॥",
+  "proposed_original": "श्रीभगवानुवाच\nअभयं सत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः ।\nदानं दमश्च यज्ञश्च स्वाध्यायस्तप आर्जवम् ॥१६- १॥\nअहिंसा सत्यमक्रोधस्त्यागः शान्तिरपैशुनम् ।\nदया भूतेष्वलोलुप्त्वं मार्दवं ह्रीरचापलम् ॥१६- २॥\nतेजः क्षमा धृतिः शौचमद्रोहो नातिमानिता ।\nभवन्ति संपदं दैवीमभिजातस्य भारत ॥१६- ३॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/दैवासुरसम्पद्विभागयोगः rev 216848) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_16_3",
+  "gold_original": "तेजः क्षमा धृतिः शौचमद्रोहो नातिमानिता |\nभवन्ति सम्पदं दैवीमभिजातस्य भारत ||१६-३||",
+  "proposed_original": "तेजः क्षमा धृतिः शौचमद्रोहो नातिमानिता ।\nभवन्ति संपदं दैवीमभिजातस्य भारत ॥१६- ३॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/दैवासुरसम्पद्विभागयोगः rev 216848) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_16_4",
+  "gold_original": "दम्भो दर्पोऽभिमानश्च क्रोध: पारुष्यमेव च ।\nअज्ञानं चाभिजातस्य पार्थ सम्पदमासुरीम् ॥ ४ ॥",
+  "proposed_original": "दम्भो दर्पोऽभिमानश्च क्रोधः पारुष्यमेव च ।\nअज्ञानं चाभिजातस्य पार्थ संपदमासुरीम् ॥१६- ४॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/दैवासुरसम्पद्विभागयोगः rev 216848) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_16_5",
+  "gold_original": "दैवी सम्पद्विमोक्षाय निबन्धायासुरी मता ।\nमा श‍ुच: सम्पदं दैवीमभिजातोऽसि पाण्डव ॥ ५ ॥",
+  "proposed_original": "दैवी संपद्विमोक्षाय निबन्धायासुरी मता ।\nमा शुचः संपदं दैवीमभिजातोऽसि पाण्डव ॥१६- ५॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/दैवासुरसम्पद्विभागयोगः rev 216848) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_16_8",
+  "gold_original": "असत्यमप्रतिष्ठं ते जगदाहुरनीश्वरम् ।\nअपरस्परसम्भूतं किमन्यत्कामहैतुकम् ॥ ८ ॥",
+  "proposed_original": "असत्यमप्रतिष्ठं ते जगदाहुरनीश्वरम् ।\nअपरस्परसंभूतं किमन्यत्कामहैतुकम् ॥१६- ८॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/दैवासुरसम्पद्विभागयोगः rev 216848) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_16_17",
+  "gold_original": "आत्मसम्भाविता: स्तब्धा धनमानमदान्विता: ।\nयजन्ते नामयज्ञैस्ते दम्भेनाविधिपूर्वकम् ॥ १७ ॥",
+  "proposed_original": "आत्मसंभाविताः स्तब्धा धनमानमदान्विताः ।\nयजन्ते नामयज्ञैस्ते दम्भेनाविधिपूर्वकम् ॥१६- १७॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/दैवासुरसम्पद्विभागयोगः rev 216848) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_16_18",
+  "gold_original": "अहङ्कारं बलं दर्पं कामं क्रोधं च संश्रिता: ।\nमामात्मपरदेहेषु प्रद्विषन्तोऽभ्यसूयका: ॥ १८ ॥",
+  "proposed_original": "अहंकारं बलं दर्पं कामं क्रोधं च संश्रिताः ।\nमामात्मपरदेहेषु प्रद्विषन्तोऽभ्यसूयकाः ॥१६- १८॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/दैवासुरसम्पद्विभागयोगः rev 216848) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_16_19",
+  "gold_original": "तानहं द्विषत: क्रूरान्संसारेषु नराधमान् ।\nक्षिपाम्यजस्रमश‍ुभानासुरीष्वेव योनिषु ॥ १९ ॥",
+  "proposed_original": "तानहं द्विषतः क्रुरान्संसारेषु नराधमान् ।\nक्षिपाम्यजस्रमशुभानासुरीष्वेव योनिषु ॥१६- १९॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/दैवासुरसम्पद्विभागयोगः rev 216848) differs from gold after normalisation. Wording/spelling differs. Diff: W 'ु' vs G 'ू'"
+ },
+ {
+  "verse_id": "bhagavad-gita_17_5-6",
+  "gold_original": "अशास्त्रविहितं घोरं तप्यन्ते ये तपो जना: ।\nदम्भाहङ्कारसंयुक्ता: कामरागबलान्विता: ॥ ५ ॥\nकर्षयन्त: शरीरस्थं भूतग्राममचेतस: ।\nमां चैवान्त: शरीरस्थं तान्विद्ध्यासुरनिश्चयान् ॥ ६ ॥",
+  "proposed_original": "अशास्त्रविहितं घोरं तप्यन्ते ये तपो जनाः ।\nदम्भाहंकारसंयुक्ताः कामरागबलान्विताः ॥१७- ५॥\nकर्षयन्तः शरीरस्थं भूतग्राममचेतसः ।\nमां चैवान्तःशरीरस्थं तान्विद्ध्यासुरनिश्चयान् ॥१७- ६॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/श्रद्धात्रयविभागयोगः rev 216849) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_17_11",
+  "gold_original": "अफलाकाङ्‌‍क्षिभिर्यज्ञो विधिदिष्टो य इज्यते ।\nयष्टव्यमेवेति मन: समाधाय स सात्त्विक: ॥ ११ ॥",
+  "proposed_original": "अफलाकाङ्क्षिभिर्यज्ञो विधिदृष्टो य इज्यते ।\nयष्टव्यमेवेति मनः समाधाय स सात्त्विकः ॥१७- ११॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/श्रद्धात्रयविभागयोगः rev 216849) differs from gold after normalisation. Wording/spelling differs. Diff: W 'ृ' vs G 'ि'"
+ },
+ {
+  "verse_id": "bhagavad-gita_17_12",
+  "gold_original": "अभिसन्धाय तु फलं दम्भार्थमपि चैव यत् ।\nइज्यते भरतश्रेष्ठ तं यज्ञं विद्धि राजसम् ॥ १२ ॥",
+  "proposed_original": "अभिसंधाय तु फलं दम्भार्थमपि चैव यत् ।\nइज्यते भरतश्रेष्ठ तं यज्ञं विद्धि राजसम् ॥१७- १२॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/श्रद्धात्रयविभागयोगः rev 216849) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_17_24",
+  "gold_original": "तस्माद् ॐ इत्युदाहृत्य यज्ञदानतप:क्रिया: ।\nप्रवर्तन्ते विधानोक्ता: सततं ब्रह्मवादिनाम् ॥ २४ ॥",
+  "proposed_original": "तस्मादोमित्युदाहृत्य यज्ञदानतपःक्रियाः ।\nप्रवर्तन्ते विधानोक्ताः सततं ब्रह्मवादिनाम् ॥१७- २४॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/श्रद्धात्रयविभागयोगः rev 216849) differs from gold after normalisation. Wording/spelling differs. Diff: W 'ोमि' vs G '्ॐइ'"
+ },
+ {
+  "verse_id": "bhagavad-gita_18_1",
+  "gold_original": "सन्न्यासस्य महाबाहो तत्त्वमिच्छामि वेदितुम् ।\nत्यागस्य च हृषीकेश पृथक्केशिनिषूदन ॥ १ ॥",
+  "proposed_original": "अर्जुन उवाच\nसंन्यासस्य महाबाहो तत्त्वमिच्छामि वेदितुम् ।\nत्यागस्य च हृषीकेश पृथक्केशिनिषूदन ॥१८- १॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/मोक्षसंन्यासयोगः rev 216850) differs from gold after normalisation. Speaker line (... उवाच) present in only one of gold and Wikisource; verse words equal. Diff: "
+ },
+ {
+  "verse_id": "bhagavad-gita_18_2",
+  "gold_original": "श्रीभगवानुवाच ।\nकाम्यानां कर्मणां न्यासं सन्न्यासं कवयो विदु: ।\nसर्वकर्मफलत्यागं प्राहुस्त्यागं विचक्षणा: ॥ २ ॥",
+  "proposed_original": "श्रीभगवानुवाच\nकाम्यानां कर्मणां न्यासं संन्यासं कवयो विदुः ।\nसर्वकर्मफलत्यागं प्राहुस्त्यागं विचक्षणाः ॥१८- २॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/मोक्षसंन्यासयोगः rev 216850) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_18_4",
+  "gold_original": "निश्चयं श‍ृणु मे तत्र त्यागे भरतसत्तम ।\nत्यागो हि पुरुषव्याघ्र त्रिविध: सम्प्रकीर्तित: ॥ ४ ॥",
+  "proposed_original": "निश्चयं शृणु मे तत्र त्यागे भरतसत्तम ।\nत्यागो हि पुरुषव्याघ्र त्रिविधः संप्रकीर्तितः ॥१८- ४॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/मोक्षसंन्यासयोगः rev 216850) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_18_7",
+  "gold_original": "नियतस्य तु सन्न्यास: कर्मणो नोपपद्यते ।\nमोहात्तस्य परित्यागस्तामस: परिकीर्तित: ॥ ७ ॥",
+  "proposed_original": "नियतस्य तु संन्यासः कर्मणो नोपपद्यते ।\nमोहात्तस्य परित्यागस्तामसः परिकीर्तितः ॥१८- ७॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/मोक्षसंन्यासयोगः rev 216850) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_18_12",
+  "gold_original": "अनिष्टमिष्टं मिश्रं च त्रिविधं कर्मण: फलम् ।\nभवत्यत्यागिनां प्रेत्य न तु सन्न्यासिनां क्‍वचित् ॥ १२ ॥",
+  "proposed_original": "अनिष्टमिष्टं मिश्रं च त्रिविधं कर्मणः फलम् ।\nभवत्यत्यागिनां प्रेत्य न तु संन्यासिनां क्वचित् ॥१८- १२॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/मोक्षसंन्यासयोगः rev 216850) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_18_18",
+  "gold_original": "ज्ञानं ज्ञेयं परिज्ञाता त्रिविधा कर्मचोदना ।\nकरणं कर्म कर्तेति त्रिविध: कर्मसङ्‍ग्रह: ॥ १८ ॥",
+  "proposed_original": "ज्ञानं ज्ञेयं परिज्ञाता त्रिविधा कर्मचोदना ।\nकरणं कर्म कर्तेति त्रिविधः कर्मसंग्रहः ॥१८- १८॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/मोक्षसंन्यासयोगः rev 216850) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_18_24",
+  "gold_original": "यत्तु कामेप्सुना कर्म साहङ्कारेण वा पुन: ।\nक्रियते बहुलायासं तद्राजसमुदाहृतम् ॥ २४ ॥",
+  "proposed_original": "यत्तु कामेप्सुना कर्म साहंकारेण वा पुनः ।\nक्रियते बहुलायासं तद्राजसमुदाहृतम् ॥१८- २४॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/मोक्षसंन्यासयोगः rev 216850) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_18_25",
+  "gold_original": "अनुबन्धं क्षयं हिंसामनपेक्ष्य च पौरुषम् ।\nमोहादारभ्यते कर्म यत्तत्तामसमुच्यते ॥ २५ ॥",
+  "proposed_original": "अनुबन्धं क्षयं हिंसामनवेक्ष्य च पौरुषम् ।\nमोहादारभ्यते कर्म यत्तत्तामसमुच्यते ॥१८- २५॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/मोक्षसंन्यासयोगः rev 216850) differs from gold after normalisation. Wording/spelling differs. Diff: W 'व' vs G 'प'"
+ },
+ {
+  "verse_id": "bhagavad-gita_18_29",
+  "gold_original": "बुद्धेर्भेदं धृतेश्चैव गुणतस्त्रिविधं श‍ृणु ।\nप्रोच्यमानमशेषेण पृथक्त्वेन धनञ्जय ॥ २९ ॥",
+  "proposed_original": "बुद्धेर्भेदं धृतेश्चैव गुणतस्त्रिविधं शृणु ।\nप्रोच्यमानमशेषेण पृथक्त्वेन धनंजय ॥१८- २९॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/मोक्षसंन्यासयोगः rev 216850) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_18_44",
+  "gold_original": "कृषिगोरक्ष्यवाणिज्यं वैश्यकर्म स्वभावजम् ।\nपरिचर्यात्मकं कर्म श‍ूद्रस्यापि स्वभावजम् ॥ ४४ ॥",
+  "proposed_original": "कृषिगौरक्ष्यवाणिज्यं वैश्यकर्म स्वभावजम् ।\nपरिचर्यात्मकं कर्म शूद्रस्यापि स्वभावजम् ॥१८- ४४॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/मोक्षसंन्यासयोगः rev 216850) differs from gold after normalisation. Wording/spelling differs. Diff: W 'ौ' vs G 'ो'"
+ },
+ {
+  "verse_id": "bhagavad-gita_18_45",
+  "gold_original": "स्वे स्वे कर्मण्यभिरत: संसिद्धिं लभते नर\nस्वकर्मनिरत: सिद्धिं यथा विन्दति तच्‍छृणु ॥ ४५ ॥",
+  "proposed_original": "स्वे स्वे कर्मण्यभिरतः संसिद्धिं लभते नरः ।\nस्वकर्मनिरतः सिद्धिं यथा विन्दति तच्छृणु ॥१८- ४५॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/मोक्षसंन्यासयोगः rev 216850) differs from gold after normalisation. Wording/spelling differs. Diff: W 'ः' vs G ''"
+ },
+ {
+  "verse_id": "bhagavad-gita_18_49",
+  "gold_original": "असक्तबुद्धि: सर्वत्र जितात्मा विगतस्पृह: ।\nनैष्कर्म्यसिद्धिं परमां सन्न्यासेनाधिगच्छति ॥ ४९ ॥",
+  "proposed_original": "असक्तबुद्धिः सर्वत्र जितात्मा विगतस्पृहः ।\nनैष्कर्म्यसिद्धिं परमां संन्यासेनाधिगच्छति ॥१८- ४९॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/मोक्षसंन्यासयोगः rev 216850) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_18_51-53",
+  "gold_original": "बुद्ध्या विश‍ुद्धया युक्तो धृत्यात्मानं नियम्य च ।\nशब्दादीन्विषयांस्त्यक्त्वा रागद्वेषौ व्युदस्य च ॥ ५१ ॥\nविविक्तसेवी लघ्वाशी यतवाक्कायमानस: ।\nध्यानयोगपरो नित्यं वैराग्यं समुपाश्रित: ॥ ५२ ॥\nअहङ्कारं बलं दर्पं कामं क्रोधं परिग्रहम् ।\nविमुच्य निर्मम: शान्तो ब्रह्मभूयाय कल्पते ॥ ५३ ॥",
+  "proposed_original": "बुद्ध्या विशुद्ध्या युक्तो धृत्यात्मानं नियम्य च ।\nशब्दादीन्विषयांस्त्यक्त्वा रागद्वेषौ व्युदस्य च ॥१८- ५१॥\nविविक्तसेवी लघ्वाशी यतवाक्कायमानसः ।\nध्यानयोगपरो नित्यं वैराग्यं समुपाश्रितः ॥१८- ५२॥\nअहंकारं बलं दर्पं कामं क्रोधं परिग्रहम् ।\nविमुच्य निर्ममः शान्तो ब्रह्मभूयाय कल्पते ॥१८- ५३॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/मोक्षसंन्यासयोगः rev 216850) differs from gold after normalisation. Wording/spelling differs. Diff: W '्' vs G ''"
+ },
+ {
+  "verse_id": "bhagavad-gita_18_57",
+  "gold_original": "चेतसा सर्वकर्माणि मयि सन्न्यस्य मत्पर: ।\nबुद्धियोगमुपाश्रित्य मच्च‍ित्त: सततं भव ॥ ५७ ॥",
+  "proposed_original": "चेतसा सर्वकर्माणि मयि संन्यस्य मत्परः ।\nबुद्धियोगमुपाश्रित्य मच्चित्तः सततं भव ॥१८- ५७॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/मोक्षसंन्यासयोगः rev 216850) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_18_58",
+  "gold_original": "मच्च‍ित्त: सर्वदुर्गाणि मत्प्रसादात्तरिष्यसि ।\nअथ चेत्त्वमहङ्कारान्न श्रोष्यसि विनङ्‍क्ष्यसि ॥ ५८ ॥",
+  "proposed_original": "मच्चित्तः सर्वदुर्गाणि मत्प्रसादात्तरिष्यसि ।\nअथ चेत्त्वमहंकारान्न श्रोष्यसि विनङ्क्ष्यसि ॥१८- ५८॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/मोक्षसंन्यासयोगः rev 216850) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_18_59",
+  "gold_original": "यदहङ्कारमाश्रित्य न योत्स्य इति मन्यसे ।\nमिथ्यैष व्यवसायस्ते प्रकृतिस्त्वां नियोक्ष्यति ॥ ५९ ॥",
+  "proposed_original": "यदहंकारमाश्रित्य न योत्स्य इति मन्यसे ।\nमिथ्यैष व्यवसायस्ते प्रकृतिस्त्वां नियोक्ष्यति ॥१८- ५९॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/मोक्षसंन्यासयोगः rev 216850) differs from gold after normalisation. Spelling only: anusvara vs homorganic nasal conjunct (e.g. सञ्जय/संजय); same words as Wikisource"
+ },
+ {
+  "verse_id": "bhagavad-gita_18_68",
+  "gold_original": "य इदं परमं गुह्यं मद्भ‍क्तेष्वभिधास्यति ।\nभक्तिं मयि परां कृत्वा मामेवैष्यत्यसंशय: ॥ ६८ ॥",
+  "proposed_original": "य इमं परमं गुह्यं मद्भक्तेष्वभिधास्यति ।\nभक्तिं मयि परां कृत्वा मामेवैष्यत्यसंशयः ॥१८- ६८॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/मोक्षसंन्यासयोगः rev 216850) differs from gold after normalisation. Wording/spelling differs. Diff: W 'म' vs G 'द'"
+ },
+ {
+  "verse_id": "bhagavad-gita_18_72",
+  "gold_original": "कच्च‍िदेतच्छ्रुतं पार्थ त्वयैकाग्रेण चेतसा ।\nकच्च‍िदज्ञानसम्मोह: प्रणष्टस्ते धनञ्जय ॥ ७२ ॥",
+  "proposed_original": "कच्चिदेतच्छ्रुतं पार्थ त्वयैकाग्रेण चेतसा ।\nकच्चिदज्ञानसंमोहः प्रनष्टस्ते धनंजय ॥१८- ७२॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/मोक्षसंन्यासयोगः rev 216850) differs from gold after normalisation. Wording/spelling differs. Diff: W 'न' vs G 'ण'"
+ },
+ {
+  "verse_id": "bhagavad-gita_18_73",
+  "gold_original": "नष्टो मोह: स्मृतिर्लब्धा त्वत्प्रसादान्मयाच्युत ।\nस्थितोऽस्मि गतसन्देह: करिष्ये वचनं तव ॥ ७३ ॥",
+  "proposed_original": "अर्जुन उवाच\nनष्टो मोहः स्मृतिर्लब्धा त्वत्प्रसादान्मयाच्युत ।\nस्थितोऽस्मि गतसन्देहः करिष्ये वचनं तव ॥१८- ७३॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/मोक्षसंन्यासयोगः rev 216850) differs from gold after normalisation. Speaker line (... उवाच) present in only one of gold and Wikisource; verse words equal. Diff: "
+ },
+ {
+  "verse_id": "bhagavad-gita_18_74",
+  "gold_original": "इत्यहं वासुदेवस्य पार्थस्य च महात्मन: ।\nसंवादमिममश्रौषमद्भुतं रोमहर्षणम् ॥ ७४ ॥",
+  "proposed_original": "सञ्जय उवाच\nइत्यहं वासुदेवस्य पार्थस्य च महात्मनः ।\nसंवादमिममश्रौषमद्भुतं रोमहर्षणम् ॥१८- ७४॥",
+  "reason": "Sanskrit Wikisource (page भगवद्गीता/मोक्षसंन्यासयोगः rev 216850) differs from gold after normalisation. Speaker line (... उवाच) present in only one of gold and Wikisource; verse words equal. Diff: "
+ }
+]

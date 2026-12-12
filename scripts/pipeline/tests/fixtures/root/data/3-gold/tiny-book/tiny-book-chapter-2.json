@@ -1,0 +1,39 @@
+[
+  {
+    "id": "tiny-book_2_1",
+    "chapter": 2,
+    "verse": 1,
+    "original": "सञ्जय उवाच ।",
+    "transliteration": "tr",
+    "translation": "old gen",
+    "meaning": "x — the spiritual principle or aspect; y",
+    "ai_metadata": {
+      "stats": {
+        "layers_count": 2
+      }
+    },
+    "layers": [
+      {
+        "author": "fake",
+        "author_name": "Fake Scholar",
+        "author_label": "Templated",
+        "lang": "en",
+        "type": "commentary",
+        "content": "generic text"
+      },
+      {
+        "author": "fake",
+        "author_name": "Fake Scholar",
+        "author_label": "Templated",
+        "lang": "hi",
+        "type": "commentary",
+        "content": "generic hi"
+      }
+    ],
+    "commentaries": {
+      "fake": {
+        "en": "generic"
+      }
+    }
+  }
+]

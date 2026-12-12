@@ -1,0 +1,44 @@
+{
+  "source_id": "gita-telang-1882-en",
+  "book": "bhagavad-gita",
+  "kind": "translation",
+  "lang": "en",
+  "author": "Kashinath Trimbak Telang",
+  "work": "The Bhagavadgita (translation)",
+  "edition": "Sacred Books of the East vol. 8, Oxford 1882",
+  "translator_or_editor": "K. T. Telang",
+  "year": 1882,
+  "licence": "public-domain",
+  "licence_evidence": "Published 1882; author died 1893; public domain worldwide. Transcription hosted at sacred-texts.com (archive.sacred-texts.com), robots.txt allows crawling (Disallow only /cgi-bin/ etc.).",
+  "urls": [
+    "https://archive.sacred-texts.com/hin/sbe08/index.htm",
+    "https://archive.sacred-texts.com/hin/sbe08/sbe0803.htm",
+    "https://archive.sacred-texts.com/hin/sbe08/sbe0804.htm",
+    "https://archive.sacred-texts.com/hin/sbe08/sbe0805.htm",
+    "https://archive.sacred-texts.com/hin/sbe08/sbe0806.htm",
+    "https://archive.sacred-texts.com/hin/sbe08/sbe0807.htm",
+    "https://archive.sacred-texts.com/hin/sbe08/sbe0808.htm",
+    "https://archive.sacred-texts.com/hin/sbe08/sbe0809.htm",
+    "https://archive.sacred-texts.com/hin/sbe08/sbe0810.htm",
+    "https://archive.sacred-texts.com/hin/sbe08/sbe0811.htm",
+    "https://archive.sacred-texts.com/hin/sbe08/sbe0812.htm",
+    "https://archive.sacred-texts.com/hin/sbe08/sbe0813.htm",
+    "https://archive.sacred-texts.com/hin/sbe08/sbe0814.htm",
+    "https://archive.sacred-texts.com/hin/sbe08/sbe0815.htm",
+    "https://archive.sacred-texts.com/hin/sbe08/sbe0816.htm",
+    "https://archive.sacred-texts.com/hin/sbe08/sbe0817.htm",
+    "https://archive.sacred-texts.com/hin/sbe08/sbe0818.htm",
+    "https://archive.sacred-texts.com/hin/sbe08/sbe0819.htm",
+    "https://archive.sacred-texts.com/hin/sbe08/sbe0820.htm"
+  ],
+  "parser": "scripts/sources/gita_telang_1882_en.py",
+  "retrieved_at": "2026-12-10T16:26:00Z",
+  "coverage": {
+    "expected": 700,
+    "records": 51,
+    "gold_ids_covered": 699,
+    "gaps": [
+      "bhagavad-gita_13_1-2 (Telang omits Arjuna's opening question, source 13.1)"
+    ]
+  }
+}

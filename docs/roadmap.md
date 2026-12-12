@@ -7,8 +7,8 @@
 | Measure | Value |
 |---|---|
 | Stage | Alpha: live at https://www.vishwa-vani.co.uk, but it shows content known to be wrong and has open P0 security items |
-| Tracked completion (v1.0, corrected vision, C1–C11 cumulative) | **43%** (4.75 of 11) |
-| MVP (C1–C6) | **42%** (2.5 of 6) |
+| Tracked completion (v1.0, corrected vision, C1–C11 cumulative) | **45%** (5.0 of 11) |
+| MVP (C1–C6) | **46%** (2.75 of 6) |
 | Verdict | Focus: core corpus and provenance first |
 | Method | Each capability in [`vision.md`](./vision.md) is scored 0 / 0.25 / 0.5 / 0.75 / 1 on code evidence only (0 absent; 0.25 stub or fake content; 0.5 real but not wired end to end or untested; 0.75 works with tests but has gaps; 1 done and shipped). Docs are not evidence. Content was measured on `data/3-gold` at commit `de542e8` |
 
@@ -18,7 +18,7 @@
 |---|---|---|---|---|---|
 | C1 | Reader: library → book → chapter → verse | M1 | 0.75 | `app/[text]/[chapter]/page.tsx`, `app/[text]/[chapter]/[verse]/page.tsx`, `lib/data-service.ts`; live 200. Gaps: soft 404s, no `lang` attributes, small tap targets | `REL-001`, `BUG-090`, `UX-304`, `UX-306`, `UX-307` |
 | C2 | Sourced translation per verse | M1 | 0.25 | Gita: 53 distinct translations for 700 verses; no source or licence field in shards or `lib/schema.ts` | `CONT-001`, `CONT-007`, `CONT-008` |
-| C3 | Attributed commentary or none | M1 | 0.25 | `components/shloka/verse-commentary-section.tsx` renders layers; 4,883 of 6,305 layers are templated | `CONT-006`, `CONT-005`, `CONT-008` |
+| C3 | Attributed commentary or none | M1 | 0.5 | `lib/commentary-guard.ts` hides the 4,883 templated layers (of 6,680 layers read) at load time, tested in `__tests__/lib-commentary-guard.test.ts`; UI shows "No sourced commentary yet". Gaps: the remaining layers are not verified as the real text of the named author, 220 BBT-derived layers (`CONT-005`) are not yet removed, no provenance | `CONT-006`, `CONT-005`, `CONT-008` |
 | C4 | Keyword search | M1 | 0.75 | `components/search/search-client.tsx` → `lib/lake.ts` → `app/api/lake/route.ts` (SQL `LIKE`); tests exist; no diacritic folding | `SEARCH-001` |
 | C5 | Hindi and Marathi verse translations | M1 | 0.25 | `messages/{en,hi,mr}.json` cover part of the UI; verse `translation` is English only | `LANG-001` |
 | C6 | Content gate in CI | M1 | 0.25 | `lib/engine/rules.ts` exists but reports 33/33 GOLD; `audit:*` scripts point at deleted files; not in `.github/workflows/ci-cd.yml` | `CONT-002`, `BUG-001`, `TEST-001` |

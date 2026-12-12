@@ -1,0 +1,5 @@
+url	retrieved_at	sha256	bytes
+https://archive.sacred-texts.com/hin/sbe01/sbe01176.htm	2026-12-10T16:26:21Z	d0bd8cda0bdb61c957eca0689f122ae3ea1f394cfc259f200711338977a005e6	11213
+https://archive.sacred-texts.com/hin/sbe01/sbe01177.htm	2026-12-10T16:26:23Z	301d778774bb048fad6d686897f7d7c6ba202111704d39b9c3432bdad71db4de	10519
+https://archive.sacred-texts.com/hin/sbe01/sbe01178.htm	2026-12-10T16:26:25Z	8e90eef0156b5499edea6b1d4df8829a5b8d3f9c79617a89686808395bd0b013	11481
+https://archive.sacred-texts.com/hin/sbe01/sbe01179.htm	2026-12-10T16:26:27Z	fc27cb516f962444760c871a5100243ca8f164421cd7d00bcabe4ccd6b846b5d	12789

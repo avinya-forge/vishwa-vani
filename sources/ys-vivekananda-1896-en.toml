@@ -1,0 +1,75 @@
+# Vivekananda, Raja-Yoga (1896), translation of the aphorisms. Parsing rules: written by qwen2.5-coder:7b (ENG-LOOP).
+# Numbering: aligned to Woods (engine/align.py), then reviewed by a person (lead, 11 Dec 2026):
+#   pada 3: Vivekananda 3.22 ('disappearance of words') has no gold verse; 3.23-3.56 -> gold 3.22-3.55 (checked).
+#   pada 4: the aligner put the gap at 4.19; corrected: Vivekananda omits gold 4.16; 4.16-4.18 -> gold 4.17-4.19.
+#   low-similarity pairs 3.32, 3.34, 3.41, 3.51, 4.27, 4.33 read by eye: correct.
+source_id = 'ys-vivekananda-1896-en'
+book = 'yoga-sutras'
+
+[[files]]
+path = 'data/1-bronze/yoga-sutras/ys-vivekananda-1896-en/pada-1.html'
+unit = 1
+url = 'https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Concentration:_Its_Spiritual_Uses'
+fetch = 'mediawiki-parse'
+
+[[files]]
+path = 'data/1-bronze/yoga-sutras/ys-vivekananda-1896-en/pada-2.html'
+unit = 2
+url = 'https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Concentration:_Its_Practice'
+fetch = 'mediawiki-parse'
+
+[[files]]
+path = 'data/1-bronze/yoga-sutras/ys-vivekananda-1896-en/pada-3.html'
+unit = 3
+url = 'https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Powers'
+fetch = 'mediawiki-parse'
+
+[[files]]
+path = 'data/1-bronze/yoga-sutras/ys-vivekananda-1896-en/pada-4.html'
+unit = 4
+url = 'https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence'
+fetch = 'mediawiki-parse'
+
+[record]
+kind = 'translation'
+lang = 'en'
+author = 'vivekananda'
+author_name = 'Swami Vivekananda'
+work = "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms"
+edition = 'Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource'
+year = 1896
+licence = 'public-domain'
+source_ref = 'Raja-Yoga, ch. {unit}, aphorism {v}; {url}'
+review = 'sampled'
+
+[slice]
+start = "<h1>PATANJALI'S YOGA APHORISMS</h1>"
+
+[blocks]
+regex = '<p>(.*?)</p>'
+
+[clean]
+remove = ['(?:&nbsp;|\s)*<A NAME="fr_\d+"></A><A HREF="#fn_\d+"><FONT SIZE="1">\d+</FONT></A>']
+steps = ['strip_tags', 'html_unescape', 'nbsp', 'nfc', 'collapse_ws']
+
+[[skip]]
+clean_fullmatch = 'p\. \d+( p\. \d+)*'
+
+[verse]
+start = '^(\d+)\. (.*)$'
+sequential = true
+continuation = '^(\[paragraph continues\]|[a-z])'
+continuation_strip = '\[paragraph continues\] '
+max_continuations = 1
+stop_after = 195
+keep = 'start'
+
+[mapping]
+type = 'table'
+table = { "1.1" = 'yoga-sutras_1_1', "1.2" = 'yoga-sutras_1_2', "1.3" = 'yoga-sutras_1_3', "1.4" = 'yoga-sutras_1_4', "1.5" = 'yoga-sutras_1_5', "1.6" = 'yoga-sutras_1_6', "1.7" = 'yoga-sutras_1_7', "1.8" = 'yoga-sutras_1_8', "1.9" = 'yoga-sutras_1_9', "1.10" = 'yoga-sutras_1_10', "1.11" = 'yoga-sutras_1_11', "1.12" = 'yoga-sutras_1_12', "1.13" = 'yoga-sutras_1_13', "1.14" = 'yoga-sutras_1_14', "1.15" = 'yoga-sutras_1_15', "1.16" = 'yoga-sutras_1_16', "1.17" = 'yoga-sutras_1_17', "1.18" = 'yoga-sutras_1_18', "1.19" = 'yoga-sutras_1_19', "1.20" = 'yoga-sutras_1_20', "1.21" = 'yoga-sutras_1_21', "1.22" = 'yoga-sutras_1_22', "1.23" = 'yoga-sutras_1_23', "1.24" = 'yoga-sutras_1_24', "1.25" = 'yoga-sutras_1_25', "1.26" = 'yoga-sutras_1_26', "1.27" = 'yoga-sutras_1_27', "1.28" = 'yoga-sutras_1_28', "1.29" = 'yoga-sutras_1_29', "1.30" = 'yoga-sutras_1_30', "1.31" = 'yoga-sutras_1_31', "1.32" = 'yoga-sutras_1_32', "1.33" = 'yoga-sutras_1_33', "1.34" = 'yoga-sutras_1_34', "1.35" = 'yoga-sutras_1_35', "1.36" = 'yoga-sutras_1_36', "1.37" = 'yoga-sutras_1_37', "1.38" = 'yoga-sutras_1_38', "1.39" = 'yoga-sutras_1_39', "1.40" = 'yoga-sutras_1_40', "1.41" = 'yoga-sutras_1_41', "1.42" = 'yoga-sutras_1_42', "1.43" = 'yoga-sutras_1_43', "1.44" = 'yoga-sutras_1_44', "1.45" = 'yoga-sutras_1_45', "1.46" = 'yoga-sutras_1_46', "1.47" = 'yoga-sutras_1_47', "1.48" = 'yoga-sutras_1_48', "1.49" = 'yoga-sutras_1_49', "1.50" = 'yoga-sutras_1_50', "1.51" = 'yoga-sutras_1_51', "2.1" = 'yoga-sutras_2_1', "2.2" = 'yoga-sutras_2_2', "2.3" = 'yoga-sutras_2_3', "2.4" = 'yoga-sutras_2_4', "2.5" = 'yoga-sutras_2_5', "2.6" = 'yoga-sutras_2_6', "2.7" = 'yoga-sutras_2_7', "2.8" = 'yoga-sutras_2_8', "2.9" = 'yoga-sutras_2_9', "2.10" = 'yoga-sutras_2_10', "2.11" = 'yoga-sutras_2_11', "2.12" = 'yoga-sutras_2_12', "2.13" = 'yoga-sutras_2_13', "2.14" = 'yoga-sutras_2_14', "2.15" = 'yoga-sutras_2_15', "2.16" = 'yoga-sutras_2_16', "2.17" = 'yoga-sutras_2_17', "2.18" = 'yoga-sutras_2_18', "2.19" = 'yoga-sutras_2_19', "2.20" = 'yoga-sutras_2_20', "2.21" = 'yoga-sutras_2_21', "2.22" = 'yoga-sutras_2_22', "2.23" = 'yoga-sutras_2_23', "2.24" = 'yoga-sutras_2_24', "2.25" = 'yoga-sutras_2_25', "2.26" = 'yoga-sutras_2_26', "2.27" = 'yoga-sutras_2_27', "2.28" = 'yoga-sutras_2_28', "2.29" = 'yoga-sutras_2_29', "2.30" = 'yoga-sutras_2_30', "2.31" = 'yoga-sutras_2_31', "2.32" = 'yoga-sutras_2_32', "2.33" = 'yoga-sutras_2_33', "2.34" = 'yoga-sutras_2_34', "2.35" = 'yoga-sutras_2_35', "2.36" = 'yoga-sutras_2_36', "2.37" = 'yoga-sutras_2_37', "2.38" = 'yoga-sutras_2_38', "2.39" = 'yoga-sutras_2_39', "2.40" = 'yoga-sutras_2_40', "2.41" = 'yoga-sutras_2_41', "2.42" = 'yoga-sutras_2_42', "2.43" = 'yoga-sutras_2_43', "2.44" = 'yoga-sutras_2_44', "2.45" = 'yoga-sutras_2_45', "2.46" = 'yoga-sutras_2_46', "2.47" = 'yoga-sutras_2_47', "2.48" = 'yoga-sutras_2_48', "2.49" = 'yoga-sutras_2_49', "2.50" = 'yoga-sutras_2_50', "2.51" = 'yoga-sutras_2_51', "2.52" = 'yoga-sutras_2_52', "2.53" = 'yoga-sutras_2_53', "2.54" = 'yoga-sutras_2_54', "2.55" = 'yoga-sutras_2_55', "3.1" = 'yoga-sutras_3_1', "3.2" = 'yoga-sutras_3_2', "3.3" = 'yoga-sutras_3_3', "3.4" = 'yoga-sutras_3_4', "3.5" = 'yoga-sutras_3_5', "3.6" = 'yoga-sutras_3_6', "3.7" = 'yoga-sutras_3_7', "3.8" = 'yoga-sutras_3_8', "3.9" = 'yoga-sutras_3_9', "3.10" = 'yoga-sutras_3_10', "3.11" = 'yoga-sutras_3_11', "3.12" = 'yoga-sutras_3_12', "3.13" = 'yoga-sutras_3_13', "3.14" = 'yoga-sutras_3_14', "3.15" = 'yoga-sutras_3_15', "3.16" = 'yoga-sutras_3_16', "3.17" = 'yoga-sutras_3_17', "3.18" = 'yoga-sutras_3_18', "3.19" = 'yoga-sutras_3_19', "3.20" = 'yoga-sutras_3_20', "3.21" = 'yoga-sutras_3_21', "3.23" = 'yoga-sutras_3_22', "3.24" = 'yoga-sutras_3_23', "3.25" = 'yoga-sutras_3_24', "3.26" = 'yoga-sutras_3_25', "3.27" = 'yoga-sutras_3_26', "3.28" = 'yoga-sutras_3_27', "3.29" = 'yoga-sutras_3_28', "3.30" = 'yoga-sutras_3_29', "3.31" = 'yoga-sutras_3_30', "3.32" = 'yoga-sutras_3_31', "3.33" = 'yoga-sutras_3_32', "3.34" = 'yoga-sutras_3_33', "3.35" = 'yoga-sutras_3_34', "3.36" = 'yoga-sutras_3_35', "3.37" = 'yoga-sutras_3_36', "3.38" = 'yoga-sutras_3_37', "3.39" = 'yoga-sutras_3_38', "3.40" = 'yoga-sutras_3_39', "3.41" = 'yoga-sutras_3_40', "3.42" = 'yoga-sutras_3_41', "3.43" = 'yoga-sutras_3_42', "3.44" = 'yoga-sutras_3_43', "3.45" = 'yoga-sutras_3_44', "3.46" = 'yoga-sutras_3_45', "3.47" = 'yoga-sutras_3_46', "3.48" = 'yoga-sutras_3_47', "3.49" = 'yoga-sutras_3_48', "3.50" = 'yoga-sutras_3_49', "3.51" = 'yoga-sutras_3_50', "3.52" = 'yoga-sutras_3_51', "3.53" = 'yoga-sutras_3_52', "3.54" = 'yoga-sutras_3_53', "3.55" = 'yoga-sutras_3_54', "3.56" = 'yoga-sutras_3_55', "4.1" = 'yoga-sutras_4_1', "4.2" = 'yoga-sutras_4_2', "4.3" = 'yoga-sutras_4_3', "4.4" = 'yoga-sutras_4_4', "4.5" = 'yoga-sutras_4_5', "4.6" = 'yoga-sutras_4_6', "4.7" = 'yoga-sutras_4_7', "4.8" = 'yoga-sutras_4_8', "4.9" = 'yoga-sutras_4_9', "4.10" = 'yoga-sutras_4_10', "4.11" = 'yoga-sutras_4_11', "4.12" = 'yoga-sutras_4_12', "4.13" = 'yoga-sutras_4_13', "4.14" = 'yoga-sutras_4_14', "4.15" = 'yoga-sutras_4_15', "4.16" = 'yoga-sutras_4_17', "4.17" = 'yoga-sutras_4_18', "4.18" = 'yoga-sutras_4_19', "4.19" = 'yoga-sutras_4_20', "4.20" = 'yoga-sutras_4_21', "4.21" = 'yoga-sutras_4_22', "4.22" = 'yoga-sutras_4_23', "4.23" = 'yoga-sutras_4_24', "4.24" = 'yoga-sutras_4_25', "4.25" = 'yoga-sutras_4_26', "4.26" = 'yoga-sutras_4_27', "4.27" = 'yoga-sutras_4_28', "4.28" = 'yoga-sutras_4_29', "4.29" = 'yoga-sutras_4_30', "4.30" = 'yoga-sutras_4_31', "4.31" = 'yoga-sutras_4_32', "4.32" = 'yoga-sutras_4_33', "4.33" = 'yoga-sutras_4_34' }
+
+[source]
+translator_or_editor = "Swami Vivekananda"
+licence_evidence = "Raja Yoga, first published New York 1896 (Longmans, Green). Swami Vivekananda died 4 July 1902: public domain worldwide (US: published before 1929; UK/EU/India: author dead more than 70 years). Text taken from the English Wikisource transcription of The Complete Works of Swami Vivekananda vol. 1; a faithful transcription of a public-domain text adds no new copyright. Wikisource revision ids are recorded in SOURCE_FILES.txt."
+gap_reason = "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+notes = "Numbering aligned to Woods 1914 by engine/align.py and reviewed by a person; see the config header."

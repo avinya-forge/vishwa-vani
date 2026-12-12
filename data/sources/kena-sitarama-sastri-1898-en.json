@@ -1,0 +1,28 @@
+{
+ "source_id": "kena-sitarama-sastri-1898-en",
+ "book": "kena-upanishad",
+ "kind": "commentary",
+ "lang": "en",
+ "author": "Sri Sankara (English translation of the commentary)",
+ "work": "The Upanishads and Sri Sankara's Commentary, vol. 1 (Isa, Kena, Mundaka): Kenopanishad",
+ "edition": "Madras: V. C. Seshacharri, G. A. Natesan & Co. printers, 1898 (OCR of Digital Library of India scan)",
+ "translator_or_editor": "S. Sitarama Sastri",
+ "year": 1898,
+ "licence": "public-domain",
+ "licence_evidence": "Published 1898 in Madras; archive.org/DLI metadata dc.rights: 'Out_of_copyright'; pre-1929 publication.",
+ "urls": [
+  "https://archive.org/details/in.ernet.dli.2015.106209",
+  "https://archive.org/download/in.ernet.dli.2015.106209/2015.106209.Upanishads-And-Sri-Sankaras-Commentary-Vol1_djvu.txt"
+ ],
+ "retrieved_at": "2026-12-10T16:27:09Z",
+ "parser": "scripts/sources/kena_sitarama_sastri_1898_en.py",
+ "coverage": {
+  "expected": 35,
+  "records": 27,
+  "gaps": [
+   "Sastri numbers 34 mantras; he merges only Kh1.3+1.4 into his (3): record on 1_3 with covers [1_3,1_4]",
+   "Sastri gives no commentary between translations (16)-(19), (20)-(23) and (24)-(25): one commentary follows each run, stored on the first verse of the run with covers (1_17..1_20, 1_21..1_24, 1_25..1_26). The 27 records cover all 35 verses",
+   "OCR is noisy (e.g. 'tlie', 'Atmcm'); no wording corrected"
+  ]
+ }
+}

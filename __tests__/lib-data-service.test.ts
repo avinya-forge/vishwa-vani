@@ -110,7 +110,7 @@ describe('VedicDataService', () => {
 
   describe('enrichVerses() — private helpers via enriched output', () => {
     const makeVerse = (overrides: Record<string, unknown> = {}) => ({
-      id: 'test.1.1',
+      id: 'test.1.1', verse: 1,
       original: 'ॐ',
       transliteration: 'om',
       layers: [
@@ -194,6 +194,40 @@ describe('VedicDataService', () => {
       injectVerseViaFs(makeVerse({ original: 'something else' }))
       result = await vedicDataService.getChapterData('bhagavad-gita', 15, { includeAI: true })
       expect(result?.verses[0].aiContext?.emotionalTone).toBe('philosophical')
+    })
+
+    it('hides a placeholder layer and a templated layer, keeps a real one (CONT-006)', async () => {
+      const templated = Array.from({ length: 5 }, (_, i) => ({
+        type: 'commentary', lang: 'en', author: 'vyasa',
+        content: `Templated opening shared by many verses, number ${i}.`,
+      }))
+      const verses = [
+        makeVerse({
+          id: 'test.1.1', verse: 1,
+          layers: [
+            { type: 'commentary', lang: 'en', author: 'test', content: 'Real commentary written by this author.' },
+            { type: 'commentary', lang: 'en', author: 'max_muller', content: 'Translation text from public domain source for Ken 1.1' },
+            templated[0],
+          ],
+        }),
+        ...templated.slice(1).map((l, i) => makeVerse({ id: `test.1.${i + 2}`, verse: i + 2, layers: [l] })),
+      ]
+      ;(fs.promises.readFile as jest.Mock)
+        .mockResolvedValueOnce(GOLD_MANIFEST)
+        .mockResolvedValueOnce(GOLD_MANIFEST)
+        .mockResolvedValueOnce(JSON.stringify(verses))
+      ;(fs.promises.access as jest.Mock).mockResolvedValueOnce(undefined)
+
+      const result = await vedicDataService.getChapterData('bhagavad-gita', 16)
+      expect(result?.verses[0].layers.map((l) => l.author)).toEqual(['test'])
+      expect(result?.verses[1].layers).toEqual([])
+      expect(result?.verses[1].uiMetadata?.hasCommentary).toBe(false)
+    })
+
+    it('does not use filler word-meanings as the translation (CONT-007)', async () => {
+      injectVerseViaFs(makeVerse({ layers: [], meaning: 'dharma — the spiritual principle or aspect; kṣetre — in the field' }))
+      const result = await vedicDataService.getChapterData('bhagavad-gita', 17)
+      expect(result?.verses[0].translation).toBeUndefined()
     })
   })
 })

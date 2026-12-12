@@ -1,0 +1,33 @@
+{
+  "source_id": "gita-ramanuja-bhashya-sa",
+  "book": "bhagavad-gita",
+  "kind": "commentary",
+  "lang": "sa",
+  "script": "iast",
+  "author": "Ramanujacharya",
+  "work": "Bhagavadgita-bhashya (Ramanuja)",
+  "edition": "GRETIL e-text, input by Sadanori Ishitobi (from ramgbhau.htm), TEI 2020-07-31; IAST (printed edition unknown)",
+  "translator_or_editor": "GRETIL (Gottingen Register of Electronic Texts in Indian Languages)",
+  "year": null,
+  "period": "c. 11th-12th century CE",
+  "licence": "not-allowed",
+  "licence_evidence": "GRETIL header licence (read 2026-12-10): 'This e-text was provided to GRETIL in good faith that no copyright rights have been infringed ... Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.' Printed edition: NOT NAMED. The GRETIL header Source field is '-.' and the TEI sourceDesc/bibl is empty (checked in the TEI XML https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAnuja-bhagavadgItAbhASya.xml); the legacy header names only the input group (Sadanori Ishitobi, downloaded 22.12.2002, file ramgbhau.htm). No title, editor, place or year is given, and web searches did not identify the edition. Editor death year: unknown (no editor known). Classification (c): unknown edition. The text could derive from a modern critical or twentieth-century printed edition with editorial copyright. Conclusion: not-allowed; silver file, bronze text and report removed from this branch. Re-open if the edition is identified as pre-1929 or the editor as dead more than 70 years.",
+  "urls": [
+    "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_rAmAnuja-bhagavadgItAbhASya.txt"
+  ],
+  "retrieved_at": "2026-12-10T16:25:19Z",
+  "parser": "scripts/sources/gita_sanskrit_commentaries_gretil.py",
+  "coverage": {
+    "expected": 700,
+    "records": 607,
+    "gold_ids_covered": 694,
+    "gaps": [
+      "bhagavad-gita_6_20-23",
+      "bhagavad-gita_13_1-2",
+      "bhagavad-gita_14_15",
+      "bhagavad-gita_18_36",
+      "bhagavad-gita_18_44",
+      "bhagavad-gita_18_47"
+    ]
+  }
+}

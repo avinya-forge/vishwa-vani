@@ -6,7 +6,7 @@
 
 **Vishwa-Vani** is a high-performance, open-source digital sanctuary for exploring the vast depth of Vedic literature. Built with an unwavering focus on accessibility, clean UI, and performance, it combines ancient wisdom with Next.js 16 (Turbopack), React Server Components, and embedded AI.
 
-> **Status (10 Dec 2026):** Alpha · v1.0 43% · MVP 42% · verdict Focus. See [docs/roadmap.md](docs/roadmap.md).
+> **Status (10 Dec 2026):** Alpha · v1.0 45% · MVP 46% · verdict Focus. See [docs/roadmap.md](docs/roadmap.md).
 
 ---
 

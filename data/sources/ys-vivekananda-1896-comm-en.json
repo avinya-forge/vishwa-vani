@@ -1,0 +1,111 @@
+{
+  "source_id": "ys-vivekananda-1896-comm-en",
+  "book": "yoga-sutras",
+  "kind": "commentary",
+  "lang": "en",
+  "author": "Swami Vivekananda",
+  "work": "Raja-Yoga, Part II: Patanjali's Yoga Aphorisms (Vivekananda's comment)",
+  "edition": "Raja Yoga (New York, 1896); Complete Works vol. 1, via en.wikisource",
+  "translator_or_editor": "Swami Vivekananda",
+  "year": 1896,
+  "licence": "public-domain",
+  "licence_evidence": "Raja Yoga, first published New York 1896 (Longmans, Green). Swami Vivekananda died 4 July 1902: public domain worldwide (US: published before 1929; UK/EU/India: author dead more than 70 years). Text taken from the English Wikisource transcription of The Complete Works of Swami Vivekananda vol. 1; a faithful transcription of a public-domain text adds no new copyright. Wikisource revision ids are recorded in SOURCE_FILES.txt.",
+  "urls": [
+    "https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Concentration:_Its_Spiritual_Uses",
+    "https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Concentration:_Its_Practice",
+    "https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Powers",
+    "https://en.wikisource.org/w/api.php?action=parse&prop=text|revid&format=json&formatversion=2&page=The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Independence"
+  ],
+  "retrieved_at": "2026-12-10T22:34:11Z",
+  "parser": "sources/ys-vivekananda-1896-comm-en.toml (scripts/pipeline/run_source.py)",
+  "coverage": {
+    "expected": 195,
+    "records": 174,
+    "gaps": [
+      {
+        "verse_id": "yoga-sutras_1_1",
+        "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+      },
+      {
+        "verse_id": "yoga-sutras_1_21",
+        "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+      },
+      {
+        "verse_id": "yoga-sutras_1_22",
+        "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+      },
+      {
+        "verse_id": "yoga-sutras_1_23",
+        "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+      },
+      {
+        "verse_id": "yoga-sutras_1_47",
+        "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+      },
+      {
+        "verse_id": "yoga-sutras_1_5",
+        "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+      },
+      {
+        "verse_id": "yoga-sutras_1_6",
+        "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+      },
+      {
+        "verse_id": "yoga-sutras_2_14",
+        "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+      },
+      {
+        "verse_id": "yoga-sutras_2_29",
+        "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+      },
+      {
+        "verse_id": "yoga-sutras_2_42",
+        "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+      },
+      {
+        "verse_id": "yoga-sutras_3_15",
+        "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+      },
+      {
+        "verse_id": "yoga-sutras_3_23",
+        "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+      },
+      {
+        "verse_id": "yoga-sutras_3_26",
+        "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+      },
+      {
+        "verse_id": "yoga-sutras_3_27",
+        "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+      },
+      {
+        "verse_id": "yoga-sutras_3_28",
+        "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+      },
+      {
+        "verse_id": "yoga-sutras_3_29",
+        "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+      },
+      {
+        "verse_id": "yoga-sutras_3_34",
+        "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+      },
+      {
+        "verse_id": "yoga-sutras_3_36",
+        "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+      },
+      {
+        "verse_id": "yoga-sutras_4_16",
+        "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+      },
+      {
+        "verse_id": "yoga-sutras_4_17",
+        "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+      },
+      {
+        "verse_id": "yoga-sutras_4_28",
+        "reason": "no aphorism or comment at this place in Vivekananda's edition (see the numbering notes at the top of the config)"
+      }
+    ]
+  }
+}

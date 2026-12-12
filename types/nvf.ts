@@ -2,6 +2,17 @@ export type NVFLayerType = 'commentary' | 'translation' | 'meaning' | 'translite
 
 export type NVFLang = 'en' | 'hi' | 'mr' | 'sa' | 'san';
 
+export interface NVFSource {
+  source_id: string;
+  work?: string;
+  edition?: string;
+  translator_or_editor?: string;
+  year?: number | string;
+  licence?: string;
+  /** Page, section or URL inside the edition. */
+  source_ref?: string;
+}
+
 export interface NVFLayer {
   author: string;
   type: NVFLayerType;
@@ -11,6 +22,15 @@ export interface NVFLayer {
   author_bio?: string;
   author_label?: string;
   author_icon?: string;
+  /** Provenance of a sourced layer (docs/data-pipeline.md section 8). */
+  source?: NVFSource;
+  review?: string;
+  /** Verse ids a passage applies to; stored once, on the first verse. */
+  covers?: string[];
+  /** Set by the data service on a verse that shows a layer stored on another verse; holds that verse id. */
+  inherited_from?: string;
+  /** Script of the content, e.g. "iast" (Roman letters, display as is). */
+  script?: string;
 }
 
 export interface NVFVerse {
