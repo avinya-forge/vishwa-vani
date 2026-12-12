@@ -1,0 +1,6 @@
+url=https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_IzopaniSad-or-IzAvAsyopaniSadkANva-recension-comm.txt
+file=sa_IzopaniSad-or-IzAvAsyopaniSadkANva-recension-comm.txt
+retrieved_at=2026-12-10T16:25:58Z
+sha256=898a602072db9ae95673eb8da6a3a5b26b213501192413f2bd1d7fdfb9a7ada8
+bytes=28323
+

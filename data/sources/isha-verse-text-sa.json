@@ -1,0 +1,23 @@
+{
+  "source_id": "isha-verse-text-sa",
+  "book": "isha-upanishad",
+  "kind": "verse_text",
+  "lang": "sa",
+  "author": "Isha Upanishad (Kanva recension), GRETIL / Sansknet",
+  "work": "Isopanisad (Isavasyopanisad), Kanva recension, mula text (checked against Limaye-Vadekar, Eighteen Principal Upanisads vol. 1, Poona 1958)",
+  "edition": "GRETIL e-text, plain-text transformation, version 2020-07-31 (input: Sansknet Project)",
+  "translator_or_editor": "Sansknet Project; GRETIL",
+  "year": 2020,
+  "licence": "public-domain-work-digital-edition-terms-checked",
+  "licence_evidence": "GRETIL file header (Licence): \"This e-text was provided to GRETIL in good faith that no copyright rights have been infringed. If anyone wishes to assert copyright over this file, please contact the GRETIL management ... The file will be immediately removed pending resolution of the claim. Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.\" The work (Isha Upanishad and the bhashya ascribed to Shankara) is ancient and in the public domain; the digital edition carries CC BY-NC-SA 4.0 (attribution, NON-COMMERCIAL, share-alike). OWNER DECISION NEEDED if the app is or may become commercial. Attribution: Sansknet Project data entry, GRETIL (SUB Goettingen), file version 2020-07-31.",
+  "urls": [
+    "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_IzopaniSad-or-IzAvAsyopaniSadkANva-recension-comm.txt"
+  ],
+  "retrieved_at": "2026-12-10T16:25:58Z",
+  "parser": "scripts/sources/isha_verse_text_sa.py",
+  "coverage": {
+    "expected": 19,
+    "records": 19,
+    "gaps": []
+  }
+}
