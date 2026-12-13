@@ -10,7 +10,7 @@
 - start: `npm run start`
 - test: `npm run test`
 - lint: `npm run lint`
-- Top-level folders: `__tests__/`, `app/`, `components/`, `core/`, `data/`, `design-system/`, `docs/`, `i18n/`, `lib/`, `messages/`, `public/`, `scripts/`, `test-results/`, `types/`, `utils/`
+- Top-level folders: `__tests__/`, `app/`, `components/`, `data/` (including `data/private/`), `design-system/`, `docs/`, `i18n/`, `lib/`, `messages/`, `public/` (static files only), `scripts/`, `sources/` (run-source configs), `types/`, `utils/`
 - Code style for this repo: [`docs/code-style.md`](docs/code-style.md)
 - See [`docs/vision.md`](docs/vision.md)
 - **Before any data work on a book:** read [`docs/data-checklist.md`](docs/data-checklist.md) (the stage checks) and the book's row in [`docs/backlog-books.md`](docs/backlog-books.md) (its stage and next open check). A book moves up only when every check passes. Agents never tick a `manual_signoff` line in `data/quality/signoff.json`.

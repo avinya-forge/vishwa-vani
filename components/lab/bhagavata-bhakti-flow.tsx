@@ -195,7 +195,7 @@ export default function BhagavataBhaktiFlow() {
               {currentData.description}
             </p>
 
-            <div className="mt-6 p-4 rounded-xl bg-gradient-to-br from-orange-50 to-amber-50 dark:from-stone-900 dark:to-orange-900/10 border border-orange-100 dark:border-orange-800/30">
+            <div className="mt-6 p-4 rounded-xl border border-orange-100 dark:border-orange-800/30 bg-orange-50">
               <div className="flex items-start gap-3">
                 <Sparkles className="text-orange-700 mt-1 flex-shrink-0" size={20} />
                 <div>

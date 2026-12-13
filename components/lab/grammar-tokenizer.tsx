@@ -110,7 +110,7 @@ export default function GrammarTokenizer() {
                 </div>
                 <div className="flex-1">
                   <div className="text-[9px] uppercase tracking-widest text-orange-700 font-black mb-1">{item.pos}</div>
-                  <div className="text-[10px] text-stone-500 dark:text-stone-400 font-medium leading-relaxed italic font-serif ">{item.meaning}</div>
+                  <div className="text-[10px] text-stone-500 dark:text-stone-400 font-medium leading-relaxed italic font-serif">{item.meaning}</div>
                 </div>
               </div>
             ))}

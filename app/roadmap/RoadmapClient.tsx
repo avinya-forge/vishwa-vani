@@ -147,8 +147,6 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
   return (
     <div className="min-h-screen bg-[#FDFBF7] dark:bg-[#1C1917] py-12 selection:bg-orange-500/20 relative overflow-hidden">
       {/* Ambient background glows for Glass UI */}
-      <div className="absolute top-[-10%] left-[-10%] w-[60vw] h-[60vw] bg-orange-200/20 dark:bg-orange-900/20 rounded-full blur-[100px] pointer-events-none mix-blend-multiply dark:mix-blend-lighten" />
-      <div className="absolute bottom-[-20%] right-[-10%] w-[50vw] h-[50vw] bg-amber-200/20 dark:bg-stone-800/40 rounded-full blur-[120px] pointer-events-none mix-blend-multiply dark:mix-blend-lighten" />
 
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 relative z-10">
         {/* Header section */}
@@ -158,7 +156,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
             Roadmap & Standard Scriptural Metrics
           </div>
           <h1 className="text-5xl sm:text-6xl font-serif font-black text-stone-900 dark:text-stone-100 leading-tight mb-6 tracking-tight">
-            Our Scriptural <span className="bg-gradient-to-r from-orange-600 to-amber-500 bg-clip-text text-transparent">Pipeline</span>
+            Our Scriptural <span className="text-orange-700">Pipeline</span>
           </h1>
           <p className="text-stone-600 dark:text-stone-400 font-serif text-lg leading-relaxed max-w-2xl mx-auto">
             Vishwa-Vani measures progress by rigorous unit standards: lowest atomic unit is the <strong>Shloka</strong>, grouped into <strong>Chapters</strong>, compiled into complete <strong>Books</strong> across two distinct pools.
@@ -384,7 +382,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
         </div>
 
         {/* OWASP Application Security & LLM Integrity Certification */}
-        <div className="mb-16 bg-gradient-to-r from-stone-900 to-stone-950 text-white rounded-3xl p-6 sm:p-8 shadow-xl border border-stone-800 relative overflow-hidden">
+        <div className="mb-16 text-white rounded-3xl p-6 sm:p-8 shadow-xl border border-stone-800 relative overflow-hidden bg-stone-900">
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 relative z-10">
             <div className="max-w-xl">
               <div className="inline-flex items-center gap-2 mb-3 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 text-[10px] font-black uppercase tracking-widest">
@@ -641,7 +639,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
                             </div>
                             <div className="w-full h-1.5 bg-stone-200 dark:bg-stone-800 rounded-full overflow-hidden">
                               <div
-                                className="h-full bg-gradient-to-r from-orange-500 to-amber-400 rounded-full transition-all duration-700"
+                                className="h-full rounded-full transition-all duration-700 bg-orange-500"
                                 style={{ width: `${Math.max(4, completeness)}%` }}
                               />
                             </div>

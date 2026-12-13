@@ -15,7 +15,7 @@ description: Project rules — loaded every session
 ## 📋 Standardized SDLC Process (Agent Rules)
 
 ### 1. Session Bootstrap & State Analysis
-- Read and analyze .state to resume from the last session.
+- Read `docs/PROJECT_STATUS.md` and `docs/backlog.md` to resume.
 - Assess the amount of work completed in the current iteration. If the current work is not yet substantial (e.g., less than 50 LOC or simple tweaks), **continue looping and executing tasks** until a meaningful, high-value work unit is achieved.
 - Sync backlog with the vision.
 - **Sequenced Skill Activation**: Load and evaluate skills in the correct execution order:
@@ -29,9 +29,8 @@ description: Project rules — loaded every session
 - Refine design, code, and tests in a loop.
 - Maintain **0 Bugs** and **95%+ Unit Test Coverage**.
 - Optimize token usage by leveraging the headroom CLI context compressor.
-- Log all executed skills into the .state file's skills_used log for session transparency.
 
 ### 3. Task Completion & Metric Updates
 - Move completed tasks to release notes.
-- Update .state and .status files with updated LOC, coverage, and completion percentages.
+- Update `docs/PROJECT_STATUS.md` through `scripts/pipeline/project_status.py --milestone` when a milestone is reached (not on every change).
 - Commit on a feature branch and open a pull request; a human merges. Do not push to `main` (see the workspace rules in `AGENTS.md`).

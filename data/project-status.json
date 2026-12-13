@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "as_of": "2026-12-13",
-  "milestone": "13 Dec 2026: fix stream ready on PR #199 (not deployed yet)",
+  "milestone": "13 Dec 2026: cleanup and backlog reorganised (fix stream on PR #199, not deployed)",
   "version": "1.1.0",
   "books": {
     "total": 33,
@@ -16,23 +16,23 @@
       "GOLD": 0,
       "SILVER": 35,
       "BRONZE": 0,
-      "DRAFT": 1325,
+      "DRAFT": 1313,
       "NOT STARTED": 0
     },
     "gold": [],
     "gold_verses": 0,
-    "verses_served": 1360,
+    "verses_served": 1348,
     "verses_verified": 35
   },
   "labs": {
     "count": 31
   },
   "backlog": {
-    "items": 145,
+    "items": 146,
     "done": 15,
     "in_branch": 49,
     "blocked": 1,
-    "open": 80,
+    "open": 81,
     "other": 0
   },
   "sources": {

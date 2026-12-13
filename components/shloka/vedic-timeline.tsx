@@ -51,7 +51,6 @@ export default function VedicTimeline({ slug }: { slug: string }) {
             </div>
             
             {/* Background Texture & Shimmer */}
-            <div className="absolute top-0 right-0 w-64 h-full bg-orange-600/5 blur-3xl rounded-full -mr-32 pointer-events-none group-hover:bg-orange-600/10 transition-colors" />
         </div>
     )
 }

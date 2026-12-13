@@ -47,7 +47,7 @@ Vishwa-Vani maintains a strictly organized, single-source-of-truth documentation
 
 1. **[Backlog](./docs/backlog.md)** and **[Roadmap](./docs/roadmap.md)**: one ranked register of every open item, grouped into releases R0–R4. Retired items are in the [archive](./docs/backlog-archive.md).
 2. **[Architecture Blueprint](./docs/architecture.md)**: The technical blueprint explaining how the Brain, Data Engine, and UI layers interact.
-3. **[Massive Data Architecture (ADR-004)](./docs/ADR-004-Massive-Data-Architecture.md)**: Decisions on handling the 10GB dataset scaling via Oracle/Turso/CDN decoupling.
+3. **[Massive Data Architecture (ADR-004)](./docs/adr/ADR-004-Massive-Data-Architecture.md)**: Decisions on handling the 10GB dataset scaling via Oracle/Turso/CDN decoupling.
 4. **[Data Pipeline Guide](./docs/data-pipeline.md)**: Instructions on how books are processed from raw text (Bronze) to SQLite (Gold).
 5. **[Project Status](./docs/PROJECT_STATUS.md)** (generated from `data/project-status.json` by `scripts/pipeline/project_status.py`, at milestones only) and **[Release Notes](./docs/release-notes.md)**.
 6. **AI agent rules**: [`AGENTS.md`](./AGENTS.md) (loaded by `CLAUDE.md`).

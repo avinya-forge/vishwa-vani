@@ -191,7 +191,7 @@ export default function AdminTerminalPage() {
             <button
               onClick={() => handleRunOnboard(topFiveCandidates.map(c => c.slug))}
               disabled={isRunning}
-              className="px-4 py-2 bg-gradient-to-r from-orange-600 to-amber-600 hover:from-orange-500 hover:to-amber-500 text-white font-mono text-xs font-bold rounded-lg transition-all shadow-lg shadow-orange-950/50 disabled:opacity-50 flex items-center gap-2"
+              className="px-4 py-2 text-white font-mono text-xs font-bold rounded-lg transition-all shadow-lg shadow-orange-950/50 disabled:opacity-50 flex items-center gap-2 bg-orange-600"
             >
               <span>🚀</span>
               <span>{isRunning ? 'Engine Running...' : 'Onboard Top 5 Books (Batch)'}</span>

@@ -26,8 +26,6 @@ export default function DeveloperPage() {
   return (
     <div className="min-h-screen bg-[#FDFBF7] dark:bg-[#1C1917] py-16 selection:bg-orange-500/20">
       {/* Ambient background glows */}
-      <div className="absolute top-0 left-0 w-[600px] h-[600px] bg-orange-100/30 dark:bg-orange-950/5 rounded-full blur-[100px] pointer-events-none" />
-      <div className="absolute top-[40%] right-0 w-[500px] h-[500px] bg-emerald-100/20 dark:bg-emerald-900/10 rounded-full blur-[120px] pointer-events-none" />
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 relative z-10">
         

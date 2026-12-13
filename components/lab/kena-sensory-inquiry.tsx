@@ -162,7 +162,7 @@ export default function KenaSensoryInquiry() {
 
   const renderRevelation = () => (
     <div className="space-y-8 text-center animate-in fade-in zoom-in-95 duration-1000">
-      <div className="w-24 h-24 bg-gradient-to-br from-orange-400 to-amber-600 rounded-full flex items-center justify-center mx-auto shadow-lg shadow-orange-500/30 mb-6">
+      <div className="w-24 h-24 rounded-full flex items-center justify-center mx-auto shadow-lg shadow-orange-500/30 mb-6 bg-orange-400">
         <Sparkles size={40} className="text-white" />
       </div>
 

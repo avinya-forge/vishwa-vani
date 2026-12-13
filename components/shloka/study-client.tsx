@@ -1029,7 +1029,7 @@ export default function StudyClient({
 
                 {/* 💎 Universal Vedic Knowledge Graph (ADR-008) Empirical Science Callout */}
                 {verseKnowledgeTokens.length > 0 && (
-                  <div className="mx-4 sm:mx-6 my-4 p-4 sm:p-5 rounded-2xl bg-gradient-to-br from-sky-50/90 via-indigo-50/40 to-amber-50/60 dark:from-sky-950/30 dark:via-indigo-950/20 dark:to-stone-900/40 border border-sky-200 dark:border-sky-800/60 shadow-sm space-y-3">
+                  <div className="mx-4 sm:mx-6 my-4 p-4 sm:p-5 rounded-2xl border border-sky-200 dark:border-sky-800/60 shadow-sm space-y-3 bg-sky-50/90">
                     <div className="flex items-center justify-between">
                       <div className="flex items-center gap-2">
                         <span className="text-base">💎</span>
@@ -1104,7 +1104,7 @@ export default function StudyClient({
 
             {/* ⚡ 1-Hour Speed Reader (Tattva Samgraha) banner */}
             {hasEssence && (
-            <div className="p-6 sm:p-7 rounded-3xl bg-gradient-to-r from-orange-500/10 via-amber-500/10 to-orange-500/10 border border-orange-200/80 dark:border-orange-800/60 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div className="p-6 sm:p-7 rounded-3xl border border-orange-200/80 dark:border-orange-800/60 flex flex-col sm:flex-row items-center justify-between gap-4 bg-orange-500/10">
               <div className="space-y-1 text-center sm:text-left">
                 <div className="flex items-center justify-center sm:justify-start gap-2">
                   <span className="text-base">⚡</span>

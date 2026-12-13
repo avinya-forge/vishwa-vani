@@ -314,8 +314,6 @@ export default function BedtimePlayer({
     >
       <div className="bg-[#181310] text-stone-200 rounded-3xl border border-amber-900/40 shadow-2xl p-5 backdrop-blur-xl relative overflow-hidden">
         {/* Ambient Bedtime Glow */}
-        <div className="absolute -top-16 -right-16 w-40 h-40 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
-        <div className="absolute -bottom-16 -left-16 w-40 h-40 bg-orange-600/10 rounded-full blur-3xl pointer-events-none" />
 
         {/* Header: Title & Close */}
         <div className="flex items-center justify-between gap-3 mb-4 relative z-10">
@@ -446,7 +444,7 @@ export default function BedtimePlayer({
             </button>
             <button
               onClick={togglePlay}
-              className="w-12 h-12 rounded-full bg-gradient-to-tr from-amber-600 to-orange-500 hover:from-amber-500 hover:to-orange-400 text-white flex items-center justify-center shadow-lg shadow-orange-950/50 transition-all active:scale-95"
+              className="w-12 h-12 rounded-full text-white flex items-center justify-center shadow-lg shadow-orange-950/50 transition-all active:scale-95 bg-amber-600"
               aria-label={isPlaying ? 'Pause' : 'Play'}
             >
               {isPlaying ? <Pause className="w-5 h-5" /> : <Play className="w-5 h-5 ml-0.5" />}

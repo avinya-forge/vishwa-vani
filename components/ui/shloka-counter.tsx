@@ -34,7 +34,7 @@ export function ShlokaCounter({ targetCount, label = "Shlokas Indexed", classNam
 
   return (
     <div className={`flex flex-col items-center justify-center p-4 bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl shadow-xl ${className}`}>
-      <span className="text-4xl md:text-5xl font-bold bg-clip-text text-transparent bg-gradient-to-br from-amber-400 to-orange-600 drop-shadow-sm">
+      <span className="text-4xl md:text-5xl font-bold drop-shadow-sm text-amber-400">
         {count.toLocaleString()}
       </span>
       <span className="text-xs md:text-sm font-medium text-slate-400 mt-2 tracking-widest uppercase">

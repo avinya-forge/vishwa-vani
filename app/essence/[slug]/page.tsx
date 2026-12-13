@@ -24,8 +24,6 @@ export default async function TattvaDetailPage({ params }: { params: Promise<{ s
   return (
     <main className="min-h-screen bg-[#FDFBF7] text-stone-900 selection:bg-orange-500/30 pb-32 pt-16 relative overflow-hidden">
       {/* Background ambient accents */}
-      <div className="absolute top-0 right-0 w-[45vw] h-[45vw] bg-amber-100/30 rounded-full blur-[120px] pointer-events-none mix-blend-multiply" />
-      <div className="absolute bottom-10 left-0 w-[40vw] h-[40vw] bg-orange-100/30 rounded-full blur-[100px] pointer-events-none mix-blend-multiply" />
 
       <AdaptiveEssenceReader
         digest={digest}

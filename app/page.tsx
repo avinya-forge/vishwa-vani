@@ -30,8 +30,6 @@ export default async function Home() {
   return (
     <div className="min-h-screen bg-[#FDFBF7] selection:bg-orange-500/20 relative overflow-hidden">
       {/* 🌌 AMBIENT GLOWS & SACRED SANSKRIT WATERMARK */}
-      <div className="absolute top-0 right-0 w-[600px] h-[600px] sm:w-[900px] sm:h-[900px] bg-gradient-to-bl from-amber-200/40 via-orange-100/30 to-transparent rounded-full blur-[140px] -mr-64 -mt-64 pointer-events-none animate-pulse duration-1000" />
-      <div className="absolute top-[28%] left-0 w-[500px] h-[500px] sm:w-[700px] sm:h-[700px] bg-gradient-to-tr from-orange-200/30 via-amber-100/20 to-transparent rounded-full blur-[120px] -ml-64 pointer-events-none" />
 
       {/* Floating Sacred Devanagari Background Mantra Watermark */}
       <div className="absolute top-24 inset-x-0 flex justify-center pointer-events-none opacity-[0.03] select-none overflow-hidden -z-0">
@@ -51,7 +49,7 @@ export default async function Home() {
         {/* Hero Title with Subtle Gradient */}
         <h1 className="text-4xl sm:text-6xl md:text-7xl font-serif font-black text-stone-900 leading-[1.08] tracking-tight mb-6 max-w-4xl mx-auto">
           The Universal Voice of{' '}
-          <span className="bg-gradient-to-r from-orange-600 via-amber-600 to-yellow-600 bg-clip-text text-transparent">
+          <span className="text-orange-700">
             Vedic Wisdom
           </span>
         </h1>
@@ -200,7 +198,7 @@ export default async function Home() {
       </section>
 
       {/* ━━━━━ VEDIC LABS INTERACTIVE SANCTUM ━━━━━ */}
-      <section className="bg-gradient-to-b from-stone-50/80 to-[#FDFBF7] py-20 border-t border-stone-200">
+      <section className="to-[#FDFBF7] py-20 border-t border-stone-200 bg-stone-50/80">
         <div className="max-w-[1200px] mx-auto px-4 sm:px-6">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <span className="text-2xl mb-2 block">🧪</span>
@@ -297,7 +295,7 @@ function BookCard({ book, locale }: { book: Record<string, unknown>, locale: str
   return (
     <div className="group relative bg-white rounded-2xl border border-stone-200/80 overflow-hidden transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] flex flex-col h-full hover:border-amber-400/80 hover:shadow-xl hover:-translate-y-1">
       {/* Top accent bar */}
-      <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-amber-500 to-orange-600 opacity-0 group-hover:opacity-100 transition-opacity" />
+      <div className="absolute top-0 left-0 right-0 h-1 opacity-0 group-hover:opacity-100 transition-opacity bg-amber-500" />
 
       <div className="p-6 flex flex-col flex-1">
         <div className="flex items-center justify-between mb-3">

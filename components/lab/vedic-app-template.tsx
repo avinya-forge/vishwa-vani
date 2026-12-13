@@ -54,7 +54,7 @@ export default function VedicAppTemplate({
         </div>
         
         {!expanded && (
-          <div className="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-white/90 dark:from-stone-950/90 to-transparent flex items-end justify-center pb-2">
+          <div className="absolute bottom-0 left-0 right-0 h-24 flex items-end justify-center pb-2 bg-white/90">
              <span className="text-[10px] font-black uppercase tracking-widest text-stone-500 dark:text-stone-400">Open the lab with the arrow above</span>
           </div>
         )}

@@ -112,8 +112,6 @@ export default function LibraryClient({ stats, hierarchy: _hierarchy }: LibraryC
   return (
     <div className="min-h-screen bg-[#FDFBF7] selection:bg-orange-500/20 text-stone-900 pb-28">
       {/* 🌌 AMBIENT GLOWS & SACRED SANSKRIT WATERMARK */}
-      <div className="absolute top-0 right-0 w-[500px] h-[500px] sm:w-[800px] sm:h-[800px] bg-gradient-to-bl from-amber-200/40 via-orange-100/30 to-transparent rounded-full blur-[140px] -mr-48 -mt-48 pointer-events-none" />
-      <div className="absolute top-[35%] left-0 w-[450px] h-[450px] sm:w-[650px] sm:h-[650px] bg-gradient-to-tr from-orange-200/25 via-amber-100/20 to-transparent rounded-full blur-[120px] -ml-48 pointer-events-none" />
 
       {/* Floating Sacred Devanagari Background Mantra Watermark */}
       <div className="absolute top-16 inset-x-0 flex justify-center pointer-events-none opacity-[0.03] select-none overflow-hidden -z-0">
@@ -133,7 +131,7 @@ export default function LibraryClient({ stats, hierarchy: _hierarchy }: LibraryC
 
           <h1 className="text-3xl sm:text-5xl md:text-6xl font-serif font-black text-stone-900 tracking-tight leading-[1.12] mb-4">
             The Living Library of{' '}
-            <span className="bg-gradient-to-r from-orange-600 via-amber-600 to-yellow-600 bg-clip-text text-transparent">
+            <span className="text-orange-700">
               Vedic Scriptures
             </span>
           </h1>
@@ -147,7 +145,7 @@ export default function LibraryClient({ stats, hierarchy: _hierarchy }: LibraryC
         {/* ━━━━━ CONTINUE READING BANNER (IF ACTIVE) ━━━━━ */}
         {continueReading && (
           <div className="max-w-4xl mx-auto mb-10">
-            <div className="bg-gradient-to-r from-amber-500/10 via-orange-500/10 to-yellow-500/10 border border-orange-200/80 rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row items-center justify-between gap-4 backdrop-blur-sm shadow-sm">
+            <div className="border border-orange-200/80 rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row items-center justify-between gap-4 backdrop-blur-sm shadow-sm bg-amber-500/10">
               <div className="flex items-center gap-3.5">
                 <div className="w-11 h-11 rounded-xl bg-orange-600 text-white flex items-center justify-center text-xl shadow-md">
                   📖
@@ -362,10 +360,10 @@ export default function LibraryClient({ stats, hierarchy: _hierarchy }: LibraryC
                   }`}
                 >
                   {/* Top Header Accent */}
-                  <div className={`h-1.5 w-full bg-gradient-to-r ${
+                  <div className={`h-1.5 w-full ${
                     isCompleted 
-                      ? 'from-amber-500 via-orange-500 to-yellow-500' 
-                      : 'from-stone-300 via-stone-400 to-stone-300'
+                      ? 'bg-amber-500' 
+                      : 'bg-stone-300'
                   }`} />
 
                   <div className="p-6 flex flex-col flex-1">
