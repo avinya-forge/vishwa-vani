@@ -216,6 +216,31 @@ Nothing open at P0 that the code can finish. The P0 items are on PR #199, with t
 | `POD-003` | Zero-PII Seeker Topical Interest & Theme Affinity Tracker | P2 (was P1) | Done? (verify) | R3 Experience | `lib/analytics/interest-tracker.ts` exists |
 | `POD-004` | Chapter Bedtime Audio Player UI & Sleep Timer | P2 (was P0) | Done? (verify) | R3 Experience | `components/audio/bedtime-player.tsx` exists |
 
+## Next top 20 (queued 13 Dec 2026, after verification on the live site)
+
+Worked in this order, one commit each on one branch (one PR per stream).
+
+1. `UI-SHL-02`: commentary names and editions visible on each layer.
+2. `UX-309`: a saved-verses page that links to the verses.
+3. `UX-BED-01`: the middle of the bedtime script (short sentences, Sanskrit once).
+4. `SRC-001`: a generated source registry (`docs/sources.md`) from `data/sources/`.
+5. `SEARCH-001`: diacritic folding in verse search.
+6. `TEST-001`: replace the remaining weak assertions (`toBeDefined` only) with checks of content.
+7. `DOC-002`: README and docs claims checked against the code.
+8. `QA-001`: browser pass on the live site (desktop and phone); results become new items.
+9. `UX-304`: tap targets, from the browser pass.
+10. `ESS-01`: sourcing for each claim on the essence pages.
+11. `BUG-087`: tattva pages verified; their URLs added to the sitemap.
+12. `SEO-002`: essence pages in the sitemap.
+13. `UX-306`: hi and mr verse text tagged by language where present.
+14. `CONT-008`: provenance fields documented in `types/nvf.ts`.
+15. `LAB-006`: the labs page loads each lab on demand.
+16. `SEC-022`: development-only advisories (20 moderate) reviewed and recorded.
+17. `UI-THEME-001`: solid palette, after the browser pass.
+18. `DATA-KENA-SIGNOFF`: owner step 14, tracked as a data item.
+19. `CLEAN-002`: scripts still in use vs in `scripts/legacy/`, listed in `docs/backlog.md`.
+20. `DOC-004`: the Notion manual-steps page linked from the repo README.
+
 ## Reprioritised 13 Dec 2026
 
 - `SPIKE-TURSO-SHARDING` and `TURSO-SHARD-001` were duplicates: merged into `TURSO-SHARD-001`, P3 (needed only when the lake outgrows one file).
