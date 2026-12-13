@@ -80,6 +80,16 @@ One register of every open item, ranked. Milestones M1 (MVP), M2 (v1.0) and M3 (
 | `BUG-089` | Newsletter signups probably do not persist in production | P0 | Not started | R0 Stabilise | see NOW details below |
 | `SEC-018` | Upgrade Next.js 16.3.8 → ≥ 16.4.5 | P0 | Fix ready: branch `fix/prod-stabilise-2026-12-09` | R0 Stabilise | see NOW details below |
 | `OPS-001` | Bare domain serves the wrong TLS certificate | P0 | Not started | R0 Stabilise | see NOW details below |
+| `QA-LIVE-001` | Live HTTP audit gate: `scripts/qa/live_audit.py` checks every sitemap URL and key route after each deploy; exits 1 on a broken rule | P0 | In branch `docs-live-audit-2026-12-13` | R0 Stabilise | 13 Dec 2026: 40 of 434 pages fail the gate on the live site |
+| `SEO-001` | Sitemap and canonicals list the bare domain (all 419 `<loc>`), which fails TLS for browsers | P0 | Not started | R0 Stabilise | sitemap.xml; `curl` hostname mismatch |
+| `CONT-009` | Chapter metadata is templated and unsourced: "Scientific Evidence: Archaeoastronomy (Solar Eclipses in MS)" on Gita ch. 1 and 18 | P0 | Not started | R0 Stabilise | live `/bhagavad-gita/1`, `/bhagavad-gita/18`; `scripts/backfill_chapter_metadata.js` |
+| `BUG-091` | Preface and postface pages (28 pages, 14 books) have no body text | P1 | Not started | R1 Trust | live `/katha-upanishad/preface` (about 600 characters, chrome only) |
+| `BUG-092` | Header links to `/admin`, which returns 404 for everyone (the admin route is not public) | P1 | Not started | R0 Stabilise | live home page nav link |
+| `UX-310` | `/lab` has no `<h1>`; `/search` renders results only with JavaScript | P2 | Not started | R1 Trust | live audit 13 Dec 2026 |
+| `UI-SHL-01` | Verse page: Sanskrit, English verse, plain meaning, commentary, AI summary, in that order | P1 | Not started | R1 Trust | `components/shloka/study-client.tsx`; plan 13 Dec 2026 |
+| `UI-SHL-02` | Commentary dropdown lists scholar names and editions from sourced layers only (today: keys such as `sant`) | P1 | Not started | R1 Trust | `components/shloka/study-client.tsx` |
+| `UX-BED-01` | Bedtime narration script: short English sentences, Sanskrit read once, readability test | P1 | Not started | R1 Trust | `lib/audio/podcast-engine.ts` |
+| `ESS-01` | 1-page summary (`/essence/<book>`): every claim sourced, labelled or removed | P1 | Not started | R1 Trust | live `/essence/bhagavad-gita` |
 | `CONT-001` | Bhagavad Gita translations do not match their verses | P0 | Data fixed in PR (#194): Gita promoted; translations are Besant per verse | R0 Stabilise | see NOW details below |
 | `CONT-005` | Copyrighted text, wrongly attributed, in Gita commentaries | P0 | Done in PR (#194): Gita promotion removed all 220 BBT layers | R0 Stabilise | see NOW details below |
 | `CONT-002` | Make the GOLD gate catch content errors, and run it in CI | P0 | Not started | R0 Stabilise | see NOW details below |
@@ -87,14 +97,14 @@ One register of every open item, ranked. Milestones M1 (MVP), M2 (v1.0) and M3 (
 | `BUG-087` | Every `/essence/<book>` and `/tattvas/<book>` page returns 404 | P1 | Fix ready: branch `fix/prod-stabilise-2026-12-09` | R1 Trust | see NOW details below |
 | `BUG-002` | Engine tests rewrite `data/manifest.json` | P1 | Fix ready: branch `fix/prod-stabilise-2026-12-09` | R0 Stabilise | see NOW details below |
 | `BUG-088` | Newsletter tests insert fake subscribers into the shipped DB | P1 | Not started | R1 Trust | see NOW details below |
-| `BUG-090` | Unknown book or chapter URLs return 200 with a wrong title | P1 | Not started | R1 Trust | see NOW details below |
+| `BUG-090` | Unknown book or chapter URLs return 200 with a wrong title; chapter 99 of the Gita is an empty shell (13 Dec 2026) | P1 | Not started | R0 Stabilise | live audit 13 Dec 2026 |
 | `LAB-007` | Decide the three overlapping lab pairs | P1 | Not started | R1 Trust | see NOW details below |
-| `UX-307` | Header verse counter shows 0 without JavaScript | P1 | Not started | R1 Trust | see NOW details below |
+| `UX-307` | Header verse counter shows 0 without JavaScript (escalated 13 Dec 2026: on 433 of 433 pages crawled) | P0 | Not started | R0 Stabilise | live audit 13 Dec 2026 |
 | `SEC-019` | Rate limiting does not work on Vercel | P1 | Not started | R1 Trust | see NOW details below |
 | `SEC-020` | Harden CI and turn on GitHub secret scanning | P1 | Not started | R1 Trust | see NOW details below |
-| `UX-304` | Mobile tap targets and page titles | P1 | Not started | R1 Trust | see NOW details below |
+| `UX-304` | Mobile tap targets and page titles (13 Dec 2026: 39 pages share one title) | P1 | Not started | R1 Trust | see NOW details below |
 | `UX-305` | Saffron text fails contrast; design docs disagree with code | P1 | Not started | R1 Trust | see NOW details below |
-| `UX-306` | Devanagari and IAST lack `lang` attributes | P1 | Not started | R1 Trust | see NOW details below |
+| `UX-306` | Devanagari and IAST lack `lang` attributes (13 Dec 2026: 432 of 433 pages say `lang="en"`) | P1 | Not started | R1 Trust | see NOW details below |
 | `OPS-002` | Continuous live verification | P1 | Not started | R1 Trust | see NOW details below |
 | `SEC-021` | Allow-list scripture slugs against the manifest before building file paths | P3 | Not started | R2 Depth | `lib/data-service.ts:183` |
 | `CONT-003` | Re-baseline GOLD: 4 of 33 books are complete, 29 are samples labelled 100%; record real completeness per edition | P1 | Not started | R2 Depth | `scripts/content_audit.py` in plans repo |
@@ -244,6 +254,18 @@ Items: `BOOK-NEXT`, `AI-VEC-001` (after `SEARCH-001`), `KG-001`, `CLEAN-001`, `P
 `TTS-001`, `COMM-001` (after `UX-308`), `SPIKE-METRICAL-TTS`, `VEDA-LAB-001`, `BHAKTI-LAB-001`.
 
 # Item details
+## 🔎 LIVE AUDIT (13 Dec 2026): page-by-page findings
+
+Source: `docs/backlog.md` rows above; full write-up `nyaya-pramanas/plans/avinya-forge/vishwa-vani/2026-12-13-live-page-audit.md`; gate `scripts/qa/live_audit.py`. Fix order: iteration 1 (P0, deploy 1) `OPS-001`, `SEO-001`, `CONT-009`, `UX-307`, `BUG-090`, `BUG-092`, `QA-LIVE-001`; iteration 2 `BUG-091`, `UX-304`, `UX-306`, `UX-310`, `BUG-089`, `SEC-017`/`SEC-018` re-test, `UX-308`, `UX-309`; iteration 3 `UI-SHL-01`, `UI-SHL-02`, `AI-001`, `UX-BED-01`, `ESS-01`; iteration 4 browser pass `QA-001`.
+
+- [ ] **`OPS-001` and `SEO-001`.** Done when: `https://vishwa-vani.co.uk` returns 308 to `www` with a valid certificate, and every sitemap `<loc>` is on `www` (gate: `sitemap-host`).
+- [ ] **`CONT-009`.** Done when: no chapter shows a "Scientific Evidence" or "Ancient Era" claim unless a source is recorded for it; the chapter title and verses are unchanged.
+- [ ] **`BUG-090`.** Done when: out-of-range chapters return 404 (gate: `status`, `empty-body`).
+- [ ] **`BUG-091`.** Done when: each preface and postface has body text with a source, or its links are hidden and the page is `noindex`.
+- [ ] **`BUG-092`.** Done when: every header and footer link returns 200 (gate: `nav-link`).
+- [ ] **`UX-307`.** Done when: the server HTML shows the real gold-verse number.
+- [ ] **`QA-LIVE-001`.** Done when: the gate is in `scripts/qa/live_audit.py`, runs in CI on deploy, and passes on live after the owner's manual deploy.
+
 ## 🎯 NOW: Curated Priority List (9 Dec 2026)
 *Ranked by risk to users of the live site (https://www.vishwa-vani.co.uk). Every item below was observed on production or in a clean checkout of `main` on 9 Dec 2026; evidence is quoted. Work this list top to bottom before any item in Tiers 1–5. Priorities are AI-suggested: please confirm. Full audit: `nyaya-pramanas/plans` → `avinya-forge/vishwa-vani/2026-12-09-backlog-curation.md`.*
 
