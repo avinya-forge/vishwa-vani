@@ -260,7 +260,7 @@ export default function AdminTerminalPage() {
                       <span className="text-xs font-mono text-orange-400 font-bold uppercase">{book.slug}</span>
                       {isAlreadyGold ? (
                         <span className="px-2 py-0.5 rounded text-[10px] font-mono font-bold bg-emerald-950 text-emerald-400 border border-emerald-800">
-                          100% GOLD
+                          GOLD
                         </span>
                       ) : (
                         <span className="px-2 py-0.5 rounded text-[10px] font-mono font-bold bg-amber-950 text-amber-400 border border-amber-800">

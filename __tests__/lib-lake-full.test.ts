@@ -1,3 +1,4 @@
+import { BOOK_TIERS } from '../lib/book-tiers';
 import { VEDIC_LIBRARY } from '@/lib/texts';
 import {
   getKnowledgeTokensFromLakeServer,
@@ -25,9 +26,11 @@ describe('Server Lake Database Operations (LibSQL / SQLite ADR-008)', () => {
 
   it('computes dynamic library stats correctly', async () => {
     const stats = await getDynamicLibraryStats();
-    expect(stats.completedBooks).toBeGreaterThanOrEqual(19);
+    // Counts come from the manifest tiers (owner rule, 13 Dec 2026): GOLD books only.
+    const gold = Object.values(BOOK_TIERS).filter(b => b.tier === 'GOLD');
+    expect(stats.completedBooks).toBe(gold.length);
     expect(stats.totalBooks).toBeGreaterThanOrEqual(19);
-    expect(stats.completedVerses).toBeGreaterThan(1200);
+    expect(stats.completedVerses).toBe(gold.reduce((acc, b) => acc + b.served, 0));
     expect(stats.totalAuthors).toBeGreaterThan(0);
   });
 

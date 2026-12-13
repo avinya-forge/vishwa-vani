@@ -292,7 +292,7 @@ export default function DailyShloka() {
         {/* Card Footer with Direct Study Link */}
         <div className="px-6 sm:px-10 py-4 bg-stone-50/80 dark:bg-stone-900/80 border-t border-stone-100 dark:border-stone-800 flex flex-wrap items-center justify-between gap-3 text-xs">
           <span className="text-stone-400 dark:text-stone-500 font-serif italic">
-            Verse {safeIndex + 1} of {activeVerses.length} ({uniqueBooks.length} 100% Gold Scriptures Active)
+            Verse {safeIndex + 1} of {activeVerses.length} ({uniqueBooks.length} GOLD scriptures active)
           </span>
           <Link
             href={`/${verse.bookSlug}/${verse.chapter}`}

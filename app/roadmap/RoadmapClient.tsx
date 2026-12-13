@@ -241,7 +241,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
                 <span className="px-3 py-1 bg-amber-500 text-stone-950 text-[10px] font-black uppercase tracking-widest rounded-lg">
                   Gold Tier
                 </span>
-                <span className="text-xs font-bold text-amber-700 dark:text-amber-400">100% Complete</span>
+                <span className="text-xs font-bold text-amber-700 dark:text-amber-400">GOLD</span>
               </div>
               <h3 className="text-xl font-serif font-black text-stone-900 dark:text-stone-100 mb-2">
                 Production Verified
@@ -355,7 +355,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
               {
                 label: '4. Audit Gate',
                 title: 'Zero Placeholders',
-                desc: 'Automated test suite verifying 100% authentic Sanskrit & commentaries',
+                desc: 'Automated test suite checking sourced Sanskrit and commentaries',
                 color: 'text-orange-700 bg-orange-100/70 dark:bg-orange-950/40 border-orange-300 dark:border-orange-800',
               },
               {
@@ -407,7 +407,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
                 title: 'Gold Canonical Canon',
                 scale: `${stats?.completedBooks || 17} Books · ${(stats?.completedVerses || 1223).toLocaleString()} Verses`,
                 effort: '620 pts',
-                status: 'Completed (100% Live)',
+                status: 'Completed (GOLD books live)',
                 statusColor: 'bg-emerald-500 text-white',
                 desc: 'All 17 core canonical scriptures live with multi-scholar commentary, Devanagari Sanskrit, IAST, and universal translations.',
               },
@@ -525,7 +525,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
             </span>
             {[
               { id: 'all', label: `All Catalog (${VEDIC_LIBRARY.length})` },
-              { id: 'completed', label: `100% Verified (${completedBooks.length})` },
+              { id: 'completed', label: `GOLD (${completedBooks.length})` },
               { id: 'pipeline', label: `Ingestion Pipeline (${pipelineBooks.length})` },
             ].map(pool => (
               <button
@@ -577,7 +577,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
               <div className="flex items-center justify-between mb-6">
                 <h2 className="text-2xl font-serif font-black text-stone-900 dark:text-stone-100 flex items-center gap-2">
                   <CheckCircle2 className="w-6 h-6 text-emerald-500" />
-                  Pool 1: 100% Completed & Verified ({completedBooks.length} Books · {(stats?.completedVerses || 0)} Shlokas)
+                  GOLD: complete and sourced ({completedBooks.length} Books · {(stats?.completedVerses || 0)} Shlokas)
                 </h2>
                 <span className="text-xs font-bold text-emerald-600 bg-emerald-50 dark:bg-emerald-950/40 px-3 py-1 rounded-full uppercase tracking-wider border border-emerald-200 dark:border-emerald-800">
                   Gold Certified
@@ -599,7 +599,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
                           </span>
                           <span className="flex items-center gap-1.5 px-2.5 py-0.5 bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 text-emerald-700 dark:text-emerald-400 text-[9px] font-black uppercase tracking-widest rounded-md">
                             <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                            100% Gold
+                            GOLD
                           </span>
                         </div>
 
@@ -648,7 +648,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
                   Pool 2: Ingestion & Pipeline ({pipelineBooks.length} Scriptures · ~{(stats?.pipelineVerses || 0).toLocaleString()} Target Shlokas)
                 </h2>
                 <span className="text-xs font-bold text-orange-700 bg-orange-50 dark:bg-orange-950/40 px-3 py-1 rounded-full uppercase tracking-wider border border-orange-200 dark:border-orange-800">
-                  {pipelineBooks.length === 0 ? '100% Milestone Achieved' : 'Community Upvote Driven'}
+                  {pipelineBooks.length === 0 ? 'All books GOLD' : 'Community Upvote Driven'}
                 </span>
               </div>
 
@@ -656,7 +656,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
                 <div className="bg-white/70 dark:bg-stone-900/60 backdrop-blur-xl border border-emerald-200 dark:border-emerald-800 rounded-3xl p-8 text-center shadow-lg space-y-3">
                   <span className="text-4xl">🎉</span>
                   <h3 className="text-xl font-bold text-stone-900 dark:text-stone-100">
-                    All 19 Canonical Scriptures Have Graduated to 100% Gold Tier!
+                    {completedBooks.length} of {VEDIC_LIBRARY.length} books are GOLD. The rest are shown with their real tier.
                   </h3>
                   <p className="text-sm text-stone-600 dark:text-stone-400 max-w-xl mx-auto">
                     Every scripture in the canonical collection is fully verified with complete chapters, authentic Sanskrit verses, IAST transliteration, multilingual translations, and multi-scholar commentaries.

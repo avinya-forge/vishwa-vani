@@ -1,3 +1,4 @@
+import { BOOK_TIERS, GOLD_BOOK_SLUGS } from './book-tiers';
 /**
  * Vishwa-Vani: Vedic Wikipedia Data Registry
  * 
@@ -1356,83 +1357,23 @@ export const VEDIC_LIBRARY: VedicText[] = [
  * 100% Completed Books Pool (Gold Tier):
  * Fully verified canonical scriptures with complete verses, multi-scholar commentary, and zero placeholders.
  */
-export const COMPLETED_BOOKS_SLUGS = [
-  'bhagavad-gita',
-  'isha-upanishad',
-  'kena-upanishad',
-  'yoga-sutras',
-  'vishnu-purana',
-  'garuda-purana',
-  'samskaras',
-  'stotras',
-  'brahma-sutras',
-  'samaveda',
-  'manusmriti',
-  'atharvaveda',
-  'mahabharata',
-  'ramayana',
-  'bhagavata-purana',
-  'rigveda',
-  'yajurveda',
-  'dasbodh',
-  'skanda-purana',
-  'mandukya-upanishad',
-  'katha-upanishad',
-  'mundaka-upanishad',
-  'prashna-upanishad',
-  'taittiriya-upanishad',
-  'aitareya-upanishad',
-  'shri-guru-charitra',
-  'gondavalekar-maharaj-pravachane',
-  'tembe-swami-charitra',
-  'sai-satcharitra',
-  'shri-gajanan-vijay',
-  'shvetashvatara-upanishad',
-  'vidura-niti',
-  'chanakya-niti',
-] as const;
+/** GOLD books only, from data/manifest.json (lib/book-tiers.ts). Never hand-listed (owner, 13 Dec 2026). */
+export const COMPLETED_BOOKS_SLUGS: readonly string[] = GOLD_BOOK_SLUGS;
 
-export type CompletedBookSlug = (typeof COMPLETED_BOOKS_SLUGS)[number];
+export type CompletedBookSlug = string;
 
-/** Canonical verse counts for 100% completed scriptures */
-export const COMPLETED_BOOK_STATS: Record<CompletedBookSlug, { verses: number; chapters: number }> = {
-  'bhagavad-gita': { verses: 701, chapters: 18 },
-  'isha-upanishad': { verses: 19, chapters: 1 },
-  'kena-upanishad': { verses: 34, chapters: 1 },
-  'yoga-sutras': { verses: 195, chapters: 4 },
-  'vishnu-purana': { verses: 60, chapters: 6 },
-  'garuda-purana': { verses: 20, chapters: 2 },
-  'samskaras': { verses: 24, chapters: 3 },
-  'stotras': { verses: 20, chapters: 1 },
-  'brahma-sutras': { verses: 20, chapters: 4 },
-  'samaveda': { verses: 20, chapters: 2 },
-  'manusmriti': { verses: 24, chapters: 12 },
-  'atharvaveda': { verses: 20, chapters: 20 },
-  'mahabharata': { verses: 19, chapters: 18 },
-  'ramayana': { verses: 21, chapters: 7 },
-  'bhagavata-purana': { verses: 13, chapters: 12 },
-  'rigveda': { verses: 12, chapters: 10 },
-  'yajurveda': { verses: 40, chapters: 40 },
-  'dasbodh': { verses: 20, chapters: 20 },
-  'skanda-purana': { verses: 7, chapters: 7 },
-  'mandukya-upanishad': { verses: 12, chapters: 1 },
-  'katha-upanishad': { verses: 12, chapters: 2 },
-  'mundaka-upanishad': { verses: 7, chapters: 3 },
-  'prashna-upanishad': { verses: 7, chapters: 6 },
-  'taittiriya-upanishad': { verses: 7, chapters: 3 },
-  'aitareya-upanishad': { verses: 6, chapters: 3 },
-  'shri-guru-charitra': { verses: 3, chapters: 1 },
-  'gondavalekar-maharaj-pravachane': { verses: 3, chapters: 1 },
-  'tembe-swami-charitra': { verses: 2, chapters: 1 },
-  'sai-satcharitra': { verses: 2, chapters: 1 },
-  'shri-gajanan-vijay': { verses: 2, chapters: 1 },
-  'shvetashvatara-upanishad': { verses: 2, chapters: 1 },
-  'vidura-niti': { verses: 2, chapters: 1 },
-  'chanakya-niti': { verses: 2, chapters: 1 },
-};
+/** Served verse and chapter counts for GOLD books only. */
+export const COMPLETED_BOOK_STATS: Record<CompletedBookSlug, { verses: number; chapters: number }> = Object.fromEntries(
+  GOLD_BOOK_SLUGS.map(slug => [slug, { verses: BOOK_TIERS[slug].served, chapters: BOOK_TIERS[slug].chapters }]),
+);
 
-/** Ingestion pipeline books metadata (All 25 Canonical Books Graduated to Gold) */
-export const PIPELINE_BOOK_STATS: Record<string, { verses: number; chapters: number; tier: 'silver' | 'bronze' }> = {};
+/** Books in progress (SILVER) or not started (BRONZE): the pipeline tracker and roadmap read this. */
+export const PIPELINE_BOOK_STATS: Record<string, { verses: number; chapters: number; tier: 'silver' | 'bronze' }> =
+  Object.fromEntries(
+    Object.values(BOOK_TIERS)
+      .filter(b => b.tier !== 'GOLD')
+      .map(b => [b.slug, { verses: b.served, chapters: b.chapters, tier: b.tier === 'SILVER' ? 'silver' : 'bronze' }]),
+  );
 
 export interface BookEffortEstimate {
   verses: number;
@@ -1528,12 +1469,7 @@ export function isStrictDemoGatingEnabled(): boolean {
 
 /** Check if a text is 100% completed (Gold Tier) */
 export function isTextCompleted(slug: string): boolean {
-  if ((COMPLETED_BOOKS_SLUGS as readonly string[]).includes(slug)) return true;
-  const score = SCRIPTURE_READINESS_SCORES[slug];
-  if (score !== undefined && score >= 100) return true;
-  const effort = BOOK_EFFORT_ESTIMATES[slug];
-  if (effort?.tier === 'gold') return true;
-  return false;
+  return BOOK_TIERS[slug]?.tier === 'GOLD';
 }
 
 /** Dynamically register or update a Vedic text in runtime library */

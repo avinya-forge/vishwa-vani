@@ -18,6 +18,7 @@ import {
   ScrollText
 } from 'lucide-react'
 import { VEDIC_LIBRARY, isTextCompleted, BOOK_EFFORT_ESTIMATES, PIPELINE_BOOK_STATS } from '@/lib/texts'
+import { tierLabel } from '@/lib/book-tiers'
 import type { getVedicHierarchy } from '@/lib/texts'
 import { AnimatedStat } from '@/components/ui/animated-stat'
 
@@ -261,7 +262,7 @@ export default function LibraryClient({ stats, hierarchy: _hierarchy }: LibraryC
                 }`}
               >
                 <Sparkles className="w-3 h-3" />
-                <span>100% Gold Editions ({goldCount})</span>
+                <span>GOLD editions ({goldCount})</span>
               </button>
               <button
                 onClick={() => setTierFilter('pipeline')}
@@ -312,7 +313,7 @@ export default function LibraryClient({ stats, hierarchy: _hierarchy }: LibraryC
           <p className="text-xs font-serif text-stone-500">
             Showing <strong className="text-stone-900">{filteredBooks.length}</strong> of {totalCatalogCount} sacred scriptures
             {selectedCategory !== 'all' ? ` in ${CATEGORY_MAP[selectedCategory]?.label}` : ''}
-            {tierFilter !== 'all' ? ` (${tierFilter === 'gold' ? '100% Gold Editions' : 'In Ingestion Pipeline'})` : ''}
+            {tierFilter !== 'all' ? ` (${tierFilter === 'gold' ? 'GOLD editions' : 'In Ingestion Pipeline'})` : ''}
           </p>
 
           <Link
@@ -377,12 +378,12 @@ export default function LibraryClient({ stats, hierarchy: _hierarchy }: LibraryC
                       {isCompleted ? (
                         <span className="text-[9px] font-black text-amber-800 bg-amber-50 border border-amber-200 px-2.5 py-1 rounded-md flex items-center gap-1">
                           <CheckCircle2 className="w-3 h-3 text-emerald-600" />
-                          <span>100% GOLD EDITION</span>
+                          <span>GOLD · complete and sourced</span>
                         </span>
                       ) : (
-                        <span className="text-[9px] font-bold text-stone-500 bg-stone-100 px-2.5 py-1 rounded-md flex items-center gap-1">
+                        <span className="text-[9px] font-bold text-stone-500 bg-stone-100 px-2.5 py-1 rounded-md flex items-center gap-1" title="Tier from data/manifest.json">
                           <Clock className="w-3 h-3 text-stone-400" />
-                          <span>{effort?.size || 'M'} · {effort?.storyPoints || 20} PTS</span>
+                          <span>{tierLabel(book.slug)}{!pStats && effort ? ` · ${effort.size}` : ''}</span>
                         </span>
                       )}
                     </div>

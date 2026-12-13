@@ -14,14 +14,14 @@ jest.mock('@/lib/server-lake', () => ({
 // loadFromJson falls through to an empty verses array — result is non-null
 // but has no verses.
 const GOLD_MANIFEST = JSON.stringify({
-  books: [{ book_id: 'bhagavad-gita', status: 'GOLD', chapters: [] }]
+  books: [{ book_id: 'bhagavad-gita', status: 'GOLD', served_verses: 700, chapters: [] }]
 })
 
 jest.mock('fs', () => {
   const actual = jest.requireActual('fs')
   // Inline JSON so the factory doesn't reference an outer const (jest.mock is hoisted)
   const defaultManifest = JSON.stringify({
-    books: [{ book_id: 'bhagavad-gita', status: 'GOLD', chapters: [] }]
+    books: [{ book_id: 'bhagavad-gita', status: 'GOLD', served_verses: 700, chapters: [] }]
   })
   return {
     ...actual,

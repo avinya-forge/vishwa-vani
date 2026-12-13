@@ -58,7 +58,7 @@ export default function EssenceHubPage() {
               <span>⚡</span> <span>Adaptive 4-Tier Granularity</span>
             </div>
             <div className="px-3.5 py-1.5 rounded-full bg-amber-50 border border-amber-200 text-amber-900 flex items-center gap-2">
-              <span>📜</span> <span>100% Authentic Sanskrit Shlokas</span>
+              <span>📜</span> <span>Sanskrit shlokas, with sources</span>
             </div>
             <div className="px-3.5 py-1.5 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-900 flex items-center gap-2">
               <span>🔬</span> <span>Diamond Tier Empirical Science</span>
