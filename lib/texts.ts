@@ -1372,7 +1372,7 @@ export const PIPELINE_BOOK_STATS: Record<string, { verses: number; chapters: num
   Object.fromEntries(
     Object.values(BOOK_TIERS)
       .filter(b => b.tier !== 'GOLD')
-      .map(b => [b.slug, { verses: b.served, chapters: b.chapters, tier: b.tier === 'SILVER' ? 'silver' : 'bronze' }]),
+      .map(b => [b.slug, { verses: b.served, chapters: b.chapters, tier: b.tier === 'SILVER' || b.tier === 'BRONZE' ? 'silver' : 'bronze' }]),
   );
 
 export interface BookEffortEstimate {
@@ -1468,6 +1468,12 @@ export function isStrictDemoGatingEnabled(): boolean {
 }
 
 /** Check if a text is 100% completed (Gold Tier) */
+/** BRONZE or better: every served verse has verified source text. Owner rule (13 Dec 2026). */
+export function isTextVerified(slug: string): boolean {
+  const t = BOOK_TIERS[slug]?.tier;
+  return t === 'GOLD' || t === 'SILVER' || t === 'BRONZE';
+}
+
 export function isTextCompleted(slug: string): boolean {
   return BOOK_TIERS[slug]?.tier === 'GOLD';
 }

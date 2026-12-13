@@ -1,4 +1,4 @@
-import { isTextCompleted } from './texts'
+import { isTextVerified } from './texts'
 
 export interface ScholarCommentary {
   scholar: string
@@ -610,19 +610,19 @@ export function registerDailyVerse(verse: DailyVerse): void {
 }
 
 /**
- * Get active daily shlokas filtered strictly by whether the scripture is 100% completed.
- * This guarantees that as new books graduate to 100% Gold, they automatically activate in rotation.
+ * Daily shlokas come only from books whose verse text is verified (BRONZE or better).
+ * No fallback: a hand-written quote with no source is never shown (owner rule, 13 Dec 2026).
  */
 export function getActiveDailyShlokas(): DailyVerse[] {
-  const active = ALL_WISDOM_CORPUS.filter(v => isTextCompleted(v.bookSlug))
-  return active.length > 0 ? active : ALL_WISDOM_CORPUS.slice(0, 5)
+  return ALL_WISDOM_CORPUS.filter(v => isTextVerified(v.bookSlug))
 }
 
 /**
  * Get the daily shloka for today based on day-of-year rotation
  */
-export function getTodaysShloka(): DailyVerse {
+export function getTodaysShloka(): DailyVerse | null {
   const active = getActiveDailyShlokas()
+  if (active.length === 0) return null
   const dayOfYear = Math.floor((Date.now() - new Date(new Date().getFullYear(), 0, 0).getTime()) / 86400000)
   return active[dayOfYear % active.length]
 }

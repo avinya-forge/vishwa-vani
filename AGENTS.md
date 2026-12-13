@@ -13,6 +13,7 @@
 - Top-level folders: `__tests__/`, `app/`, `components/`, `core/`, `data/`, `design-system/`, `docs/`, `i18n/`, `lib/`, `messages/`, `public/`, `scripts/`, `test-results/`, `types/`, `utils/`
 - Code style for this repo: [`docs/code-style.md`](docs/code-style.md)
 - See [`docs/vision.md`](docs/vision.md)
+- **Before any data work on a book:** read [`docs/data-checklist.md`](docs/data-checklist.md) (the stage checks) and the book's row in [`docs/backlog-books.md`](docs/backlog-books.md) (its stage and next open check). A book moves up only when every check passes. Agents never tick a `manual_signoff` line in `data/quality/signoff.json`.
 - See [`docs/backlog.md`](docs/backlog.md) (one ranked register, grouped into milestones M1–M3) and [`docs/roadmap.md`](docs/roadmap.md) (milestones M1–M3, releases R0–R4, capability scorecard)
 
 <!-- dhi:begin (managed by nyaya-pramanas/dhi; edit there, not here) -->

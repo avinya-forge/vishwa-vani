@@ -1,17 +1,17 @@
 import { getActiveDailyShlokas, getTodaysShloka, ALL_WISDOM_CORPUS, registerDailyVerse } from '@/lib/daily-shloka'
-import { isTextCompleted } from '@/lib/texts'
+import { isTextVerified } from '@/lib/texts'
 
 describe('Daily Shloka ("दैनिक श्लोक") Engine', () => {
   it('contains wisdom corpus entries spanning multiple canonical scriptures', () => {
     expect(ALL_WISDOM_CORPUS.length).toBeGreaterThanOrEqual(17)
   })
 
-  it('filters active shlokas strictly by 100% completed scriptures', () => {
+  it('filters active shlokas to books with verified verse text (owner rule, 13 Dec 2026)', () => {
     const active = getActiveDailyShlokas()
     expect(active.length).toBeGreaterThan(0)
 
     active.forEach(v => {
-      expect(isTextCompleted(v.bookSlug)).toBe(true)
+      expect(isTextVerified(v.bookSlug)).toBe(true)
     })
   })
 
@@ -40,10 +40,10 @@ describe('Daily Shloka ("दैनिक श्लोक") Engine', () => {
 
   it('returns a valid daily verse from getTodaysShloka()', () => {
     const today = getTodaysShloka()
-    expect(today).toBeDefined()
+    if (!today) throw new Error('no verified daily verse')
     expect(today.sanskrit).toBeTruthy()
     expect(today.translation).toBeTruthy()
-    expect(isTextCompleted(today.bookSlug)).toBe(true)
+    expect(isTextVerified(today.bookSlug)).toBe(true)
   })
 
   it('allows registering and updating daily verses dynamically', () => {

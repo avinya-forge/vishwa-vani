@@ -26,37 +26,23 @@ describe('RoadmapClient Component', () => {
     expect(screen.getAllByText('Pipeline').length).toBeGreaterThan(0)
   })
 
-  it('renders Pool 1 Gold Certified scriptures', () => {
+  it('shows the GOLD pool only when a book is GOLD in the manifest (owner rule, 13 Dec 2026)', () => {
     render(<RoadmapClient stats={mockRoadmapStats} />)
 
-    expect(screen.getByText(/GOLD: complete and sourced/i)).toBeInTheDocument()
-    // Verify core gold books
+    // No book is GOLD yet, so the GOLD pool is not shown; the books stay in the pipeline pool.
+    expect(screen.queryByText(/GOLD: complete and sourced/i)).not.toBeInTheDocument()
     expect(screen.getByText('Bhagavad Gita')).toBeInTheDocument()
-    expect(screen.getByText('Isha Upanishad')).toBeInTheDocument()
     expect(screen.getByText('Kena Upanishad')).toBeInTheDocument()
-    expect(screen.getByText('Yoga Sutras of Patanjali')).toBeInTheDocument()
-    expect(screen.getByText('Vishnu Purana')).toBeInTheDocument()
-    expect(screen.getByText('Garuda Purana')).toBeInTheDocument()
-    expect(screen.getByText('16 Samskaras (Ritual Handbook)')).toBeInTheDocument()
   })
 
   it('filters by pool tabs (GOLD vs Ingestion Pipeline)', () => {
     render(<RoadmapClient stats={mockRoadmapStats} />)
 
-    // Filter to 100% Verified only
-    const verifiedOnlyBtn = screen.getByRole('button', { name: /GOLD \(/i })
-    fireEvent.click(verifiedOnlyBtn)
-
-    // Only manifest GOLD books are in this pool (owner rule, 13 Dec 2026); the Gita is SILVER.
-    expect(screen.getAllByText('Kena Upanishad').length).toBeGreaterThan(0)
-    expect(screen.queryByText('Bhagavad Gita')).not.toBeInTheDocument()
-    expect(screen.queryByText(/Pool 2: Ingestion & Pipeline/i)).not.toBeInTheDocument()
-
-    // Filter to Pipeline only
-    const pipelineBtn = screen.getByRole('button', { name: /Ingestion Pipeline/i })
-    fireEvent.click(pipelineBtn)
-
+    // With no GOLD book, the GOLD filter shows no pool and the pipeline pool stays visible.
+    fireEvent.click(screen.getByRole('button', { name: /GOLD \(/i }))
     expect(screen.queryByText(/GOLD: complete and sourced/i)).not.toBeInTheDocument()
+
+    fireEvent.click(screen.getByRole('button', { name: /Ingestion Pipeline/i }))
     expect(screen.getByText(/Pool 2: Ingestion & Pipeline/i)).toBeInTheDocument()
   })
 

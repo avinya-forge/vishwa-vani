@@ -11,6 +11,10 @@ export default function DailyShloka() {
   // State
   const [selectedBookFilter, setSelectedBookFilter] = useState<string>('all')
   const [currentIndex, setCurrentIndex] = useState(0)
+  // Commentaries are off by default (owner, 13 Dec 2026).
+  const [showCommentary, setShowCommentary] = useState(false)
+  // The daily corpus commentaries are hand-written and carry no source (CONT-006). Off until sourced.
+  const DAILY_COMMENTARY_SOURCED = false
   const [selectedScholarIndex, setSelectedScholarIndex] = useState(0)
   const [copied, setCopied] = useState(false)
 
@@ -62,7 +66,9 @@ export default function DailyShloka() {
   }, [currentIndex])
 
   const safeIndex = currentIndex < activeVerses.length ? currentIndex : 0
-  const verse: DailyVerse = activeVerses[safeIndex] || allVerses[0]
+  const verse: DailyVerse | undefined = activeVerses[safeIndex] || allVerses[0]
+  // No verified books yet: show nothing rather than an unsourced quote.
+  if (!verse) return null
   const activeCommentary = verse.commentaries[selectedScholarIndex] || verse.commentaries[0]
 
   const nextVerse = () => {
@@ -245,7 +251,19 @@ export default function DailyShloka() {
         </div>
 
         {/* Multi-Scholar Commentary Section */}
-        {verse.commentaries && verse.commentaries.length > 0 && (
+        {DAILY_COMMENTARY_SOURCED && verse.commentaries && verse.commentaries.length > 0 && (
+          <div className="px-6 sm:px-10 py-4 border-t border-amber-100/80 dark:border-stone-800">
+            <button
+              type="button"
+              aria-expanded={showCommentary}
+              onClick={() => setShowCommentary(v => !v)}
+              className="text-[10px] font-black uppercase tracking-[0.2em] text-orange-700 dark:text-orange-400 hover:underline"
+            >
+              {showCommentary ? 'Hide' : 'Show'} commentaries ({verse.commentaries.length})
+            </button>
+          </div>
+        )}
+        {DAILY_COMMENTARY_SOURCED && showCommentary && verse.commentaries && verse.commentaries.length > 0 && (
           <div className="px-6 sm:px-10 py-6 border-t border-amber-100/80 dark:border-stone-800 bg-orange-50/20 dark:bg-orange-950/10">
             <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
               <p className="text-[10px] font-black uppercase tracking-[0.2em] text-stone-400 dark:text-stone-500">

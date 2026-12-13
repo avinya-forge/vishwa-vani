@@ -20,7 +20,7 @@
         }
       ],
       "last_promoted": "2026-08-22",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 19,
       "expected_verses": 19,
       "coverage": 100.0,
@@ -33,8 +33,10 @@
       },
       "failing_rules": [
         "verse_text_sourced",
-        "translation_sourced"
-      ]
+        "translation_sourced",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "bhagavad-gita",
@@ -160,7 +162,7 @@
       ],
       "last_audit": "2026-04-15",
       "last_promoted": "2026-10-07",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 700,
       "expected_verses": 700,
       "coverage": 100.0,
@@ -174,8 +176,10 @@
       "failing_rules": [
         "verse_text_sourced",
         "commentary_sourced",
-        "validator_clean"
-      ]
+        "validator_clean",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "mahabharata",
@@ -290,7 +294,7 @@
       ],
       "note": "Gold chapter files deleted 2026-04-25 (were mock data). Real KMG silver data at data/2-silver/mahabharata/parva-1/. Pipeline not yet run. See backlog MBH-DATA-* tasks.",
       "last_promoted": "2026-10-11",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 19,
       "expected_verses": 73784,
       "coverage": 0.0,
@@ -306,8 +310,10 @@
         "verse_text_sourced",
         "translation_sourced",
         "commentary_sourced",
-        "no_unsourced_layer"
-      ]
+        "no_unsourced_layer",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "bhagavata-purana",
@@ -381,7 +387,7 @@
         "mr": "श्रीमद भागवत पुराण (12 स्कन्ध)",
         "sa": "श्रीमद्भागवतपुराणम्"
       },
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 19,
       "expected_verses": 18000,
       "coverage": 0.1,
@@ -397,8 +403,10 @@
         "verse_text_sourced",
         "translation_sourced",
         "commentary_sourced",
-        "no_unsourced_layer"
-      ]
+        "no_unsourced_layer",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "garuda-purana",
@@ -416,7 +424,7 @@
         }
       ],
       "last_promoted": "2026-10-11",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 26,
       "expected_verses": 19000,
       "coverage": 0.1,
@@ -432,8 +440,10 @@
         "verse_text_sourced",
         "translation_sourced",
         "commentary_sourced",
-        "no_unsourced_layer"
-      ]
+        "no_unsourced_layer",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "vishnu-purana",
@@ -471,7 +481,7 @@
         }
       ],
       "last_promoted": "2026-10-11",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 60,
       "expected_verses": 7000,
       "coverage": 0.9,
@@ -487,8 +497,10 @@
         "verse_text_sourced",
         "translation_sourced",
         "commentary_sourced",
-        "no_unsourced_layer"
-      ]
+        "no_unsourced_layer",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "samskaras",
@@ -511,7 +523,7 @@
         }
       ],
       "last_promoted": "2026-10-11",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 24,
       "expected_verses": null,
       "coverage": null,
@@ -527,8 +539,10 @@
         "verse_text_sourced",
         "translation_sourced",
         "commentary_sourced",
-        "no_unsourced_layer"
-      ]
+        "no_unsourced_layer",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "yoga-sutras",
@@ -556,7 +570,7 @@
         }
       ],
       "last_promoted": "2026-10-11",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 195,
       "expected_verses": 195,
       "coverage": 100.0,
@@ -569,8 +583,10 @@
       },
       "failing_rules": [
         "verse_text_sourced",
-        "commentary_sourced"
-      ]
+        "commentary_sourced",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "kena-upanishad",
@@ -583,7 +599,7 @@
         }
       ],
       "last_promoted": "2026-06-27",
-      "status": "GOLD",
+      "status": "SILVER",
       "served_verses": 35,
       "expected_verses": 35,
       "coverage": 100.0,
@@ -594,7 +610,10 @@
         "source_count": 3,
         "unsourced_layers": false
       },
-      "failing_rules": []
+      "failing_rules": [
+        "manual_signoff"
+      ],
+      "next_check": "GOLD: manual_signoff"
     },
     {
       "book_id": "stotras",
@@ -607,7 +626,7 @@
         }
       ],
       "last_promoted": "2026-10-11",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 20,
       "expected_verses": null,
       "coverage": null,
@@ -623,8 +642,10 @@
         "verse_text_sourced",
         "translation_sourced",
         "commentary_sourced",
-        "no_unsourced_layer"
-      ]
+        "no_unsourced_layer",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "brahma-sutras",
@@ -652,7 +673,7 @@
         }
       ],
       "last_promoted": "2026-10-11",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 20,
       "expected_verses": 555,
       "coverage": 3.6,
@@ -668,8 +689,10 @@
         "verse_text_sourced",
         "translation_sourced",
         "commentary_sourced",
-        "no_unsourced_layer"
-      ]
+        "no_unsourced_layer",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "samaveda",
@@ -687,7 +710,7 @@
         }
       ],
       "last_promoted": "2026-10-11",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 20,
       "expected_verses": 1875,
       "coverage": 1.1,
@@ -703,8 +726,10 @@
         "verse_text_sourced",
         "translation_sourced",
         "commentary_sourced",
-        "no_unsourced_layer"
-      ]
+        "no_unsourced_layer",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "manusmriti",
@@ -772,7 +797,7 @@
         }
       ],
       "last_promoted": "2026-10-11",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 24,
       "expected_verses": 2684,
       "coverage": 0.9,
@@ -788,8 +813,10 @@
         "verse_text_sourced",
         "translation_sourced",
         "commentary_sourced",
-        "no_unsourced_layer"
-      ]
+        "no_unsourced_layer",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "atharvaveda",
@@ -897,7 +924,7 @@
         }
       ],
       "last_promoted": "2026-10-11",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 20,
       "expected_verses": 5977,
       "coverage": 0.3,
@@ -913,8 +940,10 @@
         "verse_text_sourced",
         "translation_sourced",
         "commentary_sourced",
-        "no_unsourced_layer"
-      ]
+        "no_unsourced_layer",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "ramayana",
@@ -969,7 +998,7 @@
         }
       ],
       "last_promoted": "2026-10-11",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 21,
       "expected_verses": 24000,
       "coverage": 0.1,
@@ -985,8 +1014,10 @@
         "verse_text_sourced",
         "translation_sourced",
         "commentary_sourced",
-        "no_unsourced_layer"
-      ]
+        "no_unsourced_layer",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "rigveda",
@@ -1056,7 +1087,7 @@
         }
       ],
       "last_promoted": "2026-10-11",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 12,
       "expected_verses": 10552,
       "coverage": 0.1,
@@ -1072,8 +1103,10 @@
         "verse_text_sourced",
         "translation_sourced",
         "commentary_sourced",
-        "no_unsourced_layer"
-      ]
+        "no_unsourced_layer",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "yajurveda",
@@ -1293,7 +1326,7 @@
         }
       ],
       "last_promoted": "2026-10-11",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 40,
       "expected_verses": 1975,
       "coverage": 2.0,
@@ -1309,8 +1342,10 @@
         "verse_text_sourced",
         "translation_sourced",
         "commentary_sourced",
-        "no_unsourced_layer"
-      ]
+        "no_unsourced_layer",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "dasbodh",
@@ -1438,7 +1473,7 @@
         }
       ],
       "last_promoted": "2026-10-11",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 20,
       "expected_verses": 7751,
       "coverage": 0.3,
@@ -1454,8 +1489,10 @@
         "verse_text_sourced",
         "translation_sourced",
         "commentary_sourced",
-        "no_unsourced_layer"
-      ]
+        "no_unsourced_layer",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "skanda-purana",
@@ -1518,7 +1555,7 @@
         }
       ],
       "last_promoted": "2026-10-11",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 7,
       "expected_verses": 81000,
       "coverage": 0.0,
@@ -1534,8 +1571,10 @@
         "verse_text_sourced",
         "translation_sourced",
         "commentary_sourced",
-        "no_unsourced_layer"
-      ]
+        "no_unsourced_layer",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "mandukya-upanishad",
@@ -1554,7 +1593,7 @@
           "verse_count": 2
         }
       ],
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 2,
       "expected_verses": 12,
       "coverage": 16.7,
@@ -1570,8 +1609,10 @@
         "verse_text_sourced",
         "translation_sourced",
         "commentary_sourced",
-        "no_unsourced_layer"
-      ]
+        "no_unsourced_layer",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "katha-upanishad",
@@ -1595,7 +1636,7 @@
         }
       ],
       "last_promoted": "2026-10-11",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 12,
       "expected_verses": 119,
       "coverage": 10.1,
@@ -1611,8 +1652,10 @@
         "verse_text_sourced",
         "translation_sourced",
         "commentary_sourced",
-        "no_unsourced_layer"
-      ]
+        "no_unsourced_layer",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "mundaka-upanishad",
@@ -1641,7 +1684,7 @@
         }
       ],
       "last_promoted": "2026-10-11",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 7,
       "expected_verses": 64,
       "coverage": 10.9,
@@ -1657,8 +1700,10 @@
         "verse_text_sourced",
         "translation_sourced",
         "commentary_sourced",
-        "no_unsourced_layer"
-      ]
+        "no_unsourced_layer",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "prashna-upanishad",
@@ -1702,7 +1747,7 @@
         }
       ],
       "last_promoted": "2026-10-11",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 7,
       "expected_verses": 67,
       "coverage": 10.4,
@@ -1718,8 +1763,10 @@
         "verse_text_sourced",
         "translation_sourced",
         "commentary_sourced",
-        "no_unsourced_layer"
-      ]
+        "no_unsourced_layer",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "taittiriya-upanishad",
@@ -1748,7 +1795,7 @@
         }
       ],
       "last_promoted": "2026-10-11",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 7,
       "expected_verses": null,
       "coverage": null,
@@ -1764,8 +1811,10 @@
         "verse_text_sourced",
         "translation_sourced",
         "commentary_sourced",
-        "no_unsourced_layer"
-      ]
+        "no_unsourced_layer",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "aitareya-upanishad",
@@ -1794,7 +1843,7 @@
         }
       ],
       "last_promoted": "2026-10-11",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 6,
       "expected_verses": 33,
       "coverage": 18.2,
@@ -1810,8 +1859,10 @@
         "verse_text_sourced",
         "translation_sourced",
         "commentary_sourced",
-        "no_unsourced_layer"
-      ]
+        "no_unsourced_layer",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "shri-guru-charitra",
@@ -1830,7 +1881,7 @@
         }
       ],
       "last_promoted": "2026-10-13",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 3,
       "expected_verses": 7491,
       "coverage": 0.0,
@@ -1846,8 +1897,10 @@
         "verse_text_sourced",
         "translation_sourced",
         "commentary_sourced",
-        "no_unsourced_layer"
-      ]
+        "no_unsourced_layer",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "gondavalekar-maharaj-pravachane",
@@ -1866,7 +1919,7 @@
         }
       ],
       "last_promoted": "2026-10-13",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 3,
       "expected_verses": null,
       "coverage": null,
@@ -1882,8 +1935,10 @@
         "verse_text_sourced",
         "translation_sourced",
         "commentary_sourced",
-        "no_unsourced_layer"
-      ]
+        "no_unsourced_layer",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "tembe-swami-charitra",
@@ -1902,7 +1957,7 @@
         }
       ],
       "last_promoted": "2026-10-13",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 2,
       "expected_verses": null,
       "coverage": null,
@@ -1918,8 +1973,10 @@
         "verse_text_sourced",
         "translation_sourced",
         "commentary_sourced",
-        "no_unsourced_layer"
-      ]
+        "no_unsourced_layer",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "sai-satcharitra",
@@ -1938,7 +1995,7 @@
         }
       ],
       "last_promoted": "2026-10-13",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 2,
       "expected_verses": 9300,
       "coverage": 0.0,
@@ -1954,8 +2011,10 @@
         "verse_text_sourced",
         "translation_sourced",
         "commentary_sourced",
-        "no_unsourced_layer"
-      ]
+        "no_unsourced_layer",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "shri-gajanan-vijay",
@@ -1974,7 +2033,7 @@
         }
       ],
       "last_promoted": "2026-10-13",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 2,
       "expected_verses": null,
       "coverage": null,
@@ -1990,8 +2049,10 @@
         "verse_text_sourced",
         "translation_sourced",
         "commentary_sourced",
-        "no_unsourced_layer"
-      ]
+        "no_unsourced_layer",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "shvetashvatara-upanishad",
@@ -2010,7 +2071,7 @@
         }
       ],
       "last_promoted": "2026-10-13",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 2,
       "expected_verses": 113,
       "coverage": 1.8,
@@ -2026,8 +2087,10 @@
         "verse_text_sourced",
         "translation_sourced",
         "commentary_sourced",
-        "no_unsourced_layer"
-      ]
+        "no_unsourced_layer",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "vidura-niti",
@@ -2046,7 +2109,7 @@
         }
       ],
       "last_promoted": "2026-10-13",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 2,
       "expected_verses": null,
       "coverage": null,
@@ -2062,8 +2125,10 @@
         "verse_text_sourced",
         "translation_sourced",
         "commentary_sourced",
-        "no_unsourced_layer"
-      ]
+        "no_unsourced_layer",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     },
     {
       "book_id": "chanakya-niti",
@@ -2082,7 +2147,7 @@
         }
       ],
       "last_promoted": "2026-10-13",
-      "status": "SILVER",
+      "status": "DRAFT",
       "served_verses": 2,
       "expected_verses": 340,
       "coverage": 0.6,
@@ -2098,8 +2163,10 @@
         "verse_text_sourced",
         "translation_sourced",
         "commentary_sourced",
-        "no_unsourced_layer"
-      ]
+        "no_unsourced_layer",
+        "manual_signoff"
+      ],
+      "next_check": "BRONZE: verse_text_sourced"
     }
   ]
 }

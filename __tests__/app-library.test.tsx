@@ -49,9 +49,8 @@ describe('LibraryClient (LIB-002)', () => {
     const goldFilterBtn = screen.getByRole('button', { name: /GOLD editions/i })
     fireEvent.click(goldFilterBtn)
 
-    // Kena is the only book with every GOLD rule passing in data/manifest.json today.
-    expect(screen.getByText('Kena Upanishad')).toBeInTheDocument()
-    // Books with gaps are SILVER, however complete they look.
+    // No book is GOLD in data/manifest.json today (sign-off pending), so no GOLD book is listed.
+    expect(screen.queryByText('Kena Upanishad')).not.toBeInTheDocument()
     expect(screen.queryByText('Bhagavad Gita')).not.toBeInTheDocument()
     expect(screen.queryByText('Isha Upanishad')).not.toBeInTheDocument()
     expect(screen.queryByText('Dasbodh')).not.toBeInTheDocument()
