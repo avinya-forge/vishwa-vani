@@ -23,7 +23,7 @@ ALLOWED = [
     r"^data/sources/reports/[^/]+\.md$",
     r"^data/2-silver/[^/]+/sourced/[^/]+\.jsonl$",
     r"^sources/[^/]+\.toml$",
-    r"^docs/agents/runs/[^/]+\.md$",
+    r"^docs/(agents/runs|archive/agent-runs)/[^/]+\.md$",
 ]
 FORBIDDEN_NAMES = re.compile(r"(__pycache__|\.env$|\.pem$|id_rsa|\.key$)")
 MAX_BYTES = 5 * 1024 * 1024

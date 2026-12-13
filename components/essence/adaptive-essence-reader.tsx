@@ -206,7 +206,7 @@ export default function AdaptiveEssenceReader({ digest, chapterSummaries, knowle
           <div className="p-6 sm:p-8 rounded-3xl bg-white border border-stone-200/90 shadow-sm space-y-4">
             <div className="flex items-center gap-2.5 pb-2 border-b border-stone-100">
               <span className="text-xl">🏛️</span>
-              <h2 className="text-lg font-serif font-black text-stone-900">Historical Setting &amp; Seeker Dilemma</h2>
+              <h2 className="text-lg font-serif font-black text-stone-900">Historical setting &amp; seeker dilemma <span className="text-[10px] font-bold text-stone-400 uppercase tracking-wider">(editorial)</span></h2>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
               <div className="p-3.5 rounded-xl bg-stone-50 border border-stone-100">
@@ -240,7 +240,7 @@ export default function AdaptiveEssenceReader({ digest, chapterSummaries, knowle
                 <h3 className="text-xl font-serif font-black text-stone-900">{ch.title}</h3>
 
                 <div className="space-y-2">
-                  <strong className="text-[10px] font-black uppercase tracking-widest text-stone-400 block">Topics Discussed</strong>
+                  <strong className="text-[10px] font-black uppercase tracking-widest text-stone-400 block">Topics discussed (editorial)</strong>
                   <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-stone-700">
                     {ch.short.topics.map((t, idx) => (
                       <li key={idx} className="flex items-start gap-2 bg-stone-50 p-2.5 rounded-xl border border-stone-100">

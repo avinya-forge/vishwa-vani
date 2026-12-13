@@ -22,7 +22,7 @@ export interface NVFLayer {
   author_bio?: string;
   author_label?: string;
   author_icon?: string;
-  /** Provenance of a sourced layer (docs/data-pipeline.md section 8). */
+  /** Provenance of a sourced layer (docs/PROVENANCE_AND_COPYRIGHT.md). */
   source?: NVFSource;
   review?: string;
   /** Verse ids a passage applies to; stored once, on the first verse. */

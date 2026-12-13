@@ -172,3 +172,28 @@ describe('OPS-002 / feedback digest / engine page (13 Dec 2026)', () => {
     expect(src).toMatch(/notFound\(\)/)
   })
 })
+
+describe('UI-SHL-02: the commentary heading names the scholar in full', () => {
+  it('the heading uses the full name, with the short label only as a fallback', () => {
+    const src = read('components/shloka/verse-commentary-section.tsx')
+    expect(src).toMatch(/data-testid="commentary-author"[^>]*>\{meta\.name \|\| meta\.label\}/)
+  })
+})
+
+describe('ESS-01 (complete): every editorial block on the essence page is labelled', () => {
+  it('setting, topics, dilemma and resolution carry the editorial label', () => {
+    const src = read('components/essence/adaptive-essence-reader.tsx')
+    expect(src).toMatch(/Historical setting &amp; seeker dilemma/)
+    expect(src).toMatch(/\(editorial\)/g)
+    expect((src.match(/\(editorial\)/g) ?? []).length).toBeGreaterThanOrEqual(4)
+  })
+})
+
+describe('DOC-002: the README makes no claims the code does not support', () => {
+  it('no "three languages" interface claim, no "retired 5 labs" claim, no "semantic search built" claim', () => {
+    const readme = read('README.md')
+    expect(readme).not.toMatch(/interface is in English, Hindi and Marathi/)
+    expect(readme).not.toMatch(/retirement of 5 labs are on a branch/)
+    expect(readme).not.toMatch(/Semantic search is not built yet/)
+  })
+})

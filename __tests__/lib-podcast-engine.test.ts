@@ -141,3 +141,24 @@ describe('Chapter Podcast Narration Engine (lib/audio/podcast-engine.ts)', () =>
     expect(manifest.segments).toHaveLength(2);
   });
 });
+
+describe('UX-BED-01: English narration sentences are short', () => {
+  it('no English intro, lead-in or outro sentence is longer than 15 words', async () => {
+    const { buildChapterPodcastManifest } = await import('@/lib/audio/podcast-engine')
+    const manifest = buildChapterPodcastManifest({
+      bookSlug: 'bhagavad-gita', bookTitle: 'Bhagavad Gita', chapter: 2, language: 'en',
+      verses: [{ chapter: 2, verse: 47, original: 'कर्मण्येवाधिकारस्ते', translation: 'You have a right to action alone and not to its fruit at all.', layers: {} }],
+      includeCommentary: false,
+    })
+    // The script's own sentences: intro and outro. (A verse translation is source text, not script.)
+    const own = manifest.segments.filter(s => s.type === 'intro' || s.type === 'outro').map(s => s.text)
+    expect(own).toHaveLength(2)
+    for (const text of own) {
+      for (const sentence of text.split(/[.!?]+/).map(x => x.trim()).filter(Boolean)) {
+        expect(sentence.split(/\s+/).length).toBeLessThanOrEqual(15)
+      }
+    }
+    const meaning = manifest.segments.find(s => s.type === 'verse_meaning')
+    expect(meaning?.text.startsWith('Verse 2.47. In plain words: ')).toBe(true)
+  })
+})

@@ -256,7 +256,7 @@ def main(argv: list[str]) -> int:
         feedback = f"\nYour previous answer:\n{json.dumps(ans, ensure_ascii=False)}\nThe engine reported: {summary}\nFix the config and return the full JSON again.\n"
     else:
         log.append(f"Stopped after {tries} tries (circuit breaker).")
-    runlog = ROOT / "docs/agents/runs" / f"{time.strftime('%Y%m%d-%H%M')}-{stub['source_id']}.md"
+    runlog = ROOT / "docs/archive/agent-runs" / f"{time.strftime('%Y%m%d-%H%M')}-{stub['source_id']}.md"
     runlog.parent.mkdir(parents=True, exist_ok=True)
     runlog.write_text("\n".join(log) + "\n", encoding="utf8")
     print("run log:", runlog.relative_to(ROOT))

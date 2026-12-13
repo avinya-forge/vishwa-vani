@@ -3,7 +3,7 @@
 > Generated from `data/project-status.json` by `scripts/pipeline/project_status.py`. Do not edit by hand.
 > **Updated only at milestones**, never on every commit. Run with `--milestone "<name>"` when a milestone is reached.
 
-- Milestone: **13 Dec 2026: cleanup and backlog reorganised (fix stream on PR #199, not deployed)**
+- Milestone: **13 Dec 2026: cleanup defined, top 10 of the next 20 done (on branch, not deployed)**
 - As of: **2026-12-13**
 - Version: **1.1.0**
 
@@ -19,7 +19,7 @@
 
 ## Backlog (docs/backlog.md register)
 
-- Items: **146**. Done: **15**. Fixed on a branch, awaiting deploy: **49**. Open: **81**. Blocked: **1**. Other: **0**.
+- Items: **146**. Done: **23**. Fixed on a branch, awaiting deploy: **44**. Open: **78**. Blocked: **1**. Other: **0**.
 
 ## Sources
 

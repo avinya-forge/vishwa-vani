@@ -60,7 +60,7 @@ export default function VerseCommentarySection({
           <div key={ci} className={ci > 0 ? 'mt-4 sm:mt-5 pt-4 sm:pt-5 border-t border-orange-100 dark:border-orange-500/10' : ''}>
             <div className="flex items-center gap-2 mb-2 flex-wrap">
               <span className="text-sm">{meta.icon}</span>
-              <span className="text-[9px] font-black uppercase tracking-widest text-orange-700 dark:text-orange-500 break-words">{meta.label}</span>
+              <span data-testid="commentary-author" className="text-[11px] font-black tracking-wide text-orange-700 dark:text-orange-500 break-words">{meta.name || meta.label}</span>
             </div>
             <CoversNote layer={comment} />
             {comment._pointer ? (
