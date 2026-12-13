@@ -115,9 +115,9 @@ export default function SearchClient() {
       <div className="max-w-4xl mx-auto mb-12">
         <header className="mb-10">
           <span className="label-bold text-amber-600 dark:text-amber-400 mb-4 block">Universal Search</span>
-          <h1 className="text-[clamp(2.25rem,4vw+1rem,3.5rem)] font-serif font-black text-stone-900 dark:text-stone-100 mb-6 flex items-center gap-4 text-balance">
-             Explore the <span className="text-amber-600 dark:text-amber-400">Vedic Wikipedia</span>
-          </h1>
+          <h2 className="text-[clamp(2.25rem,4vw+1rem,3.5rem)] font-serif font-black text-stone-900 dark:text-stone-100 mb-6 flex items-center gap-4 text-balance">
+             Search the <span className="text-amber-600 dark:text-amber-400">scriptures</span>
+          </h2>
         </header>
         
         <div className="relative group">

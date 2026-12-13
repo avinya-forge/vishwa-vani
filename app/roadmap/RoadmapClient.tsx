@@ -510,7 +510,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
               </div>
               <div className="bg-white/5 border border-white/10 rounded-2xl p-3 text-center">
                 <CheckCircle2 className="w-4 h-4 text-emerald-400 mx-auto mb-1" />
-                <div className="text-xs font-black text-white">Zero Hallucination</div>
+                <div className="text-xs font-black text-white">Sourced, not generated</div>
                 <div className="text-[9px] text-stone-400">Human Source Verified</div>
               </div>
             </div>
@@ -659,7 +659,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
                     {completedBooks.length} of {VEDIC_LIBRARY.length} books are GOLD. The rest are shown with their real tier.
                   </h3>
                   <p className="text-sm text-stone-600 dark:text-stone-400 max-w-xl mx-auto">
-                    Every scripture in the canonical collection is fully verified with complete chapters, authentic Sanskrit verses, IAST transliteration, multilingual translations, and multi-scholar commentaries.
+                    Only books whose verse text and commentary pass every check are GOLD. The rest are shown with their real stage and next step.
                   </p>
                 </div>
               ) : (

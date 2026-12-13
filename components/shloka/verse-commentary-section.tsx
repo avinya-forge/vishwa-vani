@@ -69,7 +69,7 @@ export default function VerseCommentarySection({
               </p>
             ) : (
             <>
-            <p className={`text-stone-700 dark:text-stone-300 leading-[1.8] text-[15px] sm:text-[17px] ${comment.script === 'iast' ? 'font-sans' : 'font-serif'} whitespace-pre-line break-words overflow-wrap-anywhere text-pretty`}>
+            <p lang={comment.script === 'iast' ? 'sa-Latn' : ((comment.lang as string) || 'en')} className={`text-stone-700 dark:text-stone-300 leading-[1.8] text-[15px] sm:text-[17px] ${comment.script === 'iast' ? 'font-sans' : 'font-serif'} whitespace-pre-line break-words overflow-wrap-anywhere text-pretty`}>
               {cleanText(comment.content as string)}
             </p>
             </>

@@ -24,18 +24,14 @@ export async function POST(request: Request) {
 
     const githubToken = process.env.GITHUB_TOKEN
 
-    // 2. Mocking response in development/test/missing token scenarios
-    if (githubToken) {
+    // RATE-01 (BUG-086 class): same inverted token branch as feedback. A token sends the rating;
+    // no token is an honest 503 in production, and a mock in development.
+    if (!githubToken) {
       if (process.env.NODE_ENV === 'production') {
-        console.error('Missing GITHUB_TOKEN in production environment');
+        console.error('GITHUB_TOKEN is not set: ratings cannot be delivered')
         return NextResponse.json({ error: 'Service temporarily unavailable', code: 'SERVICE_UNAVAILABLE' }, { status: 503 })
-      } else {
-        return NextResponse.json({
-          success: true,
-          mocked: true,
-          message: 'Commentary rating submitted successfully (mocked)'
-        })
       }
+      return NextResponse.json({ success: true, mocked: true, message: 'Commentary rating submitted successfully (mocked)' })
     }
 
     // 3. Formulating GitHub Issue title and body for structured DB logging
@@ -67,7 +63,8 @@ ${feedbackText ? escapeMarkdown(feedbackText) : 'No qualitative comments provide
       })
     })
 
-    if (response.ok) {
+    // RATE-02: the check was inverted, so every successful rating was reported as a failure.
+    if (!response.ok) {
       const errorData = await response.json()
       console.error('GitHub API error during rating submission:', errorData)
       return NextResponse.json(

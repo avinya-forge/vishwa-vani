@@ -72,3 +72,54 @@ describe('copy: no internal jargon on visitor pages', () => {
     expect(src).toMatch(/isTextVerified/)
   })
 })
+
+describe('ESS-01: essence summaries are labelled as editorial', () => {
+  it('the labels and the disclaimer are on the page', () => {
+    const src = read('components/essence/adaptive-essence-reader.tsx')
+    expect(src).toMatch(/Core dilemma \(editorial\)/)
+    expect(src).toMatch(/Resolution \(editorial\)/)
+    expect(src).toMatch(/are editorial, written to help reading/)
+  })
+})
+
+describe('UX-306: every text block names its own language', () => {
+  it('commentary paragraphs take the layer language', () => {
+    expect(read('components/shloka/verse-commentary-section.tsx')).toMatch(/lang=\{comment\.script === 'iast'/)
+  })
+  it('the regional translation takes the selected language', () => {
+    expect(read('components/shloka/study-client.tsx')).toMatch(/lang=\{languageSelection === 'sa' \? 'sa' : languageSelection\}/)
+    expect(read('components/shloka/verse-base-translation.tsx')).toMatch(/lang=\{lang\}/)
+  })
+})
+
+describe('UX-309: saved verses say they are kept on this device', () => {
+  it('the bookmark controls state the local-only scope', () => {
+    const src = read('components/shloka/study-client.tsx')
+    expect(src).toMatch(/saved on this device/)
+  })
+})
+
+describe('hygiene: the pre-push hook is executable', () => {
+  it('git records it as 100755', () => {
+    const { execSync } = require('child_process') as typeof import('child_process')
+    const mode = execSync('git ls-files -s .githooks/pre-push', { cwd: path.join(__dirname, '..'), encoding: 'utf8' })
+    expect(mode.startsWith('100755')).toBe(true)
+  })
+})
+
+describe('UX-310: the search page has a server-rendered heading and no "Vedic Wikipedia" claim', () => {
+  it('heading is in the page source and the claim is gone', () => {
+    const src = read('app/search/page.tsx')
+    expect(src).toMatch(/<h1 /)
+    expect(src).not.toMatch(/Vedic Wikipedia/)
+  })
+})
+
+describe('copy sweep: no unsupported claims in the UI', () => {
+  const banned = [/Vedic Wikipedia/, /Zero Hallucination/, /authentic Sanskrit verses/, /fully verified with complete chapters/, /authentic Sanskrit typography/]
+  it.each(['app/roadmap/RoadmapClient.tsx', 'components/essence/adaptive-essence-reader.tsx', 'components/search/search-client.tsx'])(
+    '%s carries none of the banned claims', file => {
+      const src = read(file)
+      for (const re of banned) expect(src).not.toMatch(re)
+    })
+})

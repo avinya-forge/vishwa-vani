@@ -70,6 +70,8 @@ function getClient(lakeFile: string): Client {
 
   // Fallback to local SQLite file for local dev / unmigrated states
   let dbPath = path.join(process.cwd(), 'public', lakeFile);
+  // BUG-002 / BUG-088: tests point this at a copy, so no test writes into the shipped database.
+  if (process.env.VEDIC_LAKE_PATH) dbPath = process.env.VEDIC_LAKE_PATH;
   
   if (!fs.existsSync(/*turbopackIgnore: true*/ dbPath)) {
     const fallbacks = [

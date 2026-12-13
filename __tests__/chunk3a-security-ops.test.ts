@@ -166,3 +166,65 @@ describe('BUG-086: feedback is delivered or honestly refused', () => {
     expect(fetchSpy).toHaveBeenCalledWith('https://api.github.com/repos/avinya-forge/vishwa-vani/issues', expect.anything())
   })
 })
+
+describe('RATE-01/02: commentary ratings are delivered (BUG-086 class)', () => {
+  const { POST: ratingPost } = jest.requireActual('@/app/api/commentary-rating/route') as typeof import('@/app/api/commentary-rating/route')
+  const body = { scriptureId: 'bhagavad-gita', chapter: 2, verse: 47, scholarId: 'shankara', rating: 4 }
+  const ratingReq = (ip: string) => {
+    const raw = JSON.stringify(body)
+    return {
+      method: 'POST',
+      url: 'https://www.vishwa-vani.co.uk/api/commentary-rating',
+      json: async () => body,
+      text: async () => raw,
+      headers: { get: (k: string) => ({ 'content-type': 'application/json', 'x-forwarded-for': ip, origin: 'https://www.vishwa-vani.co.uk', host: 'www.vishwa-vani.co.uk' } as Record<string, string>)[k.toLowerCase()] ?? null },
+    } as unknown as Request
+  }
+  const env = process.env as Record<string, string | undefined>
+  const saved = { node: env.NODE_ENV, token: env.GITHUB_TOKEN }
+  afterEach(() => {
+    env.NODE_ENV = saved.node
+    if (saved.token === undefined) delete env.GITHUB_TOKEN; else env.GITHUB_TOKEN = saved.token
+    jest.restoreAllMocks()
+  })
+  const stub = (status: number) => {
+    const f = jest.fn(async () => ({ ok: status < 300, status, json: async () => ({ html_url: 'https://github.com/x/y/issues/2' }) }))
+    ;(globalThis as unknown as { fetch: unknown }).fetch = f
+    return f
+  }
+
+  it('production without a token answers 503 and does not call GitHub', async () => {
+    env.NODE_ENV = 'production'; delete env.GITHUB_TOKEN
+    const f = stub(201)
+    const res = await ratingPost(ratingReq('198.51.100.60'))
+    expect((res as unknown as { status: number }).status).toBe(503)
+    expect(f).not.toHaveBeenCalled()
+  })
+
+  it('with a token, a successful GitHub issue is reported as success', async () => {
+    env.NODE_ENV = 'production'; env.GITHUB_TOKEN = 'test-token'
+    const f = stub(201)
+    const res = await ratingPost(ratingReq('198.51.100.61'))
+    expect((res as unknown as { status: number }).status).toBe(200)
+    expect(f).toHaveBeenCalled()
+  })
+})
+
+describe('BUG-001: npm audit scripts point at files that exist', () => {
+  const scripts = JSON.parse(read('package.json')).scripts as Record<string, string>
+  it('every audit script names an existing file', () => {
+    for (const [name, cmd] of Object.entries(scripts)) {
+      if (!name.startsWith('audit')) continue
+      for (const f of cmd.match(/scripts\/[\w./-]+/g) ?? []) {
+        expect({ name, exists: fs.existsSync(path.join(root, f)) }).toEqual({ name, exists: true })
+      }
+    }
+  })
+})
+
+describe('DOC-001: one version number', () => {
+  it('the README version badge matches package.json', () => {
+    const version = JSON.parse(read('package.json')).version as string
+    expect(read('README.md')).toContain(`version-v${version}-orange`)
+  })
+})

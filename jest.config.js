@@ -7,6 +7,8 @@ module.exports = {
     '^react-markdown$': '<rootDir>/components/editor/__mocks__/react-markdown.js'
   },
   setupFilesAfterEnv: ['<rootDir>/jest.setup.ts'],
+  globalSetup: '<rootDir>/jest.global-setup.js',
+  globalTeardown: '<rootDir>/jest.global-teardown.js',
   // Coverage collection — run with: npm test -- --coverage
   collectCoverageFrom: [
     'app/**/*.{ts,tsx}',

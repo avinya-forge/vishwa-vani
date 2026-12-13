@@ -709,7 +709,7 @@ export default function StudyClient({
               {bookmarks.length > 0 && (
                 <button
                   onClick={jumpToFirstBookmark}
-                  title={`Jump to first bookmark (${bookmarks.length})`}
+                  title={`Jump to first saved verse (${bookmarks.length} saved on this device)`}
                   className="p-1.5 rounded-lg border border-stone-200 dark:border-stone-700 hover:border-orange-400 hover:text-orange-600 dark:hover:border-orange-500 transition-all bg-white dark:bg-stone-800 text-stone-500 dark:text-stone-400 relative"
                 >
                   <svg className="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24">
@@ -895,7 +895,7 @@ export default function StudyClient({
                     </button>
                     <button
                       onClick={() => toggleBookmark(v.id as string)}
-                      title={bookmarks.includes(v.id as string) ? 'Remove bookmark' : 'Add bookmark'}
+                      title={bookmarks.includes(v.id as string) ? 'Remove from saved verses (saved on this device only)' : 'Save this verse (saved on this device only)'}
                       className={`text-lg transition-colors ${
                         bookmarks.includes(v.id as string)
                           ? 'text-orange-700 hover:text-orange-600'
@@ -1008,6 +1008,7 @@ export default function StudyClient({
                       <VerseBaseTranslation
                         baseTranslation={regionalText}
                         cleanText={cleanText}
+                        lang={languageSelection === 'sa' ? 'sa' : languageSelection}
                       />
                     </div>
                   );
