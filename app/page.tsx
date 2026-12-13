@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { hasWrittenPreface } from '@/lib/preface'
 import { getTranslations } from 'next-intl/server'
 import { getVedicHierarchy, isTextCompleted } from '@/lib/texts'
+import { tierLabel } from '@/lib/book-tiers'
 import { getDynamicLibraryStats } from '@/lib/server-lake'
 import { setRequestLocale } from 'next-intl/server'
 import BeginReadingButton from '@/components/ui/begin-reading-button'
@@ -304,11 +305,11 @@ function BookCard({ book, locale }: { book: Record<string, unknown>, locale: str
           </span>
           {isCompleted ? (
             <span className="text-[9px] font-bold text-amber-800 bg-amber-50 border border-amber-200 px-2.5 py-1 rounded-md">
-              ✨ 100% GOLD EDITION
+              ✨ GOLD EDITION
             </span>
           ) : (
             <span className="text-[9px] font-bold text-stone-600 bg-stone-100 px-2.5 py-1 rounded-md">
-              📜 CANONICAL INGESTION
+              📜 {tierLabel(String(book.slug))}
             </span>
           )}
         </div>

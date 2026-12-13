@@ -255,6 +255,8 @@ export default function StudyClient({
   const defaultLanguage = 'en'
 
   const [scholarSelection, setScholarSelection] = useState<string[]>([])
+  // Commentaries are OFF by default (owner, 13 Dec 2026). The reader turns them on.
+  const [commentaryOn, setCommentaryOn] = useState(false)
   const [languageSelection, setLanguageSelection] = useState<string>('en')
   const [activeAdhyaya, setActiveAdhyaya] = useState<number>(currentAdhyaya || 1)
   const [bookmarks, setBookmarks] = useState<string[]>([])
@@ -347,24 +349,21 @@ export default function StudyClient({
   }, [chapter])
 
   useEffect(() => {
-    const savedScholars = localStorage.getItem('vishwa_scholar_pref')
     const savedLanguage = localStorage.getItem('vishwa_language_pref')
-
-    // Lean template: start with no commentaries selected (empty array)
-    if (savedScholars && savedScholars !== 'none') {
-      try {
-        const parsed = JSON.parse(savedScholars)
-        if (Array.isArray(parsed)) {
-          setScholarSelection(parsed.slice(0, 2)) // Limit to 2
-        } else {
-          setScholarSelection([])
-        }
-      } catch {
-        setScholarSelection([])
-      }
-    } else {
-      setScholarSelection([])
+    const realScholars = availableScholars.filter(s => s !== 'none')
+    let on = false
+    let saved: string[] = []
+    try {
+      on = localStorage.getItem('vishwa_commentary_on') === '1'
+      const raw = localStorage.getItem('vishwa_scholar_pref')
+      const parsed = raw ? JSON.parse(raw) : null
+      if (Array.isArray(parsed)) saved = parsed.filter((a: unknown) => typeof a === 'string' && realScholars.includes(a as string))
+    } catch {
+      // private mode or bad JSON: fall back to the defaults below
     }
+    setCommentaryOn(on)
+    // Several scholars can be shown together; with none saved, all of them are selected when commentaries are on.
+    setScholarSelection(saved.length > 0 ? saved : realScholars)
 
     if (savedLanguage && availableLanguages.includes(savedLanguage)) {
       setLanguageSelection(savedLanguage)
@@ -375,28 +374,23 @@ export default function StudyClient({
 
   const _updateScholar = (s: string[]) => {
     setScholarSelection(s)
-    localStorage.setItem('vishwa_scholar_pref', JSON.stringify(s))
+    try { localStorage.setItem('vishwa_scholar_pref', JSON.stringify(s)) } catch { /* ignore */ }
   }
 
+  // Chips: any number of scholars, each on or off.
   const _toggleScholar = (author: string) => {
-    let newSelection = [...scholarSelection].filter(s => s !== 'none')
-    if (newSelection.includes(author)) {
-      newSelection = newSelection.filter(a => a !== author)
-    } else {
-      // Max 2 authors (irrespective of language)
-      if (newSelection.length < 2) {
-        newSelection.push(author)
-      } else {
-        // Replace oldest valid selection
-        newSelection = [newSelection[1], author]
-      }
-    }
-    // Final check for 'none' fallback
-    if (newSelection.length === 0) newSelection = ['none']
-
-    setScholarSelection(newSelection)
-    localStorage.setItem('vishwa_scholar_pref', JSON.stringify(newSelection))
+    const next = scholarSelection.includes(author)
+      ? scholarSelection.filter(a => a !== author)
+      : [...scholarSelection, author]
+    _updateScholar(next)
     trackScholarSelection(textSlug, chapter, author)
+  }
+
+  const toggleCommentaryOn = () => {
+    const next = !commentaryOn
+    setCommentaryOn(next)
+    try { localStorage.setItem('vishwa_commentary_on', next ? '1' : '0') } catch { /* ignore */ }
+    if (next && scholarSelection.length === 0) _updateScholar(availableScholars.filter(s => s !== 'none'))
   }
 
   const updateLanguage = (lang: string) => {
@@ -468,10 +462,7 @@ export default function StudyClient({
            if (layer.type !== 'commentary') return false
            if (!layer.author) return false
            if (languageSelection !== 'all' && layer.lang && layer.lang !== languageSelection) return false
-           if (scholarSelection.length > 0) {
-             return scholarSelection.includes(normalizeScholarKey(layer.author as string))
-           }
-           return true
+           return commentaryOn && scholarSelection.includes(normalizeScholarKey(layer.author as string))
          }) || []
 
          // Score by overlap with meaning to avoid random misaligned entries
@@ -484,15 +475,8 @@ export default function StudyClient({
          })
          .sort((a: unknown, b: unknown) => (((b as Record<string, unknown>)._relevanceScore as number) || 0) - (((a as Record<string, unknown>)._relevanceScore as number) || 0))
 
-         let commentaries = scoredCommentaries
-
-         // If user-selected scholars exist, limit to top 2 among them
-         if (scholarSelection.length > 0) {
-           commentaries = scoredCommentaries.slice(0, 2)
-         } else {
-           // No selection means fallback to top 2 in any language/author
-           commentaries = scoredCommentaries.slice(0, 2)
-         }
+         // AI context: at most two commentaries, from the scholars the reader chose.
+         const commentaries = scoredCommentaries.slice(0, 2)
 
 
          const contextTexts = [meaning, ...commentaries.map((c: unknown) => (c as Record<string, unknown>).content)].filter((t: unknown) => t)
@@ -644,18 +628,19 @@ export default function StudyClient({
             <div className="flex items-center gap-2 flex-shrink-0 bg-stone-50 dark:bg-stone-800/50 p-1 rounded-xl border border-stone-200 dark:border-stone-700">
               
               <button
-                onClick={() => setScholarSelection(scholarSelection.length > 0 ? [] : [availableScholars.filter(s => s !== 'none')[0] || 'none'])}
+                onClick={toggleCommentaryOn}
+                aria-pressed={commentaryOn}
                 className={`px-3 py-1.5 rounded-lg text-[11px] font-bold uppercase tracking-wide flex items-center gap-2 transition-all ${
-                  scholarSelection.length > 0 
+                  commentaryOn 
                   ? 'bg-orange-600 text-white shadow-sm' 
                   : 'bg-white dark:bg-stone-800 text-stone-500 hover:text-stone-700 dark:hover:text-stone-300'
                 }`}
               >
-                <div className={`w-1.5 h-1.5 rounded-full ${scholarSelection.length > 0 ? 'bg-white' : 'bg-stone-400'}`} />
+                <div className={`w-1.5 h-1.5 rounded-full ${commentaryOn ? 'bg-white' : 'bg-stone-400'}`} />
                 Commentary
               </button>
 
-              {scholarSelection.length > 0 && (
+              {commentaryOn && (
                 <>
                   <div className="w-px h-4 bg-stone-300 dark:bg-stone-600 mx-1" />
                   
@@ -679,22 +664,27 @@ export default function StudyClient({
                   <div className="w-px h-4 bg-stone-300 dark:bg-stone-600 mx-1" />
 
                   {/* Scholar Selector */}
-                                    <div className="flex gap-2 items-center" role="group" aria-label="Scholar Selection">
-                    <select
-                      value={scholarSelection[0] || 'none'}
-                      onChange={(e) => _updateScholar(e.target.value === "none" ? [] : [e.target.value])}
-                      className="bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 text-stone-600 dark:text-stone-300 rounded-lg px-2 py-1 text-xs outline-none focus:border-orange-400"
-                    >
-                      <option value="none">Select Commentary</option>
-                      {availableScholars.filter(s => s !== 'none').map(author => {
-                        const meta = getScholarMeta(author)
-                        return (
-                          <option key={author} value={author}>
-                            {meta.label}
-                          </option>
-                        )
-                      })}
-                    </select>
+                                    <div className="flex gap-1.5 items-center flex-wrap" role="group" aria-label="Commentary scholars">
+                    {availableScholars.filter(s => s !== 'none').map(author => {
+                      const meta = getScholarMeta(author)
+                      const on = scholarSelection.includes(author)
+                      return (
+                        <button
+                          key={author}
+                          type="button"
+                          aria-pressed={on}
+                          title={meta.name}
+                          onClick={() => _toggleScholar(author)}
+                          className={`px-2.5 py-1 rounded-full text-[10px] font-bold tracking-wide border transition-all ${
+                            on
+                              ? 'bg-orange-600 text-white border-orange-600'
+                              : 'bg-white dark:bg-stone-800 text-stone-500 border-stone-200 dark:border-stone-700 hover:border-orange-400'
+                          }`}
+                        >
+                          {meta.label}
+                        </button>
+                      )
+                    })}
                   </div>
                 </>
               )}
@@ -791,7 +781,7 @@ export default function StudyClient({
           <VedicTimeline slug={textSlug} />
 
           {/* Single relevance warning banner — shown once if any commentary has low alignment */}
-          {scholarSelection.length > 0 && (() => {
+          {commentaryOn && (() => {
             const hasLowRelevance = verses.some((verse: unknown) => {
               const v = verse as Record<string, unknown>
               const layers = (v.layers as unknown[]) || []
@@ -831,9 +821,9 @@ export default function StudyClient({
                 if (!layer.lang) return false
                 if (layer.lang !== languageSelection) return false
               }
-              // UI-PROV-01: every sourced layer is shown, whatever the scholar filter says
-              if (layer.source) return true
-              if (scholarSelection.length === 0) return false // Lean template: hide unsourced commentaries if none selected
+              // Off by default (owner, 13 Dec 2026): nothing shows until the reader turns commentaries on.
+              // Sourced layers follow the same scholar choice as every other layer.
+              if (!commentaryOn) return false
               return scholarSelection.includes(normalizeScholarKey(layer.author as string))
             }) || []
 
@@ -859,7 +849,7 @@ export default function StudyClient({
                 }
                 return ((bl._relevanceScore as number) || 0) - ((al._relevanceScore as number) || 0)
               })
-              .slice(0, languageSelection === 'all' ? 6 : 2)
+              .slice(0, 12) // every selected scholar, up to a sane limit
 
             const synth = synthesisMap[v.id as string]
             const verseNum = Number(v.verse ?? (v.id as string).split('_')[2] ?? 0)
@@ -1024,7 +1014,7 @@ export default function StudyClient({
                 })()}
 
                 {/* Commentary */}
-                <VerseCommentarySection
+                {commentaryOn && <VerseCommentarySection
                   commentaries={commentaries}
                   languageSelection={languageSelection}
                   scholarSelection={scholarSelection}
@@ -1034,7 +1024,7 @@ export default function StudyClient({
                   cleanText={cleanText}
                   verseId={v.id as string}
                   hasAnyCommentary={layers.some((l: unknown) => (l as Record<string, unknown>).type === 'commentary' && !!(l as Record<string, unknown>).author)}
-                />
+                />}
 
                 {/* 💎 Universal Vedic Knowledge Graph (ADR-008) Empirical Science Callout */}
                 {verseKnowledgeTokens.length > 0 && (

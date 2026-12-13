@@ -101,7 +101,9 @@ export class VedicDataService {
       const manifest = JSON.parse(await fs.promises.readFile(manifestPath, 'utf8'));
       const bookManifest = manifest.books.find((b: Record<string, unknown>) => b.book_id === textSlug || b.slug === textSlug);
 
-      return !!bookManifest && bookManifest.status === "GOLD";
+      // Owner rule (13 Dec 2026): tier is a label, not a hiding gate. A book is served
+      // when verse text exists; GOLD vs SILVER is shown on the page, never inferred here.
+      return !!bookManifest && (Number(bookManifest.served_verses) || 0) > 0;
     } catch {
       return false;
     }

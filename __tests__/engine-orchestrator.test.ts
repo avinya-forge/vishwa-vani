@@ -86,7 +86,8 @@ describe('VishwaVaniEngine (Autonomous Scripture Orchestrator)', () => {
     const text = getTextBySlug('mandukya-upanishad');
     expect(text).toBeDefined();
     expect(text?.name).toBe('Mandukya Upanishad');
-    expect(isTextCompleted('mandukya-upanishad')).toBe(true);
+    // Onboarding writes SILVER; GOLD only after compute_tiers.py checks every rule (owner rule, 13 Dec 2026).
+    expect(isTextCompleted('mandukya-upanishad')).toBe(false);
 
     // 2. Chapter Summaries dynamic registration verification
     const summaries = getChapterSummariesBySlug('mandukya-upanishad');
