@@ -88,7 +88,7 @@ function getClient(lakeFile: string): Client {
   }
 
   if (!fs.existsSync(/*turbopackIgnore: true*/ dbPath)) {
-    console.error('[ServerLake] FATAL: vedic-lake.db NOT FOUND in data/private/ and TURSO_DATABASE_URL is missing and TURSO_DATABASE_URL is missing.');
+    console.error('[ServerLake] FATAL: vedic-lake.db NOT FOUND in data/private/ and TURSO_DATABASE_URL is not set.');
     throw new Error('SQLITE_CANTOPEN: DB missing and no Turso URL provided.');
   }
 
