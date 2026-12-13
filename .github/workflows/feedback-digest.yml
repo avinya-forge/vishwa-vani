@@ -1,0 +1,37 @@
+name: Feedback digest (weekly)
+
+# Lists the visitor feedback issues opened in the last 7 days in one digest issue. Feedback reaches
+# GitHub only when GITHUB_TOKEN is set on Vercel (BUG-086); this digest reads what arrived.
+on:
+  schedule:
+    - cron: '0 8 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  digest:
+    name: Post the weekly digest
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      REPO: ${{ github.repository }}
+    steps:
+      - name: Collect last week's feedback
+        run: |
+          since=$(date -u -d '-7 days' +%F)
+          gh label create feedback --repo "$REPO" --color 0E8A16 --description "Visitor feedback" --force >/dev/null
+          gh label create digest --repo "$REPO" --color 1D76DB --description "Weekly digest" --force >/dev/null
+          gh issue list --repo "$REPO" --label feedback --state all --limit 200 \
+            --search "created:>=$since" --json number,title,createdAt,url \
+            --jq '.[] | "- #\(.number) \(.title) (\(.createdAt[0:10])) \(.url)"' > digest-items.md
+          count=$(wc -l < digest-items.md | tr -d ' ')
+          echo "COUNT=$count" >> "$GITHUB_ENV"
+          echo "SINCE=$since" >> "$GITHUB_ENV"
+      - name: Post the digest issue
+        run: |
+          body=$(printf 'Visitor feedback since %s: %s item(s).\n\n%s\n' "$SINCE" "$COUNT" "$(cat digest-items.md)")
+          gh issue create --repo "$REPO" --title "Visitor feedback digest, week of $SINCE ($COUNT)" --label digest --body "$body"

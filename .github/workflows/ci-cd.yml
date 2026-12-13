@@ -73,7 +73,6 @@ jobs:
       (github.event_name == 'workflow_dispatch' && github.event.inputs.deploy_to_vercel == 'true') ||
       (github.event_name == 'push' && github.ref == 'refs/heads/main' && (vars.ENABLE_AUTO_DEPLOY == 'true' || contains(github.event.head_commit.message, '[deploy]')))
     runs-on: ubuntu-latest
-    timeout-minutes: 15
     environment:
       name: production
       url: https://www.vishwa-vani.co.uk
@@ -103,7 +102,7 @@ jobs:
           done
           exit $missing
 
-      - name: Install Vercel CLI (pinned: a release at least two weeks old, SEC-020)
+      - name: "Install Vercel CLI (pinned: a release at least two weeks old, SEC-020)"
         run: npm install --global vercel@68.0.0
 
       - name: Pull Vercel environment (production)

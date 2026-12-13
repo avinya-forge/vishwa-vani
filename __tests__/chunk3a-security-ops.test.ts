@@ -228,3 +228,11 @@ describe('DOC-001: one version number', () => {
     expect(read('README.md')).toContain(`version-v${version}-orange`)
   })
 })
+
+describe('CI workflows are valid YAML with one key per name', () => {
+  it.each(['ci-cd.yml', 'live-check.yml', 'feedback-digest.yml'])('%s parses', file => {
+    const y = require('js-yaml') as { load: (s: string) => unknown }
+    const doc = y.load(read(`.github/workflows/${file}`)) as { jobs: Record<string, unknown> }
+    expect(Object.keys(doc.jobs).length).toBeGreaterThan(0)
+  })
+})

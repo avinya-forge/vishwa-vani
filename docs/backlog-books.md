@@ -24,8 +24,8 @@ checklist is in `docs/data-checklist.md`. Work the books closest to GOLD first (
 | `BOOK-chanakya-niti` | chanakya-niti | DRAFT | BRONZE: verse_text_sourced | 2 | 340 | Chanakya Niti, 17 adhyayas: about 340 verses in the common recension (recensions differ) |
 | `BOOK-atharvaveda` | atharvaveda | DRAFT | BRONZE: verse_text_sourced | 20 | 5,977 | Shaunaka recension: about 730 hymns, about 5,977 verses (editions count 5,849 to 5,987) |
 | `BOOK-dasbodh` | dasbodh | DRAFT | BRONZE: verse_text_sourced | 20 | 7,751 | Samarth Ramdas, Dasbodh: 20 dashaks, 7,751 ovi (traditional count) |
-| `BOOK-bhagavata-purana` | bhagavata-purana | DRAFT | BRONZE: verse_text_sourced | 19 | 18,000 | Traditional count (Bhagavata 12.13.9); modern editions count about 14,000 to 18,000 depending on the edition |
-| `BOOK-garuda-purana` | garuda-purana | DRAFT | BRONZE: verse_text_sourced | 26 | 19,000 | Traditional count (19,000 shlokas); real editions are shorter and vary |
+| `BOOK-bhagavata-purana` | bhagavata-purana | DRAFT | BRONZE: verse_text_sourced | 13 | 18,000 | Traditional count (Bhagavata 12.13.9); modern editions count about 14,000 to 18,000 depending on the edition |
+| `BOOK-garuda-purana` | garuda-purana | DRAFT | BRONZE: verse_text_sourced | 20 | 19,000 | Traditional count (19,000 shlokas); real editions are shorter and vary |
 | `BOOK-ramayana` | ramayana | DRAFT | BRONZE: verse_text_sourced | 21 | 24,000 | Traditional count of Valmiki Ramayana (24,000 shlokas); the Baroda Critical Edition has about 18,700 |
 | `BOOK-rigveda` | rigveda | DRAFT | BRONZE: verse_text_sourced | 12 | 10,552 | Shakala recension: 1,028 hymns, 10,552 mantras (Aufrecht's count; editions differ by a few) |
 | `BOOK-gondavalekar-maharaj-pravachane` | gondavalekar-maharaj-pravachane | DRAFT | BRONZE: verse_text_sourced | 3 | n/a | Collected discourses; no standard edition is named yet |

@@ -388,7 +388,7 @@
         "sa": "श्रीमद्भागवतपुराणम्"
       },
       "status": "DRAFT",
-      "served_verses": 19,
+      "served_verses": 13,
       "expected_verses": 18000,
       "coverage": 0.1,
       "sourced": {
@@ -425,7 +425,7 @@
       ],
       "last_promoted": "2026-10-11",
       "status": "DRAFT",
-      "served_verses": 26,
+      "served_verses": 20,
       "expected_verses": 19000,
       "coverage": 0.1,
       "sourced": {

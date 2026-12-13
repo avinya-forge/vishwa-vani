@@ -153,3 +153,22 @@ describe('STATUS-001: the README does not repeat figures that belong in the stat
     expect(readme).toMatch(/docs\/PROJECT_STATUS\.md/)
   })
 })
+
+describe('OPS-002 / feedback digest / engine page (13 Dec 2026)', () => {
+  it('a daily live-check workflow runs the gate against the www host', () => {
+    const wf = read('.github/workflows/live-check.yml')
+    expect(wf).toMatch(/cron: '17 6 \* \* \*'/)
+    expect(wf).toMatch(/scripts\/qa\/live_audit\.py --base https:\/\/www\.vishwa-vani\.co\.uk/)
+  })
+  it('a weekly digest workflow reads feedback issues and has only issue-write permission', () => {
+    const wf = read('.github/workflows/feedback-digest.yml')
+    expect(wf).toMatch(/--label feedback/)
+    expect(wf).toMatch(/issues: write/)
+    expect(wf).toMatch(/contents: read/)
+  })
+  it('the engine status page is hidden in production unless enabled', () => {
+    const src = read('app/engine/layout.tsx')
+    expect(src).toMatch(/ENABLE_ENGINE_PAGE !== 'true'/)
+    expect(src).toMatch(/notFound\(\)/)
+  })
+})
