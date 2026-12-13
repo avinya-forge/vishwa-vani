@@ -14,6 +14,9 @@ import { getVersesFromLakeServer } from './server-lake';
 import type { NVFLayer, NVFVerse } from '../types/nvf';
 import { filterOriginalLayers, cleanMeaning } from './commentary-guard';
 
+/** SEC-021: a book slug is a file-path segment. Plain lowercase words and dashes only. */
+const SAFE_SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+
 const BRACKET_LABEL = /^\[([^\]]+)\]\s*/;
 
 /**
@@ -192,6 +195,10 @@ export class VedicDataService {
   }
 
   private async loadFromJson(textSlug: string, chapterNumber: number, adhyaya?: number): Promise<unknown[]> {
+    // SEC-021: the slug becomes a path segment; accept only plain slugs and whole chapter numbers.
+    if (!SAFE_SLUG.test(textSlug) || !Number.isInteger(chapterNumber) || chapterNumber < 1) {
+      return [];
+    }
     try {
       const manifestPath = path.join(process.cwd(), 'data', 'manifest.json');
       const manifest = JSON.parse(await fs.promises.readFile(manifestPath, 'utf8'));

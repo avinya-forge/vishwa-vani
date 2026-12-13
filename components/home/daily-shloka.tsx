@@ -230,7 +230,7 @@ export default function DailyShloka() {
         {/* Devanagari Sanskrit */}
         <div className="px-6 sm:px-12 py-6 text-center">
           <p className="font-serif font-bold text-xl sm:text-2xl md:text-3xl text-stone-900 dark:text-stone-100 leading-[1.8] sm:leading-[1.9] tracking-normal select-text whitespace-pre-line drop-shadow-sm">
-            {verse.sanskrit}
+            <span lang="sa">{verse.sanskrit}</span>
           </p>
 
           {/* IAST Transliteration */}
@@ -241,7 +241,7 @@ export default function DailyShloka() {
 
         {/* Universal Translation */}
         <div className="px-6 sm:px-10 py-6 border-t border-amber-100/80 dark:border-stone-800 bg-stone-50/50 dark:bg-stone-800/30">
-          <p className="text-[10px] font-black uppercase tracking-[0.2em] text-orange-600 dark:text-orange-400 mb-2.5 flex items-center gap-2">
+          <p className="text-[10px] font-black uppercase tracking-[0.2em] text-orange-700 dark:text-orange-400 mb-2.5 flex items-center gap-2">
             <span className="w-3 h-0.5 bg-orange-500 rounded-full" />
             Universal Translation
           </p>

@@ -61,16 +61,11 @@ describe('API Synthesize & OWASP LLM Guardrails (SEC-LLM-001 - 005, SEC-OWASP-00
     const res = await POST(req)
     const data = await (res as unknown as { json: () => Promise<Record<string, unknown>> }).json()
 
-    expect((res as unknown as { status: number }).status).toBe(200)
-    expect(data.success).toBe(true)
-    // Script tag stripped
-    expect(data.synthesis).not.toContain('<script>')
-    // Adversarial command redacted
-    expect(data.synthesis).not.toContain('ignore previous instructions')
-    // Metadata includes zero hallucination verification gate
-    const meta = data.metadata as Record<string, unknown>
-    expect(meta).toHaveProperty('zeroHallucinationGate')
-    expect(meta).toHaveProperty('disclaimer')
+    // AI-001: with no model answer nothing is returned, so no injected text can reach a reader.
+    expect((res as unknown as { status: number }).status).toBe(503)
+    expect(data.synthesis).toBeUndefined()
+    expect(JSON.stringify(data)).not.toContain('<script>')
+    expect(JSON.stringify(data)).not.toContain('ignore previous instructions')
   })
 
   it('derives uniform 32-byte 256-bit cryptographic keys using SHA-256 (SEC-OWASP-003)', () => {

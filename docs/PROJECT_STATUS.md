@@ -16,14 +16,14 @@ GOLD: 0. SILVER: 1. BRONZE: 0. DRAFT: 32. NOT STARTED: 0. Books: 33.
 | kena-upanishad | SILVER | 35 | 35 | 100.0% | yes | yes | 1 | no | GOLD: manual_signoff | manual_signoff |
 | aitareya-upanishad | DRAFT | 6 | ~33 | 18.2% | no | no | 0 | yes | BRONZE: verse_text_sourced | edition_complete, verse_text_sourced, translation_sourced, commentary_sourced, no_unsourced_layer, manual_signoff |
 | atharvaveda | DRAFT | 20 | ~5,977 | 0.3% | no | no | 0 | yes | BRONZE: verse_text_sourced | edition_complete, verse_text_sourced, translation_sourced, commentary_sourced, no_unsourced_layer, manual_signoff |
-| bhagavad-gita | DRAFT | 700 | 700 | 100.0% | no | yes | 4 | no | BRONZE: verse_text_sourced | verse_text_sourced, commentary_sourced, validator_clean, manual_signoff |
+| bhagavad-gita | DRAFT | 700 | 700 | 100.0% | no | yes | 1 | no | BRONZE: verse_text_sourced | verse_text_sourced, commentary_sourced, validator_clean, manual_signoff |
 | bhagavata-purana | DRAFT | 19 | ~18,000 | 0.1% | no | no | 0 | yes | BRONZE: verse_text_sourced | edition_complete, verse_text_sourced, translation_sourced, commentary_sourced, no_unsourced_layer, manual_signoff |
 | brahma-sutras | DRAFT | 20 | 555 | 3.6% | no | no | 0 | yes | BRONZE: verse_text_sourced | edition_complete, verse_text_sourced, translation_sourced, commentary_sourced, no_unsourced_layer, manual_signoff |
 | chanakya-niti | DRAFT | 2 | ~340 | 0.6% | no | no | 0 | yes | BRONZE: verse_text_sourced | edition_complete, verse_text_sourced, translation_sourced, commentary_sourced, no_unsourced_layer, manual_signoff |
 | dasbodh | DRAFT | 20 | ~7,751 | 0.3% | no | no | 0 | yes | BRONZE: verse_text_sourced | edition_complete, verse_text_sourced, translation_sourced, commentary_sourced, no_unsourced_layer, manual_signoff |
 | garuda-purana | DRAFT | 26 | ~19,000 | 0.1% | no | no | 0 | yes | BRONZE: verse_text_sourced | edition_complete, verse_text_sourced, translation_sourced, commentary_sourced, no_unsourced_layer, manual_signoff |
 | gondavalekar-maharaj-pravachane | DRAFT | 3 | n/a | n/a | no | no | 0 | yes | BRONZE: verse_text_sourced | edition_complete, verse_text_sourced, translation_sourced, commentary_sourced, no_unsourced_layer, manual_signoff |
-| isha-upanishad | DRAFT | 19 | 19 | 100.0% | no | no | 2 | no | BRONZE: verse_text_sourced | verse_text_sourced, translation_sourced, manual_signoff |
+| isha-upanishad | DRAFT | 19 | 19 | 100.0% | no | no | 1 | no | BRONZE: verse_text_sourced | verse_text_sourced, translation_sourced, manual_signoff |
 | katha-upanishad | DRAFT | 12 | 119 | 10.1% | no | no | 0 | yes | BRONZE: verse_text_sourced | edition_complete, verse_text_sourced, translation_sourced, commentary_sourced, no_unsourced_layer, manual_signoff |
 | mahabharata | DRAFT | 19 | ~73,784 | 0.0% | no | no | 0 | yes | BRONZE: verse_text_sourced | edition_complete, verse_text_sourced, translation_sourced, commentary_sourced, no_unsourced_layer, manual_signoff |
 | mandukya-upanishad | DRAFT | 2 | 12 | 16.7% | no | no | 0 | yes | BRONZE: verse_text_sourced | edition_complete, verse_text_sourced, translation_sourced, commentary_sourced, no_unsourced_layer, manual_signoff |

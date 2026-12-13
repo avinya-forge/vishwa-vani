@@ -15,7 +15,7 @@ export default function Footer() {
         {/* BRAND */}
         <div className="flex-1 max-w-sm">
           <div className="flex items-center gap-3 mb-4">
-            <div className="w-10 h-10 bg-white text-orange-600 rounded-xl flex items-center justify-center text-xl font-black rotate-12">ॐ</div>
+            <div className="w-10 h-10 bg-white text-orange-700 rounded-xl flex items-center justify-center text-xl font-black rotate-12">ॐ</div>
             <span className="text-2xl font-serif font-black text-white tracking-tighter">Vishwa-Vani</span>
           </div>
           <p className="text-stone-300 text-sm leading-relaxed mb-6 font-serif italic">

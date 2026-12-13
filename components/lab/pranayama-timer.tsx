@@ -150,7 +150,7 @@ export default function PranayamaTimer() {
             <div className={`absolute inset-4 rounded-full bg-orange-500 opacity-20 blur-2xl transition-all duration-[4000ms] ${isActive && phase === 'Inhale' ? 'scale-150' : 'scale-50'}`} />
             <div className="text-center relative z-10">
               <div className="text-5xl font-serif font-black text-stone-900 dark:text-white mb-0">{seconds}</div>
-              <p className="text-[9px] font-black uppercase tracking-[0.4em] text-orange-600 dark:text-orange-500">{phase}</p>
+              <p className="text-[9px] font-black uppercase tracking-[0.4em] text-orange-700 dark:text-orange-500">{phase}</p>
             </div>
           </div>
         </div>

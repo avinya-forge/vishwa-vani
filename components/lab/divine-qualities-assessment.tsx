@@ -117,7 +117,7 @@ export default function DivineQualitiesAssessment() {
       <div className="space-y-4">
         <div className="flex justify-between items-center text-[10px] font-black uppercase tracking-widest text-stone-500 mb-2">
           <span>Rate: 1 (Low) - 5 (High)</span>
-          <span className="text-orange-600">{rated} / {total}</span>
+          <span className="text-orange-700">{rated} / {total}</span>
         </div>
 
         <div className="flex gap-2 p-1.5 bg-stone-100 dark:bg-stone-800/50 rounded-2xl mb-4">

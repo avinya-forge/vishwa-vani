@@ -125,7 +125,7 @@ export default function KenaSensoryInquiry() {
 
           <h3 className="text-3xl font-bold text-stone-900 dark:text-white">{sense.name}</h3>
 
-          <p className="text-xl font-medium text-orange-600 dark:text-orange-400">
+          <p className="text-xl font-medium text-orange-700 dark:text-orange-400">
             {sense.question}
           </p>
         </div>

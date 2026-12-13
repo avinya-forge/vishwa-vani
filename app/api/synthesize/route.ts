@@ -80,24 +80,11 @@ export async function POST(request: Request) {
       }
     }
 
-    // FALLBACK: Concatenation (Free/Deterministic)
-    const fallbackSynthesis = commentarySnippets.length > 0
-        ? `${meaningText}\n\nSynthesis: ${commentarySnippets.join(' | ')}`
-        : meaningText
-
+    // AI-001 / D3 (13 Dec 2026): no concatenation fallback. A raw join of meaning and commentary
+    // was shown under a "Synthesis" label. With no model answer, no summary is returned.
     return NextResponse.json(
-      {
-        success: true,
-        synthesis: fallbackSynthesis.substring(0, 2048),
-        synthesisMode: 'concatenation-fallback',
-        metadata: {
-          verseId,
-          language,
-          zeroHallucinationGate: 'Root verse and commentaries originate from verified human critical editions. AI provides deterministic synthesis only.',
-          disclaimer: 'Deterministic synthesis mode. Root sacred Sanskrit verses are strictly authentic and non-generative.'
-        },
-      },
-      { status: 200 }
+      { error: 'AI summary is unavailable right now.', code: 'SYNTHESIS_UNAVAILABLE', verseId, language },
+      { status: 503 }
     )
   } catch (error) {
     console.error('API synthesis error:', error)

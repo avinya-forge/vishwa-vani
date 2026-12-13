@@ -1,21 +1,26 @@
 import type { NextRequest } from 'next/server';
 import { NextResponse } from 'next/server';
 import { addSubscriber, getSubscribersCount } from '@/lib/server-lake';
+import { validateApiRequest } from '@/lib/api-guard';
+import { z } from 'zod';
+
+// Rate limit (5 per minute per client) and same-origin check, like the other write routes (SEC-019).
+const subscribeSchema = z.object({
+  email: z.string().max(254),
+  language: z.string().max(8).optional(),
+  visitorId: z.string().max(128).optional(),
+  scripturePreference: z.string().max(64).optional(),
+});
 
 const EMAIL_REGEX = /^[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)+$/;
 
 export async function POST(req: NextRequest) {
   try {
-    const body = await req.json().catch(() => null);
-
-    if (!body || typeof body !== 'object') {
-      return NextResponse.json(
-        { error: 'Invalid JSON payload' },
-        { status: 400 }
-      );
+    const guard = await validateApiRequest(req, subscribeSchema, { maxRequestsPerMinute: 5 });
+    if (guard.error || !guard.data) {
+      return guard.error ?? NextResponse.json({ error: 'Invalid request' }, { status: 400 });
     }
-
-    const { email, language, visitorId, scripturePreference } = body;
+    const { email, language, visitorId, scripturePreference } = guard.data;
 
     if (!email || typeof email !== 'string') {
       return NextResponse.json(
@@ -53,6 +58,10 @@ export async function POST(req: NextRequest) {
       visitorId: sanitizedVisitorId,
       scripturePreference: sanitizedPreference,
     });
+
+    if (!result.success) {
+      return NextResponse.json({ error: result.message, code: 'SIGNUP_UNAVAILABLE' }, { status: 503 });
+    }
 
     return NextResponse.json({
       success: true,

@@ -11,7 +11,7 @@ export default function VedicExplainShell({ tokens, lang = 'en' }: { tokens: Anv
   return (
     <div className="my-8 p-6 bg-[#FDFBF7] rounded-[2rem] border border-orange-100/50 shadow-sm relative overflow-hidden group/shell">
       <div className="absolute top-0 right-0 w-32 h-32 bg-orange-100 blur-[80px] opacity-20 pointer-events-none" />
-      <h4 className="text-[10px] font-black uppercase tracking-widest text-orange-600/80 mb-6 text-center select-none">
+      <h4 className="text-[10px] font-black uppercase tracking-widest text-orange-700/80 mb-6 text-center select-none">
         Word-by-Word Analysis (Anvaya)
       </h4>
       

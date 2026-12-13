@@ -50,7 +50,7 @@ export default function HierarchicalNav({ levels }: { levels: LevelData[] }) {
               onClick={() => setActiveDropdown(activeDropdown === level.id ? null : level.id)}
               className="flex items-center gap-1.5 text-xs font-bold text-stone-600 dark:text-stone-300 hover:text-orange-600 dark:hover:text-orange-400 transition-colors bg-white dark:bg-stone-800 hover:bg-orange-50 dark:hover:bg-orange-950/30 px-2.5 py-1.5 rounded-lg border border-transparent hover:border-orange-100 dark:hover:border-orange-900/30"
             >
-              <span className={i === 0 ? "text-orange-600 dark:text-orange-500 font-extrabold" : ""}>
+              <span className={i === 0 ? "text-orange-700 dark:text-orange-500 font-extrabold" : ""}>
                 {level.name} {level.activeValue}
               </span>
               {level.activeLabel && (
@@ -59,7 +59,7 @@ export default function HierarchicalNav({ levels }: { levels: LevelData[] }) {
                   <span className="hidden md:inline text-stone-500 dark:text-stone-400 font-semibold">{level.activeLabel}</span>
                 </>
               )}
-              <svg className={`w-3.5 h-3.5 transition-transform text-stone-400 dark:text-stone-500 ${activeDropdown === level.id ? 'rotate-180 text-orange-600 dark:text-orange-500' : ''}`} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}><path d="M19 9l-7 7-7-7" /></svg>
+              <svg className={`w-3.5 h-3.5 transition-transform text-stone-400 dark:text-stone-500 ${activeDropdown === level.id ? 'rotate-180 text-orange-700 dark:text-orange-500' : ''}`} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}><path d="M19 9l-7 7-7-7" /></svg>
             </button>
 
             {activeDropdown === level.id && (

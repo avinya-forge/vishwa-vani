@@ -135,7 +135,7 @@ export default function ShlokaMask({ text, className, fontSize }: { text: string
             </button>
 
             {/* SEO-only invisible text */}
-            <span className="sr-only select-none">{text}</span>
+            <span lang="sa" className="sr-only select-none">{text}</span>
         </div>
     )
 }

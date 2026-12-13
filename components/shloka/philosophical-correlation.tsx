@@ -69,7 +69,7 @@ export default function PhilosophicalCorrelation({ currentVerse }: CorrelationPr
         <div className="mt-16 pt-16 border-t border-stone-200">
             <div className="flex items-center gap-4 mb-8">
                 <div className="w-10 h-10 rounded-full bg-orange-100 flex items-center justify-center">
-                    <svg className="w-5 h-5 text-orange-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <svg className="w-5 h-5 text-orange-700" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
                     </svg>
                 </div>
@@ -93,7 +93,7 @@ export default function PhilosophicalCorrelation({ currentVerse }: CorrelationPr
                             className="group p-6 bg-white border border-stone-100 rounded-2xl hover:border-orange-200 transition-all hover:bg-orange-50/10"
                         >
                             <div className="flex justify-between items-start mb-3">
-                                <span className="text-[10px] font-black text-orange-600/60 uppercase tracking-widest">{item?.id?.replace(/-/g, ' ').replace(/_/g, ' : ')}</span>
+                                <span className="text-[10px] font-black text-orange-700/60 uppercase tracking-widest">{item?.id?.replace(/-/g, ' ').replace(/_/g, ' : ')}</span>
                                 <span className="opacity-0 group-hover:opacity-100 transition-opacity">
                                     <svg className="w-4 h-4 text-orange-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />

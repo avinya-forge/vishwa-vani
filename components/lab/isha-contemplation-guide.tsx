@@ -206,7 +206,7 @@ export default function IshaContemplationGuide() {
       {/* Verse info */}
       <div className="space-y-3 mb-5">
         <div className="flex items-center justify-between">
-          <span className="text-[10px] font-black uppercase tracking-widest text-orange-600 dark:text-orange-500">
+          <span className="text-[10px] font-black uppercase tracking-widest text-orange-700 dark:text-orange-500">
             {verse.num === 0 ? 'Śānti Pāṭha' : `Mantra ${verse.num}`}
           </span>
           <span className="text-[10px] text-stone-400 dark:text-stone-500">{current + 1} / {total}</span>
@@ -240,7 +240,7 @@ export default function IshaContemplationGuide() {
         </button>
       ) : (
         <div className="bg-stone-50 dark:bg-stone-800/40 rounded-2xl p-4 border border-stone-100 dark:border-stone-700">
-          <p className="text-[10px] font-black uppercase tracking-widest text-orange-600 dark:text-orange-500 mb-2">Contemplation</p>
+          <p className="text-[10px] font-black uppercase tracking-widest text-orange-700 dark:text-orange-500 mb-2">Contemplation</p>
           <p className="text-sm text-stone-700 dark:text-stone-300 leading-relaxed">{verse.contemplation}</p>
         </div>
       )}

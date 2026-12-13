@@ -40,7 +40,7 @@ export default function AkshauhiniCalc() {
         <div className="bg-stone-100/50 dark:bg-stone-800/50 p-6 rounded-3xl border border-stone-200/50 dark:border-stone-700/50">
           <div className="flex justify-between items-center text-[10px] font-black uppercase tracking-widest text-stone-500 mb-4">
             <span>Force Scale (Akshauhini)</span>
-            <span className="text-orange-600 bg-orange-100 dark:bg-orange-500/20 px-3 py-1 rounded-lg">{units} Units</span>
+            <span className="text-orange-700 bg-orange-100 dark:bg-orange-500/20 px-3 py-1 rounded-lg">{units} Units</span>
           </div>
           <input
             type="range" min="1" max="18" step="1"
@@ -72,7 +72,7 @@ export default function AkshauhiniCalc() {
            <div className="flex justify-between items-end">
               <div>
                 <div className="text-[9px] font-black uppercase tracking-widest text-stone-400 dark:text-stone-500 mb-1">Total Command Strength</div>
-                <div className="text-2xl font-serif font-black text-orange-600 leading-none">{stats.total.toLocaleString()}</div>
+                <div className="text-2xl font-serif font-black text-orange-700 leading-none">{stats.total.toLocaleString()}</div>
               </div>
               <div className="text-[8px] font-black uppercase tracking-[0.3em] text-stone-900 dark:text-white bg-white dark:bg-stone-700 px-3 py-1.5 rounded-xl shadow-sm">
                 Combatants
@@ -99,7 +99,7 @@ export default function AkshauhiniCalc() {
                       <p className="text-[10px] font-black text-stone-700 dark:text-stone-300 uppercase letter-spacing-wide">{h.label}</p>
                       <p className="text-[9px] text-stone-500 dark:text-stone-500 italic font-medium">{h.total.toLocaleString()} troops</p>
                     </div>
-                    <span className="text-[10px] font-black text-orange-600 bg-orange-100 dark:bg-orange-900/40 px-2 py-1 rounded-md">
+                    <span className="text-[10px] font-black text-orange-700 bg-orange-100 dark:bg-orange-900/40 px-2 py-1 rounded-md">
                       {ratio.toFixed(1)}×
                     </span>
                   </div>

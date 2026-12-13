@@ -183,7 +183,7 @@ export default function AdminTerminalPage() {
                 type="checkbox"
                 checked={dryRun}
                 onChange={e => setDryRun(e.target.checked)}
-                className="rounded border-stone-700 text-orange-600 focus:ring-orange-500 bg-stone-800"
+                className="rounded border-stone-700 text-orange-700 focus:ring-orange-500 bg-stone-800"
               />
               <span>Simulate Dry Run</span>
             </label>

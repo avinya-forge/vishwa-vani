@@ -14,7 +14,7 @@ export default function PipelineTracker() {
         <div className="flex flex-col md:flex-row md:items-center justify-between mb-10 gap-4">
           <div>
             <h2 className="text-2xl font-serif font-black text-stone-900 dark:text-stone-100 flex items-center gap-3">
-              <span className="text-orange-500">⚡</span> Data Acquisition Pipeline
+              <span className="text-orange-700">⚡</span> Data Acquisition Pipeline
             </h2>
             <p className="text-stone-500 dark:text-stone-400 text-sm mt-1">
               Tracking our progress toward ingesting 100,000+ canonical Vedic verses.

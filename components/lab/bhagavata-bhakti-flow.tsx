@@ -187,7 +187,7 @@ export default function BhagavataBhaktiFlow() {
               {currentData.title}
             </h3>
 
-            <p className="text-xl font-serif text-orange-600 dark:text-orange-400 italic">
+            <p className="text-xl font-serif text-orange-700 dark:text-orange-400 italic">
               "{currentData.theme}"
             </p>
 
@@ -197,7 +197,7 @@ export default function BhagavataBhaktiFlow() {
 
             <div className="mt-6 p-4 rounded-xl bg-gradient-to-br from-orange-50 to-amber-50 dark:from-stone-900 dark:to-orange-900/10 border border-orange-100 dark:border-orange-800/30">
               <div className="flex items-start gap-3">
-                <Sparkles className="text-orange-500 mt-1 flex-shrink-0" size={20} />
+                <Sparkles className="text-orange-700 mt-1 flex-shrink-0" size={20} />
                 <div>
                   <h4 className="font-semibold text-stone-900 dark:text-stone-200 mb-1">Key Insight</h4>
                   <p className="text-stone-700 dark:text-stone-400 italic leading-relaxed">

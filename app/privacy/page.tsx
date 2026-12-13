@@ -18,7 +18,7 @@ export default function PrivacyPage() {
         <div className="mb-6">
           <Link
             href="/"
-            className="text-xs font-bold uppercase tracking-widest text-orange-600 hover:text-orange-700 transition-colors"
+            className="text-xs font-bold uppercase tracking-widest text-orange-700 hover:text-orange-700 transition-colors"
           >
             &larr; Back to Sanctum
           </Link>
@@ -47,7 +47,7 @@ export default function PrivacyPage() {
               <span>Zero Invasive Profiling &amp; Local Storage</span>
             </h2>
             <p className="leading-relaxed text-sm sm:text-base mb-4">
-              Your reading history, bookmarks, font preferences, audio recitation state, and active chapter positions are saved <strong>locally on your own device</strong> via standard browser <code className="px-1.5 py-0.5 rounded bg-stone-100 dark:bg-stone-800 text-xs font-mono text-orange-600">localStorage</code> and client-side memory.
+              Your reading history, bookmarks, font preferences, audio recitation state, and active chapter positions are saved <strong>locally on your own device</strong> via standard browser <code className="px-1.5 py-0.5 rounded bg-stone-100 dark:bg-stone-800 text-xs font-mono text-orange-700">localStorage</code> and client-side memory.
             </p>
             <p className="leading-relaxed text-sm sm:text-base">
               We do not sell, rent, or monetize your search queries, theological interests, or reading velocity. You can wipe your local reading progress at any time by clearing your browser cache.

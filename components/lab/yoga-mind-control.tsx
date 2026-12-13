@@ -81,8 +81,8 @@ export default function YogaMindControl() {
       </p>
       <p className="text-lg leading-relaxed text-stone-700 dark:text-stone-300">
         To achieve this state of mind control, two core practices are required:
-        <strong className="text-orange-600 dark:text-orange-400"> Abhyāsa (Constant Practice)</strong> and
-        <strong className="text-orange-600 dark:text-orange-400"> Vairāgya (Detachment)</strong>.
+        <strong className="text-orange-700 dark:text-orange-400"> Abhyāsa (Constant Practice)</strong> and
+        <strong className="text-orange-700 dark:text-orange-400"> Vairāgya (Detachment)</strong>.
       </p>
       <p className="text-lg leading-relaxed text-stone-700 dark:text-stone-300">
         Let's explore your current balance of these two essential elements.

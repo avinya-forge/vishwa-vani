@@ -75,7 +75,7 @@ export default async function AcknowledgmentsPage() {
                         href={item.link}
                         target="_blank"
                         rel="noopener noreferrer nofollow"
-                        className="text-[10px] text-orange-500 font-black uppercase tracking-tighter mt-4 inline-block hover:underline"
+                        className="text-[10px] text-orange-700 font-black uppercase tracking-tighter mt-4 inline-block hover:underline"
                       >
                         Visit Website &rarr;
                       </a>

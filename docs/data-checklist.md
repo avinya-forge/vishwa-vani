@@ -49,3 +49,13 @@ An agent may gather sources and draft records. It may not tick a `manual_signoff
 
 - Verse-level content review (wording against the scan for every verse). Only the five-record sample is required.
 - Hindi and Marathi translations. They are optional for GOLD until `LANG-001` makes them part of the rule.
+
+## Refused sources (LIC-002) and what blocks each book
+
+A source that is in `data/sources/not-allowed/` must not appear in `data/sources/`, `data/2-silver/` or `data/3-gold/`. A test enforces this (`__tests__/chunk3c-data-hygiene.test.ts`). On 13 Dec 2026 five refused copies were still active on main (Gita Shankara, Ramanuja and Sridhara Sanskrit commentary; Isha verse text and Isha Shankara bhashya). They were removed, with their silver files and reports.
+
+| Book | Stage blocker | What unblocks it |
+|---|---|---|
+| Isha (`isha-upanishad`) | Verse text: the only verse-text source was a GRETIL e-text, refused under LIC-002, and in IAST, not Devanagari. | A Devanagari verse-text source with a licence allowed under LIC-001/LIC-002 (for example Sanskrit Wikisource, as Kena uses). Backlog `DATA-ISHA-03`. |
+| Gita (`bhagavad-gita`) | Verse text: 114 verses differ from the Wikisource text. Commentary: Shankara English covers 643 of 700 verses. | `DATA-GITA-05` (correct the text from a named edition); a second commentary for the verses not covered. |
+| Yoga Sutras (`yoga-sutras`) | Verse text (IAST sutras); commentary for every sutra. | A sourced verse-text record; Vivekananda covers 174 of 194 comments. |

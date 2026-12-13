@@ -144,7 +144,7 @@ export default function VedicInstruments() {
                 {inst.icon}
               </div>
               <div className="text-left overflow-hidden">
-                <div className={`text-[10px] font-black uppercase tracking-widest truncate ${selected === i ? 'text-orange-600 dark:text-orange-500' : 'text-stone-400 dark:text-stone-500'}`}>{inst.name}</div>
+                <div className={`text-[10px] font-black uppercase tracking-widest truncate ${selected === i ? 'text-orange-700 dark:text-orange-500' : 'text-stone-400 dark:text-stone-500'}`}>{inst.name}</div>
                 <div className={`text-[9px] font-bold truncate ${selected === i ? 'text-stone-900 dark:text-white' : 'text-stone-400 dark:text-stone-600'}`}>{inst.owner}</div>
               </div>
             </button>
@@ -153,7 +153,7 @@ export default function VedicInstruments() {
 
         <div className="p-5 bg-stone-50/50 dark:bg-stone-900/60 border border-stone-100 dark:border-stone-800 rounded-3xl min-h-[100px] flex flex-col justify-center animate-in fade-in zoom-in-95 duration-500" key={selected}>
           <div className="flex items-center gap-2 mb-2">
-            <span className="text-[10px] font-black text-orange-600 dark:text-orange-500 uppercase tracking-widest px-2 py-0.5 bg-orange-100 dark:bg-orange-900/30 rounded-md">{CONCHES[selected].origin}</span>
+            <span className="text-[10px] font-black text-orange-700 dark:text-orange-500 uppercase tracking-widest px-2 py-0.5 bg-orange-100 dark:bg-orange-900/30 rounded-md">{CONCHES[selected].origin}</span>
           </div>
           <p className="text-xs font-serif italic text-stone-600 dark:text-stone-300 leading-relaxed mb-4">
             &ldquo;{CONCHES[selected].desc}&rdquo;

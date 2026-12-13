@@ -56,7 +56,7 @@ export default async function PostfacePage(props: Props) {
         
         <div className="bg-white dark:bg-stone-900 rounded-[2.5rem] p-8 md:p-12 shadow-2xl border border-stone-100 dark:border-stone-800">
           <div className="mb-8 border-b border-stone-100 dark:border-stone-800 pb-8">
-            <span className="text-[10px] font-black uppercase tracking-[0.2em] text-orange-600 dark:text-orange-500 bg-orange-50 dark:bg-orange-950/30 px-3 py-1 rounded-full">
+            <span className="text-[10px] font-black uppercase tracking-[0.2em] text-orange-700 dark:text-orange-500 bg-orange-50 dark:bg-orange-950/30 px-3 py-1 rounded-full">
               Postface
             </span>
             <h1 className="text-3xl md:text-5xl font-serif font-black text-stone-900 dark:text-stone-100 mt-4 leading-tight">

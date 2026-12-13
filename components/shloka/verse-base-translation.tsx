@@ -22,7 +22,7 @@ export default function VerseBaseTranslation({ baseTranslation, cleanText }: Ver
 
   return (
     <div className="px-5 sm:px-8 py-6 sm:py-10 border-b border-stone-100/50 dark:border-stone-800/50 bg-white/40 dark:bg-black/20 backdrop-blur-sm">
-      <p className="text-[9px] font-black uppercase tracking-[0.25em] text-orange-600/90 dark:text-orange-500/90 mb-5 flex items-center gap-2.5">
+      <p className="text-[9px] font-black uppercase tracking-[0.25em] text-orange-700/90 dark:text-orange-500/90 mb-5 flex items-center gap-2.5">
         <span className="w-4 h-[2px] bg-orange-500/50 rounded-full inline-block"></span>
         Universal Translation
       </p>

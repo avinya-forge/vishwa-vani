@@ -309,16 +309,12 @@ export async function addSubscriber(
     const errMsg = err instanceof Error ? err.message : String(err);
     console.warn('SERVER LAKE: LibSQL write fallback triggered for subscriber:', errMsg);
 
-    // Resilient fallback: preserve in-memory for serverless read-only filesystems
-    const isExisting = inMemorySubscribers.has(email);
-    inMemorySubscribers.set(email, record);
-
+    // BUG-089: a write that did not reach the database is not a subscription. Reporting success
+    // here told visitors they were subscribed while the signup was lost on the next cold start.
     return {
-      success: true,
-      isNew: !isExisting,
-      message: isExisting
-        ? 'Preferences updated successfully.'
-        : 'Subscribed successfully.',
+      success: false,
+      isNew: false,
+      message: 'Signups are temporarily unavailable. Please try again later.',
     };
   }
 }

@@ -239,7 +239,7 @@ export default function AdaptiveEssenceReader({ digest, chapterSummaries, knowle
                   <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-stone-700">
                     {ch.short.topics.map((t, idx) => (
                       <li key={idx} className="flex items-start gap-2 bg-stone-50 p-2.5 rounded-xl border border-stone-100">
-                        <span className="text-orange-600 font-bold">•</span>
+                        <span className="text-orange-700 font-bold">•</span>
                         <span>{t}</span>
                       </li>
                     ))}
@@ -427,7 +427,7 @@ export default function AdaptiveEssenceReader({ digest, chapterSummaries, knowle
                 <ul className="space-y-2 text-amber-900">
                   {ch.veryLong.sadhanaInstructions.map((inst, idx) => (
                     <li key={idx} className="flex items-start gap-2">
-                      <span className="font-bold text-orange-600">•</span>
+                      <span className="font-bold text-orange-700">•</span>
                       <span>{inst}</span>
                     </li>
                   ))}

@@ -19,19 +19,16 @@ export async function POST(request: Request) {
     
     const { type, message } = guardResult.data
 
+    // BUG-086: the old branch returned 503 in production exactly when a token was set, and called
+    // GitHub with no token otherwise, so feedback never arrived. Now: a token sends the report;
+    // no token is an honest 503 in production (development returns a mock result).
     const githubToken = process.env.GITHUB_TOKEN
-
-    if (githubToken) {
+    if (!githubToken) {
       if (process.env.NODE_ENV === 'production') {
-        console.error('Missing GITHUB_TOKEN in production environment');
-        return NextResponse.json({ error: 'Service temporarily unavailable', code: 'SERVICE_UNAVAILABLE' }, { status: 503 })
-      } else {
-        return NextResponse.json({
-          success: true,
-          url: 'https://github.com/mock/repo/issues/1',
-          mocked: true
-        })
+        console.error('GITHUB_TOKEN is not set: feedback cannot be delivered')
+        return NextResponse.json({ error: 'Feedback is temporarily unavailable. Please try again later.', code: 'SERVICE_UNAVAILABLE' }, { status: 503 })
       }
+      return NextResponse.json({ success: true, url: 'https://github.com/mock/repo/issues/1', mocked: true })
     }
 
     const issueTitle = `[${type}] Production Feedback`
@@ -58,7 +55,8 @@ ${escapeMarkdown(message)}
       })
     })
 
-    if (response.ok) {
+    // BUG-086: the check was inverted, so every successful issue was reported as a failure.
+    if (!response.ok) {
       const errorData = await response.json()
       console.error('GitHub API error:', errorData)
       return NextResponse.json({ error: 'Failed to create GitHub issue', code: 'GITHUB_API_ERROR' }, { status: 502 })

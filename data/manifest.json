@@ -27,8 +27,8 @@
       "sourced": {
         "verse_text": false,
         "translation": false,
-        "commentary_sources": 2,
-        "source_count": 4,
+        "commentary_sources": 1,
+        "source_count": 2,
         "unsourced_layers": false
       },
       "failing_rules": [
@@ -169,8 +169,8 @@
       "sourced": {
         "verse_text": false,
         "translation": true,
-        "commentary_sources": 4,
-        "source_count": 8,
+        "commentary_sources": 1,
+        "source_count": 5,
         "unsourced_layers": false
       },
       "failing_rules": [

@@ -23,7 +23,7 @@ export default function VedicManuscriptCard({ content, className = "" }: { conte
 
             <div className="relative z-10 w-full">
                 <div className="flex items-center gap-2 mb-2">
-                    <span className="text-[10px] font-black uppercase tracking-[0.2em] text-orange-600 dark:text-orange-400">AI Synthesis</span>
+                    <span className="text-[10px] font-black uppercase tracking-[0.2em] text-orange-700 dark:text-orange-400">AI Synthesis</span>
                 </div>
 
                 <div className="max-w-none">

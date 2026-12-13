@@ -167,7 +167,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
         {/* Header section */}
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="inline-flex items-center gap-2 mb-6 px-4 py-1.5 rounded-full bg-white/40 dark:bg-white/5 border border-white/40 dark:border-white/10 backdrop-blur-md shadow-sm text-orange-700 dark:text-orange-400 text-[10px] font-bold uppercase tracking-[0.2em]">
-            <Sparkles className="w-3.5 h-3.5 text-orange-500" />
+            <Sparkles className="w-3.5 h-3.5 text-orange-700" />
             Roadmap & Standard Scriptural Metrics
           </div>
           <h1 className="text-5xl sm:text-6xl font-serif font-black text-stone-900 dark:text-stone-100 leading-tight mb-6 tracking-tight">
@@ -192,10 +192,10 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
 
           {/* Card 2: Pipeline Pool */}
           <div className="bg-white/60 dark:bg-stone-900/60 backdrop-blur-xl border border-stone-200/60 dark:border-stone-800 p-6 rounded-3xl shadow-lg text-center transition-transform hover:scale-[1.02]">
-            <Clock className="w-8 h-8 mx-auto text-orange-500 mb-2" />
+            <Clock className="w-8 h-8 mx-auto text-orange-700 mb-2" />
             <div className="text-3xl font-black text-stone-900 dark:text-stone-100">~{(stats?.pipelineVerses || 0).toLocaleString()}</div>
             <div className="text-[10px] font-bold text-stone-400 dark:text-stone-500 uppercase tracking-widest mt-1">Shlokas In Pipeline</div>
-            <div className="mt-2 text-[11px] font-semibold text-orange-600 dark:text-orange-400 bg-orange-50 dark:bg-orange-950/40 py-0.5 px-2 rounded-full inline-block">
+            <div className="mt-2 text-[11px] font-semibold text-orange-700 dark:text-orange-400 bg-orange-50 dark:bg-orange-950/40 py-0.5 px-2 rounded-full inline-block">
               {(stats?.pipelineBooks || 0)} Books · {(stats?.pipelineChapters || 0).toLocaleString()} Chapters
             </div>
           </div>
@@ -454,7 +454,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
               >
                 <div>
                   <div className="flex items-center justify-between mb-2">
-                    <span className="text-[10px] font-black uppercase tracking-widest text-orange-600 dark:text-orange-400">
+                    <span className="text-[10px] font-black uppercase tracking-widest text-orange-700 dark:text-orange-400">
                       {p.phase}
                     </span>
                     <span className={`px-2 py-0.5 rounded text-[8px] font-black uppercase tracking-widest ${p.statusColor}`}>
@@ -465,7 +465,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
                     {p.title}
                   </h3>
                   <div className="text-[10px] font-bold text-stone-500 mb-2">
-                    {p.scale} · <span className="text-orange-600 font-black">{p.effort}</span>
+                    {p.scale} · <span className="text-orange-700 font-black">{p.effort}</span>
                   </div>
                   <p className="text-stone-600 dark:text-stone-400 text-[10px] leading-relaxed font-serif">
                     {p.desc}
@@ -644,7 +644,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
             <div>
               <div className="flex items-center justify-between mb-6">
                 <h2 className="text-2xl font-serif font-black text-stone-900 dark:text-stone-100 flex items-center gap-2">
-                  <Clock className="w-6 h-6 text-orange-500" />
+                  <Clock className="w-6 h-6 text-orange-700" />
                   Pool 2: Ingestion & Pipeline ({pipelineBooks.length} Scriptures · ~{(stats?.pipelineVerses || 0).toLocaleString()} Target Shlokas)
                 </h2>
                 <span className="text-xs font-bold text-orange-700 bg-orange-50 dark:bg-orange-950/40 px-3 py-1 rounded-full uppercase tracking-wider border border-orange-200 dark:border-orange-800">
@@ -730,7 +730,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
                           <div className="w-32 hidden sm:block">
                             <div className="flex items-center justify-between text-[9px] font-black uppercase tracking-widest text-stone-400 dark:text-stone-500 mb-1">
                               <span>Pipeline</span>
-                              <span className="text-orange-500 font-bold">{completeness}%</span>
+                              <span className="text-orange-700 font-bold">{completeness}%</span>
                             </div>
                             <div className="w-full h-1.5 bg-stone-200 dark:bg-stone-800 rounded-full overflow-hidden">
                               <div
@@ -745,7 +745,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
                             <div className="text-center min-w-[2.5rem]">
                               <div
                                 className={`text-sm font-serif font-black ${
-                                  currentVotes >= 500 ? 'text-orange-600' : 'text-stone-700 dark:text-stone-300'
+                                  currentVotes >= 500 ? 'text-orange-700' : 'text-stone-700 dark:text-stone-300'
                                 }`}
                               >
                                 {mounted ? currentVotes.toLocaleString() : '...'}

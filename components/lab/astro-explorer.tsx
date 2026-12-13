@@ -116,7 +116,7 @@ export default function AstroExplorer() {
           <div className="space-y-2">
             <div className="flex justify-between items-center text-[10px] font-black uppercase tracking-widest text-stone-500 ml-1">
               <span>Standard Civil Date</span>
-              <span className="text-orange-600">Terrestrial Anchor</span>
+              <span className="text-orange-700">Terrestrial Anchor</span>
             </div>
             <input 
               type="date"
@@ -138,7 +138,7 @@ export default function AstroExplorer() {
       ) : (
         <div className="animate-in fade-in slide-in-from-bottom-2 duration-500 space-y-4 text-center">
           <div className="bg-stone-50 dark:bg-stone-800/20 p-6 rounded-[2rem] border border-stone-100 dark:border-stone-800/50">
-            <div className="text-[10px] uppercase tracking-widest text-orange-600 font-black mb-2">Lunar Phase (Tithi)</div>
+            <div className="text-[10px] uppercase tracking-widest text-orange-700 font-black mb-2">Lunar Phase (Tithi)</div>
             <h4 className="font-serif italic font-black text-stone-900 dark:text-stone-200 text-xl mb-1">{result.tithi}</h4>
             <div className="text-[10px] font-black uppercase tracking-widest text-stone-400">{result.phase}</div>
           </div>

@@ -40,7 +40,7 @@ export default function ComingSoonForm({ bookName, bookSlug }: ComingSoonFormPro
           Clearance Waitlist Active
         </h4>
         <p className="text-xs text-stone-600 dark:text-stone-400 font-medium leading-relaxed">
-          Your email <strong className="text-orange-600 dark:text-orange-400">{email}</strong> has been cleared. 
+          Your email <strong className="text-orange-700 dark:text-orange-400">{email}</strong> has been cleared. 
           You will receive immediate notifications the moment <strong className="text-stone-800 dark:text-stone-200">{bookName}</strong> completes its final scholarly gold audit.
         </p>
       </div>

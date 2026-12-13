@@ -39,7 +39,7 @@ export default function VedicAppTemplate({
           <h3 className="font-serif font-black text-[clamp(1.25rem,2.5vw,1.75rem)] text-stone-900 dark:text-white leading-tight line-clamp-2">
             {title}
           </h3>
-          <p className="text-[10px] font-black uppercase tracking-[0.3em] text-orange-600 dark:text-orange-500">
+          <p className="text-[10px] font-black uppercase tracking-[0.3em] text-orange-700 dark:text-orange-500">
             {subtitle}
           </p>
         </div>

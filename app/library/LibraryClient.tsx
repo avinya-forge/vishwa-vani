@@ -188,7 +188,7 @@ export default function LibraryClient({ stats, hierarchy: _hierarchy }: LibraryC
 
           <div className="bg-white/80 backdrop-blur-md border border-amber-200/60 rounded-2xl p-4 text-center shadow-sm">
             <div className="text-xl mb-1">✨</div>
-            <div className="text-2xl font-serif font-black text-orange-600">
+            <div className="text-2xl font-serif font-black text-orange-700">
               <AnimatedStat targetCount={stats.completedVerses} />
             </div>
             <div className="text-[10px] font-bold text-stone-400 uppercase tracking-widest">

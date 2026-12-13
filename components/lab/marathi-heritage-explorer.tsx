@@ -179,7 +179,7 @@ export default function MarathiHeritageExplorer() {
 
         {activeLayers.modern && (
           <div className="rounded-xl border border-orange-200 dark:border-orange-800/40 bg-orange-50 dark:bg-orange-950/20 p-3">
-            <p className="text-[10px] font-black uppercase tracking-widest text-orange-500 mb-1">Modern · {modernLang === 'mr' ? 'मराठी' : 'English'}</p>
+            <p className="text-[10px] font-black uppercase tracking-widest text-orange-700 mb-1">Modern · {modernLang === 'mr' ? 'मराठी' : 'English'}</p>
             <p className="text-sm text-stone-800 dark:text-stone-200 leading-relaxed">
               {modernLang === 'mr' ? selected.oviModernMarathi : selected.oviModernEnglish}
             </p>

@@ -169,9 +169,9 @@ export default function ConsciousnessStateMapper() {
         </div>
 
         <div className="rounded-xl border-2 border-orange-200 dark:border-orange-800 bg-orange-50 dark:bg-orange-950/20 p-3">
-          <p className="text-[10px] font-black uppercase tracking-widest text-orange-500 mb-1">Māṇḍūkya Cross-Reference</p>
+          <p className="text-[10px] font-black uppercase tracking-widest text-orange-700 mb-1">Māṇḍūkya Cross-Reference</p>
           <p className="text-xs text-stone-800 dark:text-stone-200 leading-relaxed italic">{info.mandukyaCross}</p>
-          <p className="text-[10px] text-orange-600 dark:text-orange-400 mt-2">Note: Māṇḍūkya Upaniṣad shard not yet in Vishwa-Vani Gold tier — anchors quoted from canonical text for cross-study.</p>
+          <p className="text-[10px] text-orange-700 dark:text-orange-400 mt-2">Note: Māṇḍūkya Upaniṣad shard not yet in Vishwa-Vani Gold tier — anchors quoted from canonical text for cross-study.</p>
         </div>
 
         <div className="rounded-xl border border-stone-200 dark:border-stone-700 p-3">
@@ -196,7 +196,7 @@ export default function ConsciousnessStateMapper() {
                 onChange={e => set(a.key, Number(e.target.value))}
                 className="flex-grow accent-orange-500"
               />
-              <span className="text-xs font-bold text-orange-600 dark:text-orange-400 w-6 text-right">{scores[a.key]}</span>
+              <span className="text-xs font-bold text-orange-700 dark:text-orange-400 w-6 text-right">{scores[a.key]}</span>
             </div>
           ))}
         </div>
@@ -207,10 +207,10 @@ export default function ConsciousnessStateMapper() {
           >Map My State</button>
         ) : (
           <div className="mt-3 rounded-xl border-2 border-orange-200 dark:border-orange-800 bg-orange-50 dark:bg-orange-950/20 p-3">
-            <p className="text-[10px] font-black uppercase tracking-widest text-orange-500 mb-1">Dominant Today</p>
+            <p className="text-[10px] font-black uppercase tracking-widest text-orange-700 mb-1">Dominant Today</p>
             <p className="text-sm font-serif text-stone-800 dark:text-stone-200">{STATES[dominant].sanskrit} · {STATES[dominant].english}</p>
             <p className="text-xs text-stone-600 dark:text-stone-400 mt-1 leading-relaxed">{STATES[dominant].practice}</p>
-            <button onClick={reset} className="mt-2 text-[10px] font-bold uppercase tracking-widest text-orange-600 dark:text-orange-400 hover:text-orange-800">Reset</button>
+            <button onClick={reset} className="mt-2 text-[10px] font-bold uppercase tracking-widest text-orange-700 dark:text-orange-400 hover:text-orange-800">Reset</button>
           </div>
         )}
       </div>

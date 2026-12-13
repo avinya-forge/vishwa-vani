@@ -88,7 +88,7 @@ export default function SemanticExplorerDrawer({
         {/* Header */}
         <div className="flex items-center justify-between p-6 border-b border-stone-100 dark:border-stone-800 bg-stone-50 dark:bg-stone-900">
           <div className="flex flex-col">
-            <span className="text-[10px] font-black uppercase tracking-widest text-orange-600 dark:text-orange-500 mb-1">
+            <span className="text-[10px] font-black uppercase tracking-widest text-orange-700 dark:text-orange-500 mb-1">
               Semantic Explorer
             </span>
             <h2 className="text-xl font-serif font-bold text-stone-900 dark:text-stone-100">
@@ -150,7 +150,7 @@ export default function SemanticExplorerDrawer({
                         className="block p-4 border border-stone-200 dark:border-stone-800 rounded-xl hover:border-orange-300 dark:hover:border-orange-700 hover:bg-stone-50 dark:hover:bg-stone-900/50 transition-all group"
                       >
                          <div className="flex items-start justify-between mb-2">
-                            <span className="text-xs font-bold uppercase tracking-wider text-orange-600 dark:text-orange-500">
+                            <span className="text-xs font-bold uppercase tracking-wider text-orange-700 dark:text-orange-500">
                               {link.textSlug.replace(/-/g, ' ')}
                             </span>
                             {link.type === 'cross' && (

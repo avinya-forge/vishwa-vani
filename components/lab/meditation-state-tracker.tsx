@@ -109,7 +109,7 @@ export default function MeditationStateTracker() {
         <div className="flex gap-1.5 p-1.5 bg-stone-100 dark:bg-stone-800/50 rounded-2xl mb-4">
           {(['checkin', 'guidance', 'log'] as const).map(tab => (
             <button key={tab} onClick={() => setView(tab)}
-              className={`flex-1 py-2 rounded-xl text-[10px] font-black uppercase tracking-wider transition-all ${view === tab ? 'bg-white dark:bg-stone-700 shadow-sm text-orange-600' : 'text-stone-500'}`}>
+              className={`flex-1 py-2 rounded-xl text-[10px] font-black uppercase tracking-wider transition-all ${view === tab ? 'bg-white dark:bg-stone-700 shadow-sm text-orange-700' : 'text-stone-500'}`}>
               {tab === 'checkin' ? 'Check-In' : tab === 'guidance' ? 'Advice' : `Log (${sessions.length})`}
             </button>
           ))}
@@ -119,7 +119,7 @@ export default function MeditationStateTracker() {
           <div className="space-y-4">
              <div className="flex justify-between items-center text-[10px] font-black uppercase tracking-widest text-stone-500 mb-2">
               <span>Duration: {duration} min</span>
-              <span className="text-orange-600">Session Setup</span>
+              <span className="text-orange-700">Session Setup</span>
             </div>
             <input type="range" min={5} max={60} step={5} value={duration}
                 onChange={e => setDuration(Number(e.target.value))}
@@ -162,7 +162,7 @@ export default function MeditationStateTracker() {
             </div>
 
             <div className="bg-white dark:bg-stone-900/40 p-5 rounded-3xl border border-orange-500/10">
-              <p className="text-orange-600 dark:text-orange-400 text-[10px] font-black uppercase tracking-widest mb-3">Practice Guidance</p>
+              <p className="text-orange-700 dark:text-orange-400 text-[10px] font-black uppercase tracking-widest mb-3">Practice Guidance</p>
               <p className="text-stone-600 dark:text-stone-300 text-xs leading-relaxed font-medium italic font-serif">{stateInfo.practice}</p>
             </div>
 

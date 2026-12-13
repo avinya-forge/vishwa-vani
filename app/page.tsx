@@ -216,7 +216,7 @@ export default async function Home() {
               href="/lab"
               className="p-6 rounded-3xl bg-white border border-stone-200/80 hover:border-orange-300 hover:shadow-lg transition-all group"
             >
-              <div className="w-10 h-10 rounded-2xl bg-orange-100 text-orange-600 flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition-transform">
+              <div className="w-10 h-10 rounded-2xl bg-orange-100 text-orange-700 flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition-transform">
                 🧬
               </div>
               <h4 className="text-base font-bold text-stone-900 mb-1 group-hover:text-orange-600 transition-colors">
