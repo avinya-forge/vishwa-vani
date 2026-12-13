@@ -55,7 +55,7 @@ export default async function StudyChapterPage(props: Props) {
         <div className="text-center p-8 sm:p-12 bg-white dark:bg-stone-900 rounded-[2.5rem] shadow-2xl border border-stone-100 dark:border-stone-800 max-w-md w-full">
           <h2 className="text-3xl font-serif font-black text-stone-900 dark:text-stone-100 mb-4">Coming Soon</h2>
           <p className="text-stone-500 dark:text-stone-400 font-medium text-xs leading-relaxed mb-8">
-            {`The ${textMetadata.name} is currently undergoing technical audit and will be available soon.`}
+            {`${textMetadata.name} is not available yet. It will be added once its text has been checked.`}
           </p>
           <div className="mb-8">
             <ComingSoonForm bookName={textMetadata.name} bookSlug={textMetadata.slug} />
@@ -110,7 +110,8 @@ export default async function StudyChapterPage(props: Props) {
     language: 'en'
   });
 
-  if (!chapterData) {
+  // BUG-090: an out-of-range chapter returned an empty page with HTTP 200.
+  if (!chapterData || !Array.isArray(chapterData.verses) || chapterData.verses.length === 0) {
     notFound()
   }
 

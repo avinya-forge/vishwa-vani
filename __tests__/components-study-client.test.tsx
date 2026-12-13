@@ -147,11 +147,11 @@ describe('StudyClient (Reading Canvas & Empirical Knowledge Integration)', () =>
       />
     )
 
-    const bookmarkBtns = screen.getAllByTitle(/Add bookmark/i)
+    const bookmarkBtns = screen.getAllByTitle(/Save this verse/i)
     expect(bookmarkBtns.length).toBeGreaterThan(0)
     fireEvent.click(bookmarkBtns[0])
 
     // Should toggle to filled star / remove bookmark title
-    expect(screen.getByTitle(/Remove bookmark/i)).toBeInTheDocument()
+    expect(screen.getByTitle(/Remove from saved verses/i)).toBeInTheDocument()
   })
 })

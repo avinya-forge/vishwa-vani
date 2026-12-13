@@ -37,8 +37,6 @@ export default function VedicKnowledgePage() {
   return (
     <main className="min-h-screen bg-[#FDFBF7] text-stone-900 selection:bg-orange-500/30 pb-32 pt-20 relative overflow-hidden">
       {/* Background ambient accents */}
-      <div className="absolute top-[-10%] left-[-10%] w-[55vw] h-[55vw] bg-sky-200/20 rounded-full blur-[100px] pointer-events-none mix-blend-multiply" />
-      <div className="absolute bottom-[-15%] right-[-10%] w-[50vw] h-[50vw] bg-amber-200/20 rounded-full blur-[120px] pointer-events-none mix-blend-multiply" />
 
       <div className="max-w-7xl mx-auto px-5 sm:px-8 relative z-10">
         {/* Hero Section */}

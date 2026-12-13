@@ -20,12 +20,16 @@ export default function VedicTimeline({ slug }: { slug: string }) {
     const book = VEDIC_LIBRARY.find(b => b.slug === slug)
     const meta = book?.contextualInfo
 
+    // CONT-009: only rows with a recorded value are shown. The "Scientific Evidence" row is
+    // not shown until each value has a source, and no placeholder text is invented.
     const milestones = [
-        { label: 'Ancient Era', val: meta?.historicalEra || 'Vedic Antiquity', active: !!meta?.historicalEra },
-        { label: 'Scientific Evidence', val: meta?.archaeologicalEvidence || 'Literary Tradition', active: !!meta?.archaeologicalEvidence },
-        { label: 'Scriptural Tradition', val: meta?.documentationEra || 'Oral Recitation', active: !!meta?.documentationEra },
-        { label: 'Sacred Location', val: meta?.geographicalContext || 'Bharata Varsha', active: !!meta?.geographicalContext }
-    ]
+        { label: 'Ancient Era', val: meta?.historicalEra },
+        { label: 'Scriptural Tradition', val: meta?.documentationEra },
+        { label: 'Sacred Location', val: meta?.geographicalContext },
+    ].filter((m): m is { label: string; val: string } => Boolean(m.val))
+      .map(m => ({ ...m, active: true }))
+
+    if (milestones.length === 0) return null
 
     return (
         <div className="bg-white rounded-3xl p-8 border border-stone-100 relative group overflow-hidden shadow-sm">
@@ -47,7 +51,6 @@ export default function VedicTimeline({ slug }: { slug: string }) {
             </div>
             
             {/* Background Texture & Shimmer */}
-            <div className="absolute top-0 right-0 w-64 h-full bg-orange-600/5 blur-3xl rounded-full -mr-32 pointer-events-none group-hover:bg-orange-600/10 transition-colors" />
         </div>
     )
 }

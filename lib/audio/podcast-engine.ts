@@ -141,7 +141,7 @@ export function buildChapterPodcastManifest(options: BuildPodcastOptions): Chapt
 
   // 1. Soothing Introduction
   if (pacingMode !== 'chant_only') {
-    let introText = `Welcome to chapter ${chapter} of ${bookTitle}. Allow your breath to settle and your awareness to turn inward as we listen to these sacred verses.`;
+    let introText = `Chapter ${chapter} of ${bookTitle}. Breathe slowly. We will hear each verse, then its meaning in plain words.`;
     if (language === 'hi') {
       introText = `${bookTitle} के अध्याय ${chapter} में आपका स्वागत है। विश्राम की स्थिति में आकर, इन पवित्र श्लोकों और उनके गूढ़ भाव का श्रवण करें।`;
     } else if (language === 'mr') {
@@ -227,7 +227,7 @@ export function buildChapterPodcastManifest(options: BuildPodcastOptions): Chapt
 
   // 3. Meditative Outro & Sleep Departure
   if (pacingMode !== 'chant_only') {
-    let outroText = `You have completed chapter ${chapter} of ${bookTitle}. May the peace and profound wisdom of this discourse remain with your awareness. Rest peacefully. Om Shanti, Shanti, Shanti.`;
+    let outroText = `That is the end of chapter ${chapter} of ${bookTitle}. Rest now. Om Shanti.`;
     if (language === 'hi') {
       outroText = `${bookTitle} का अध्याय ${chapter} यहाँ संपन्न होता है। यह शांति और आत्म-बोध आपकी चेतना में सदैव बना रहे। शांतिपूर्वक विश्राम करें। ॐ शान्तिः शान्तिः शान्तिः।`;
     } else if (language === 'mr') {

@@ -135,7 +135,7 @@ export default function DharmaDecisionMatrix() {
       >
         <div className="text-center space-y-6">
           <div className="py-8">
-            <div className="text-4xl font-black text-orange-600 dark:text-orange-500 mb-1">{percentage}%</div>
+            <div className="text-4xl font-black text-orange-700 dark:text-orange-500 mb-1">{percentage}%</div>
             <div className="text-[10px] font-black uppercase tracking-widest text-stone-500">Ethical Discernment</div>
           </div>
 
@@ -173,7 +173,7 @@ export default function DharmaDecisionMatrix() {
       <div className="space-y-6">
         <div className="flex justify-between items-center text-[10px] font-black uppercase tracking-widest text-stone-400">
           <span>{currentDilemma + 1} / {DILEMMAS.length}</span>
-          <span className="text-orange-600">Score: {score}</span>
+          <span className="text-orange-700">Score: {score}</span>
         </div>
 
         <div className="bg-stone-100/50 dark:bg-stone-800/30 p-6 rounded-[2rem] border border-stone-200/50 dark:border-stone-700/50 min-h-[120px] flex flex-col justify-center">

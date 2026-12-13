@@ -11,6 +11,10 @@ export default function DailyShloka() {
   // State
   const [selectedBookFilter, setSelectedBookFilter] = useState<string>('all')
   const [currentIndex, setCurrentIndex] = useState(0)
+  // Commentaries are off by default (owner, 13 Dec 2026).
+  const [showCommentary, setShowCommentary] = useState(false)
+  // The daily corpus commentaries are hand-written and carry no source (CONT-006). Off until sourced.
+  const DAILY_COMMENTARY_SOURCED = false
   const [selectedScholarIndex, setSelectedScholarIndex] = useState(0)
   const [copied, setCopied] = useState(false)
 
@@ -62,7 +66,9 @@ export default function DailyShloka() {
   }, [currentIndex])
 
   const safeIndex = currentIndex < activeVerses.length ? currentIndex : 0
-  const verse: DailyVerse = activeVerses[safeIndex] || allVerses[0]
+  const verse: DailyVerse | undefined = activeVerses[safeIndex] || allVerses[0]
+  // No verified books yet: show nothing rather than an unsourced quote.
+  if (!verse) return null
   const activeCommentary = verse.commentaries[selectedScholarIndex] || verse.commentaries[0]
 
   const nextVerse = () => {
@@ -127,13 +133,12 @@ export default function DailyShloka() {
   return (
     <section className="relative w-full max-w-4xl mx-auto px-4 sm:px-6 my-16 sm:my-24">
       {/* Ambient background glow */}
-      <div className="absolute -inset-4 bg-gradient-to-r from-amber-400/10 via-orange-500/10 to-amber-500/10 rounded-3xl blur-2xl pointer-events-none -z-10" />
 
       {/* Main Study Card */}
       <div className="bg-white/95 dark:bg-stone-900/95 backdrop-blur-xl border border-amber-200/80 dark:border-amber-900/60 rounded-3xl shadow-xl overflow-hidden transition-all duration-300">
         
         {/* Card Top Header */}
-        <div className="flex flex-wrap items-center justify-between gap-3 px-6 sm:px-8 py-4 bg-gradient-to-r from-amber-50/90 via-orange-50/60 to-amber-50/90 dark:from-stone-900 dark:via-orange-950/20 dark:to-stone-900 border-b border-amber-100 dark:border-stone-800">
+        <div className="flex flex-wrap items-center justify-between gap-3 px-6 sm:px-8 py-4 border-b border-amber-100 dark:border-stone-800 bg-amber-50/90">
           <div className="flex items-center gap-3">
             <span className="w-2.5 h-2.5 rounded-full bg-orange-500 animate-pulse" />
             <div className="flex items-center gap-2">
@@ -224,7 +229,7 @@ export default function DailyShloka() {
         {/* Devanagari Sanskrit */}
         <div className="px-6 sm:px-12 py-6 text-center">
           <p className="font-serif font-bold text-xl sm:text-2xl md:text-3xl text-stone-900 dark:text-stone-100 leading-[1.8] sm:leading-[1.9] tracking-normal select-text whitespace-pre-line drop-shadow-sm">
-            {verse.sanskrit}
+            <span lang="sa">{verse.sanskrit}</span>
           </p>
 
           {/* IAST Transliteration */}
@@ -235,7 +240,7 @@ export default function DailyShloka() {
 
         {/* Universal Translation */}
         <div className="px-6 sm:px-10 py-6 border-t border-amber-100/80 dark:border-stone-800 bg-stone-50/50 dark:bg-stone-800/30">
-          <p className="text-[10px] font-black uppercase tracking-[0.2em] text-orange-600 dark:text-orange-400 mb-2.5 flex items-center gap-2">
+          <p className="text-[10px] font-black uppercase tracking-[0.2em] text-orange-700 dark:text-orange-400 mb-2.5 flex items-center gap-2">
             <span className="w-3 h-0.5 bg-orange-500 rounded-full" />
             Universal Translation
           </p>
@@ -245,7 +250,19 @@ export default function DailyShloka() {
         </div>
 
         {/* Multi-Scholar Commentary Section */}
-        {verse.commentaries && verse.commentaries.length > 0 && (
+        {DAILY_COMMENTARY_SOURCED && verse.commentaries && verse.commentaries.length > 0 && (
+          <div className="px-6 sm:px-10 py-4 border-t border-amber-100/80 dark:border-stone-800">
+            <button
+              type="button"
+              aria-expanded={showCommentary}
+              onClick={() => setShowCommentary(v => !v)}
+              className="text-[10px] font-black uppercase tracking-[0.2em] text-orange-700 dark:text-orange-400 hover:underline"
+            >
+              {showCommentary ? 'Hide' : 'Show'} commentaries ({verse.commentaries.length})
+            </button>
+          </div>
+        )}
+        {DAILY_COMMENTARY_SOURCED && showCommentary && verse.commentaries && verse.commentaries.length > 0 && (
           <div className="px-6 sm:px-10 py-6 border-t border-amber-100/80 dark:border-stone-800 bg-orange-50/20 dark:bg-orange-950/10">
             <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
               <p className="text-[10px] font-black uppercase tracking-[0.2em] text-stone-400 dark:text-stone-500">
@@ -292,7 +309,7 @@ export default function DailyShloka() {
         {/* Card Footer with Direct Study Link */}
         <div className="px-6 sm:px-10 py-4 bg-stone-50/80 dark:bg-stone-900/80 border-t border-stone-100 dark:border-stone-800 flex flex-wrap items-center justify-between gap-3 text-xs">
           <span className="text-stone-400 dark:text-stone-500 font-serif italic">
-            Verse {safeIndex + 1} of {activeVerses.length} ({uniqueBooks.length} 100% Gold Scriptures Active)
+            Verse {safeIndex + 1} of {activeVerses.length} ({uniqueBooks.length} GOLD scriptures active)
           </span>
           <Link
             href={`/${verse.bookSlug}/${verse.chapter}`}
@@ -304,7 +321,7 @@ export default function DailyShloka() {
         </div>
 
         {/* Nitya Svadhyaya: Daily Shloka in Your Inbox Subscription Deck */}
-        <div className="px-6 sm:px-10 py-6 bg-gradient-to-br from-amber-500/10 via-orange-500/5 to-amber-500/10 dark:from-amber-950/20 dark:via-orange-950/10 dark:to-stone-900 border-t border-amber-200/70 dark:border-amber-900/40">
+        <div className="px-6 sm:px-10 py-6 border-t border-amber-200/70 dark:border-amber-900/40 bg-amber-500/10">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div className="max-w-md">
               <div className="flex items-center gap-2 mb-1.5">

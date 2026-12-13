@@ -87,7 +87,8 @@ describe('Chapter Podcast Narration Engine (lib/audio/podcast-engine.ts)', () =>
 
     // Intro check
     expect(manifest.segments[0].type).toBe('intro');
-    expect(manifest.segments[0].text).toContain('Welcome to chapter 2');
+    // UX-BED-01: plain intro sentence
+    expect(manifest.segments[0].text).toContain('Chapter 2');
 
     // Chants & meanings present
     const chants = manifest.segments.filter((s) => s.type === 'verse_chant');

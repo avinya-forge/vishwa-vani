@@ -62,7 +62,7 @@ export default function ChhandaAnalyzer() {
           <div className="space-y-2">
             <div className="flex justify-between items-center text-[10px] font-black uppercase tracking-widest text-stone-500 ml-1">
               <span>Sanskrit Shloka</span>
-              <span className="text-orange-600">Vedic Engine</span>
+              <span className="text-orange-700">Vedic Engine</span>
             </div>
             <textarea
               placeholder="Paste a Sanskrit Shloka here (Devanagari or Transliteration)..."
@@ -83,7 +83,7 @@ export default function ChhandaAnalyzer() {
       ) : (
         <div className="animate-in fade-in slide-in-from-bottom-2 duration-500 space-y-4">
           <div className="bg-stone-50 dark:bg-stone-800/20 p-6 rounded-[2rem] border border-stone-100 dark:border-stone-800/50 text-center">
-            <div className="text-orange-600 dark:text-orange-400 font-black text-3xl mb-1">{result.syllables}</div>
+            <div className="text-orange-700 dark:text-orange-400 font-black text-3xl mb-1">{result.syllables}</div>
             <div className="text-[10px] uppercase tracking-widest text-stone-400 font-black">Detected Syllables</div>
           </div>
           

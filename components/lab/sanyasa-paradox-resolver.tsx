@@ -187,7 +187,7 @@ export default function SanyasaParadoxResolver() {
       {/* Convergence */}
       {showConvergence && (
         <div className="rounded-xl border-2 border-orange-200 dark:border-orange-800/50 bg-orange-50 dark:bg-orange-950/20 p-5">
-          <div className="text-xs font-black uppercase tracking-widest text-orange-500 mb-2">The Paradox Resolved</div>
+          <div className="text-xs font-black uppercase tracking-widest text-orange-700 mb-2">The Paradox Resolved</div>
           <p className="text-sm text-stone-800 dark:text-stone-200 leading-relaxed">{paradox.convergence}</p>
         </div>
       )}

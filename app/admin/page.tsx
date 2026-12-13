@@ -183,7 +183,7 @@ export default function AdminTerminalPage() {
                 type="checkbox"
                 checked={dryRun}
                 onChange={e => setDryRun(e.target.checked)}
-                className="rounded border-stone-700 text-orange-600 focus:ring-orange-500 bg-stone-800"
+                className="rounded border-stone-700 text-orange-700 focus:ring-orange-500 bg-stone-800"
               />
               <span>Simulate Dry Run</span>
             </label>
@@ -191,7 +191,7 @@ export default function AdminTerminalPage() {
             <button
               onClick={() => handleRunOnboard(topFiveCandidates.map(c => c.slug))}
               disabled={isRunning}
-              className="px-4 py-2 bg-gradient-to-r from-orange-600 to-amber-600 hover:from-orange-500 hover:to-amber-500 text-white font-mono text-xs font-bold rounded-lg transition-all shadow-lg shadow-orange-950/50 disabled:opacity-50 flex items-center gap-2"
+              className="px-4 py-2 text-white font-mono text-xs font-bold rounded-lg transition-all shadow-lg shadow-orange-950/50 disabled:opacity-50 flex items-center gap-2 bg-orange-600"
             >
               <span>🚀</span>
               <span>{isRunning ? 'Engine Running...' : 'Onboard Top 5 Books (Batch)'}</span>
@@ -260,7 +260,7 @@ export default function AdminTerminalPage() {
                       <span className="text-xs font-mono text-orange-400 font-bold uppercase">{book.slug}</span>
                       {isAlreadyGold ? (
                         <span className="px-2 py-0.5 rounded text-[10px] font-mono font-bold bg-emerald-950 text-emerald-400 border border-emerald-800">
-                          100% GOLD
+                          GOLD
                         </span>
                       ) : (
                         <span className="px-2 py-0.5 rounded text-[10px] font-mono font-bold bg-amber-950 text-amber-400 border border-amber-800">

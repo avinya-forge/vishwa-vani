@@ -1,3 +1,4 @@
+import type { Metadata } from 'next'
 import React from 'react'
 import Header from '@/components/layout/Header'
 import { getDynamicLibraryStats } from '@/lib/server-lake'
@@ -74,7 +75,7 @@ export default async function AcknowledgmentsPage() {
                         href={item.link}
                         target="_blank"
                         rel="noopener noreferrer nofollow"
-                        className="text-[10px] text-orange-500 font-black uppercase tracking-tighter mt-4 inline-block hover:underline"
+                        className="text-[10px] text-orange-700 font-black uppercase tracking-tighter mt-4 inline-block hover:underline"
                       >
                         Visit Website &rarr;
                       </a>
@@ -104,4 +105,9 @@ export default async function AcknowledgmentsPage() {
       <Footer />
     </div>
   )
+}
+
+export const metadata: Metadata = {
+  title: "Acknowledgments | Vishwa-Vani",
+  description: "The scholars, editions and sources behind Vishwa-Vani.",
 }

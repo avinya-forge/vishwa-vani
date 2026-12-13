@@ -11,7 +11,7 @@ import json
 import os
 import re
 
-DB_PATH = os.path.join(os.path.dirname(__file__), '..', 'public', 'vedic-lake.db')
+DB_PATH = os.path.join(os.path.dirname(__file__), '..', 'data', 'private', 'vedic-lake.db')
 TS_FILE = os.path.join(os.path.dirname(__file__), '..', 'lib', 'vedic-science.ts')
 
 def run_migration():

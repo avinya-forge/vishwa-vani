@@ -14,7 +14,7 @@ export default function PipelineTracker() {
         <div className="flex flex-col md:flex-row md:items-center justify-between mb-10 gap-4">
           <div>
             <h2 className="text-2xl font-serif font-black text-stone-900 dark:text-stone-100 flex items-center gap-3">
-              <span className="text-orange-500">⚡</span> Data Acquisition Pipeline
+              <span className="text-orange-700">⚡</span> Data Acquisition Pipeline
             </h2>
             <p className="text-stone-500 dark:text-stone-400 text-sm mt-1">
               Tracking our progress toward ingesting 100,000+ canonical Vedic verses.
@@ -33,7 +33,7 @@ export default function PipelineTracker() {
           <div>
             <div className="flex items-center gap-3 mb-4 border-b border-stone-100 dark:border-stone-800 pb-2">
               <div className="w-6 h-6 rounded-full bg-green-100 dark:bg-green-900/50 text-green-600 dark:text-green-400 flex items-center justify-center text-xs font-black">✓</div>
-              <h3 className="text-sm font-black uppercase tracking-widest text-stone-700 dark:text-stone-300">Live & 100% Verified (Gold)</h3>
+              <h3 className="text-sm font-black uppercase tracking-widest text-stone-700 dark:text-stone-300">Live & GOLD (Gold)</h3>
             </div>
             <div className="flex flex-wrap gap-2">
               {live.map(t => (

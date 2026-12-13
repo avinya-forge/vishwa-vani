@@ -1,5 +1,7 @@
 'use client'
 
+import { PROJECT_STATUS } from '@/lib/status'
+import { hasWrittenPreface } from '@/lib/preface'
 import React, { useState, useEffect } from 'react'
 import Link from 'next/link'
 import {
@@ -24,22 +26,8 @@ import {
   Layers,
 } from 'lucide-react'
 
-// Starting points for community upvote tallies
-const MOCK_BASE_VOTES: Record<string, number> = {
-  'mahabharata': 1485,
-  'rigveda': 1120,
-  'bhagavata-purana': 924,
-  'vishnu-purana': 342,
-  'dasbodh': 298,
-  'atharvaveda': 267,
-  'garuda-purana': 214,
-  'samskaras': 185,
-  'yajurveda': 428,
-  'samaveda': 391,
-  'brahma-sutras': 310,
-  'manusmriti': 120,
-  'stotras': 132,
-}
+// No shared tally exists yet, so the counts start at zero and show only this browser's votes (13 Dec 2026).
+const MOCK_BASE_VOTES: Record<string, number> = {}
 
 const CATEGORY_LABELS: Record<string, string> = {
   all: 'All Categories',
@@ -159,18 +147,16 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
   return (
     <div className="min-h-screen bg-[#FDFBF7] dark:bg-[#1C1917] py-12 selection:bg-orange-500/20 relative overflow-hidden">
       {/* Ambient background glows for Glass UI */}
-      <div className="absolute top-[-10%] left-[-10%] w-[60vw] h-[60vw] bg-orange-200/20 dark:bg-orange-900/20 rounded-full blur-[100px] pointer-events-none mix-blend-multiply dark:mix-blend-lighten" />
-      <div className="absolute bottom-[-20%] right-[-10%] w-[50vw] h-[50vw] bg-amber-200/20 dark:bg-stone-800/40 rounded-full blur-[120px] pointer-events-none mix-blend-multiply dark:mix-blend-lighten" />
 
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 relative z-10">
         {/* Header section */}
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="inline-flex items-center gap-2 mb-6 px-4 py-1.5 rounded-full bg-white/40 dark:bg-white/5 border border-white/40 dark:border-white/10 backdrop-blur-md shadow-sm text-orange-700 dark:text-orange-400 text-[10px] font-bold uppercase tracking-[0.2em]">
-            <Sparkles className="w-3.5 h-3.5 text-orange-500" />
+            <Sparkles className="w-3.5 h-3.5 text-orange-700" />
             Roadmap & Standard Scriptural Metrics
           </div>
           <h1 className="text-5xl sm:text-6xl font-serif font-black text-stone-900 dark:text-stone-100 leading-tight mb-6 tracking-tight">
-            Our Scriptural <span className="bg-gradient-to-r from-orange-600 to-amber-500 bg-clip-text text-transparent">Pipeline</span>
+            Our Scriptural <span className="text-orange-700">Pipeline</span>
           </h1>
           <p className="text-stone-600 dark:text-stone-400 font-serif text-lg leading-relaxed max-w-2xl mx-auto">
             Vishwa-Vani measures progress by rigorous unit standards: lowest atomic unit is the <strong>Shloka</strong>, grouped into <strong>Chapters</strong>, compiled into complete <strong>Books</strong> across two distinct pools.
@@ -191,10 +177,10 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
 
           {/* Card 2: Pipeline Pool */}
           <div className="bg-white/60 dark:bg-stone-900/60 backdrop-blur-xl border border-stone-200/60 dark:border-stone-800 p-6 rounded-3xl shadow-lg text-center transition-transform hover:scale-[1.02]">
-            <Clock className="w-8 h-8 mx-auto text-orange-500 mb-2" />
+            <Clock className="w-8 h-8 mx-auto text-orange-700 mb-2" />
             <div className="text-3xl font-black text-stone-900 dark:text-stone-100">~{(stats?.pipelineVerses || 0).toLocaleString()}</div>
             <div className="text-[10px] font-bold text-stone-400 dark:text-stone-500 uppercase tracking-widest mt-1">Shlokas In Pipeline</div>
-            <div className="mt-2 text-[11px] font-semibold text-orange-600 dark:text-orange-400 bg-orange-50 dark:bg-orange-950/40 py-0.5 px-2 rounded-full inline-block">
+            <div className="mt-2 text-[11px] font-semibold text-orange-700 dark:text-orange-400 bg-orange-50 dark:bg-orange-950/40 py-0.5 px-2 rounded-full inline-block">
               {(stats?.pipelineBooks || 0)} Books · {(stats?.pipelineChapters || 0).toLocaleString()} Chapters
             </div>
           </div>
@@ -203,9 +189,9 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
           <div className="bg-white/60 dark:bg-stone-900/60 backdrop-blur-xl border border-stone-200/60 dark:border-stone-800 p-6 rounded-3xl shadow-lg text-center transition-transform hover:scale-[1.02]">
             <Database className="w-8 h-8 mx-auto text-indigo-500 mb-2" />
             <div className="text-3xl font-black text-stone-900 dark:text-stone-100">{(stats?.databaseVerses || 0).toLocaleString()}</div>
-            <div className="text-[10px] font-bold text-stone-400 dark:text-stone-500 uppercase tracking-widest mt-1">Live Database Rows</div>
+            <div className="text-[10px] font-bold text-stone-400 dark:text-stone-500 uppercase tracking-widest mt-1">Lake database rows</div>
             <div className="mt-2 text-[11px] font-semibold text-indigo-600 dark:text-indigo-400 bg-indigo-50 dark:bg-indigo-950/40 py-0.5 px-2 rounded-full inline-block">
-              Turso / LibSQL Edge
+              Served from the lake database
             </div>
           </div>
 
@@ -215,114 +201,38 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
             <div className="text-3xl font-black text-stone-900 dark:text-stone-100">
               {mounted ? Object.values(votes).reduce((a, b) => a + Math.max(0, b), 0).toLocaleString() : '...'}
             </div>
-            <div className="text-[10px] font-bold text-stone-400 dark:text-stone-500 uppercase tracking-widest mt-1">Community Upvotes</div>
+            <div className="text-[10px] font-bold text-stone-400 dark:text-stone-500 uppercase tracking-widest mt-1">Upvotes on this device</div>
             <div className="mt-2 text-[11px] font-semibold text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/40 py-0.5 px-2 rounded-full inline-block">
-              Prioritizes Pipeline Drops
+              Not collected yet: stored in this browser only
             </div>
           </div>
         </div>
 
-        {/* Diagrammatic Tier Architecture Visualizer */}
+        {/* Data stages: counts are read from data/project-status.json (STATUS-001). */}
         <div className="mb-16">
           <div className="text-center max-w-2xl mx-auto mb-8">
             <h2 className="text-2xl font-serif font-black text-stone-900 dark:text-stone-100 mb-2">
-              Three-Tier Data Certification Standards
+              Data stages
             </h2>
             <p className="text-stone-500 dark:text-stone-400 text-xs">
-              Every shloka progresses through three definitive stages before promotion to production.
+              Each book moves through five stages. A book is GOLD only when every check passes (docs/data-checklist.md).
             </p>
           </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {/* Gold Tier Card */}
-            <div className="bg-gradient-to-b from-amber-500/10 via-amber-500/5 to-transparent dark:from-amber-500/10 border border-amber-300/80 dark:border-amber-700/60 rounded-3xl p-6 relative overflow-hidden shadow-md">
-              <div className="flex items-center justify-between mb-4">
-                <span className="px-3 py-1 bg-amber-500 text-stone-950 text-[10px] font-black uppercase tracking-widest rounded-lg">
-                  Gold Tier
-                </span>
-                <span className="text-xs font-bold text-amber-700 dark:text-amber-400">100% Complete</span>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+            {([
+              ['GOLD', 'Complete and sourced: every verse, translation and commentary, with a sign-off.'],
+              ['SILVER', 'Verified text and a sourced translation for every verse. Not GOLD yet.'],
+              ['BRONZE', 'Verified text for every verse, traced to a source.'],
+              ['DRAFT', 'Verse text is served, not yet traced to a source.'],
+              ['NOT STARTED', 'No verse text served yet.'],
+            ] as const).map(([stage, text]) => (
+              <div key={stage} className="bg-white/70 dark:bg-stone-900/60 border border-stone-200/70 dark:border-stone-800 rounded-2xl p-4">
+                <div className="text-[10px] font-black uppercase tracking-widest text-stone-500 dark:text-stone-400">{stage}</div>
+                <div className="text-3xl font-black text-stone-900 dark:text-stone-100 mt-1">{PROJECT_STATUS.books.by_stage[stage]}</div>
+                <div className="text-[11px] text-stone-500 dark:text-stone-400 mt-1">{PROJECT_STATUS.books.stage_verses[stage].toLocaleString()} verses</div>
+                <p className="text-[11px] text-stone-500 dark:text-stone-400 mt-2 leading-relaxed">{text}</p>
               </div>
-              <h3 className="text-xl font-serif font-black text-stone-900 dark:text-stone-100 mb-2">
-                Production Verified
-              </h3>
-              <p className="text-stone-600 dark:text-stone-300 text-xs leading-relaxed mb-6 font-serif">
-                Full canonical text, multi-scholar commentary (2+ lineages), word-by-word grammar, authentic translations in 4 languages, and zero synthetic placeholders.
-              </p>
-              <div className="pt-4 border-t border-amber-200/50 dark:border-amber-800/50 grid grid-cols-3 text-center">
-                <div>
-                  <div className="text-lg font-black text-amber-800 dark:text-amber-300">{(stats?.completedBooks || 0)}</div>
-                  <div className="text-[9px] uppercase tracking-wider text-stone-500 font-bold">Books</div>
-                </div>
-                <div>
-                  <div className="text-lg font-black text-amber-800 dark:text-amber-300">{(stats?.completedChapters || 0)}</div>
-                  <div className="text-[9px] uppercase tracking-wider text-stone-500 font-bold">Chapters</div>
-                </div>
-                <div>
-                  <div className="text-lg font-black text-amber-800 dark:text-amber-300">{(stats?.completedVerses || 0).toLocaleString()}</div>
-                  <div className="text-[9px] uppercase tracking-wider text-stone-500 font-bold">Shlokas</div>
-                </div>
-              </div>
-            </div>
-
-            {/* Silver Tier Card */}
-            <div className="bg-gradient-to-b from-stone-200/50 via-stone-200/20 to-transparent dark:from-stone-800/40 border border-stone-300 dark:border-stone-700 rounded-3xl p-6 relative overflow-hidden shadow-md">
-              <div className="flex items-center justify-between mb-4">
-                <span className="px-3 py-1 bg-stone-700 text-white dark:bg-stone-300 dark:text-stone-900 text-[10px] font-black uppercase tracking-widest rounded-lg">
-                  Silver Tier
-                </span>
-                <span className="text-xs font-bold text-stone-500">In Active Pipeline</span>
-              </div>
-              <h3 className="text-xl font-serif font-black text-stone-900 dark:text-stone-100 mb-2">
-                Structured Parsing
-              </h3>
-              <p className="text-stone-600 dark:text-stone-300 text-xs leading-relaxed mb-6 font-serif">
-                Ingested and parsed into Normalized Vedic Fragments (NVF). Sanskrit text verified with metrical rhythm; undergoing scholar commentary mapping and multi-lingual review.
-              </p>
-              <div className="pt-4 border-t border-stone-200 dark:border-stone-700 grid grid-cols-3 text-center">
-                <div>
-                  <div className="text-lg font-black text-stone-900 dark:text-stone-100">{stats?.silverBooks ?? 1}</div>
-                  <div className="text-[9px] uppercase tracking-wider text-stone-500 font-bold">Books</div>
-                </div>
-                <div>
-                  <div className="text-lg font-black text-stone-900 dark:text-stone-100">{stats?.silverChapters ?? 20}</div>
-                  <div className="text-[9px] uppercase tracking-wider text-stone-500 font-bold">Chapters</div>
-                </div>
-                <div>
-                  <div className="text-lg font-black text-stone-900 dark:text-stone-100">{(stats?.silverVerses ?? 7751).toLocaleString()}</div>
-                  <div className="text-[9px] uppercase tracking-wider text-stone-500 font-bold">Shlokas</div>
-                </div>
-              </div>
-            </div>
-
-            {/* Bronze Tier Card */}
-            <div className="bg-gradient-to-b from-amber-700/10 via-amber-700/5 to-transparent dark:from-amber-950/20 border border-amber-800/30 dark:border-amber-900/40 rounded-3xl p-6 relative overflow-hidden shadow-md">
-              <div className="flex items-center justify-between mb-4">
-                <span className="px-3 py-1 bg-amber-900 text-amber-100 text-[10px] font-black uppercase tracking-widest rounded-lg">
-                  Bronze Tier
-                </span>
-                <span className="text-xs font-bold text-amber-700 dark:text-amber-500">Ingestion Queue</span>
-              </div>
-              <h3 className="text-xl font-serif font-black text-stone-900 dark:text-stone-100 mb-2">
-                Raw Ingestion
-              </h3>
-              <p className="text-stone-600 dark:text-stone-300 text-xs leading-relaxed mb-6 font-serif">
-                Public-domain critical editions acquired in primary Bronze repository. Awaiting regular-expression sharding, chapter division, and automated validation tests.
-              </p>
-              <div className="pt-4 border-t border-amber-800/20 dark:border-amber-900/30 grid grid-cols-3 text-center">
-                <div>
-                  <div className="text-lg font-black text-amber-900 dark:text-amber-400">{stats?.bronzeBooks ?? 1}</div>
-                  <div className="text-[9px] uppercase tracking-wider text-stone-500 font-bold">Books</div>
-                </div>
-                <div>
-                  <div className="text-lg font-black text-amber-900 dark:text-amber-400">{stats?.bronzeChapters ?? 750}</div>
-                  <div className="text-[9px] uppercase tracking-wider text-stone-500 font-bold">Sections</div>
-                </div>
-                <div>
-                  <div className="text-lg font-black text-amber-900 dark:text-amber-400">{(stats?.bronzeVerses ?? 81000).toLocaleString()}</div>
-                  <div className="text-[9px] uppercase tracking-wider text-stone-500 font-bold">Mantras</div>
-                </div>
-              </div>
-            </div>
+            ))}
           </div>
         </div>
 
@@ -354,7 +264,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
               {
                 label: '4. Audit Gate',
                 title: 'Zero Placeholders',
-                desc: 'Automated test suite verifying 100% authentic Sanskrit & commentaries',
+                desc: 'Automated test suite checking sourced Sanskrit and commentaries',
                 color: 'text-orange-700 bg-orange-100/70 dark:bg-orange-950/40 border-orange-300 dark:border-orange-800',
               },
               {
@@ -395,56 +305,52 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
               The 5-Phase Roadmap to Achieve the Vision
             </h2>
             <p className="text-stone-500 dark:text-stone-400 text-xs">
-              Systematically scaling across the universal Vedic canon: from our {stats?.completedBooks || 17} Gold canonical scriptures to complete 18 Mahāpurāṇas and Darśana treatises (~500,000+ verses).
-            </p>
+              Status below is read from the project status file ({PROJECT_STATUS.milestone || 'no milestone yet'}, as of {PROJECT_STATUS.as_of || 'unset'}). Plans are not counted.</p>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
             {[
+              // Every number here is read from data/project-status.json (STATUS-001). Phases 4 and 5 have no
+              // numbers: they are plans, not data.
               {
                 phase: 'Phase 1',
-                title: 'Gold Canonical Canon',
-                scale: `${stats?.completedBooks || 17} Books · ${(stats?.completedVerses || 1223).toLocaleString()} Verses`,
-                effort: '620 pts',
-                status: 'Completed (100% Live)',
-                statusColor: 'bg-emerald-500 text-white',
-                desc: 'All 17 core canonical scriptures live with multi-scholar commentary, Devanagari Sanskrit, IAST, and universal translations.',
+                title: 'GOLD books',
+                scale: `${PROJECT_STATUS.books.by_stage['GOLD']} of ${PROJECT_STATUS.books.total} books · ${PROJECT_STATUS.books.gold_verses.toLocaleString()} verses`,
+                status: PROJECT_STATUS.books.by_stage['GOLD'] > 0 ? 'Live' : 'None yet',
+                statusColor: PROJECT_STATUS.books.by_stage['GOLD'] > 0 ? 'bg-emerald-500 text-white' : 'bg-stone-400 text-white',
+                desc: 'Books with every GOLD check passed: the full verse set of a named edition, sourced verse text, translation and commentary for every verse, and a human sign-off.',
               },
               {
                 phase: 'Phase 2',
-                title: 'Silver NVF Ingestion',
-                scale: `${stats?.silverBooks || 1} Book · ${(stats?.silverVerses || 7751).toLocaleString()} Verses`,
-                effort: '35 pts',
-                status: 'Active Pipeline',
+                title: 'SILVER books',
+                scale: `${PROJECT_STATUS.books.by_stage['SILVER']} books · ${PROJECT_STATUS.books.stage_verses['SILVER'].toLocaleString()} verses`,
+                status: 'In progress',
                 statusColor: 'bg-orange-500 text-white',
-                desc: 'Samarth Ramdas’s Dasbodh (20 Dashakas, Marathi) undergoing Normalized Vedic Fragment parsing and Warkari commentary mapping.',
+                desc: 'Books with verified text and a sourced translation, not yet GOLD. The next check for each book is in the book backlog.',
               },
               {
                 phase: 'Phase 3',
-                title: 'Bronze Raw Ingestion',
-                scale: `${stats?.bronzeBooks || 1} Book · ${(stats?.bronzeVerses || 81000).toLocaleString()} Verses`,
-                effort: '100 pts',
-                status: 'In Queue',
+                title: 'BRONZE and DRAFT',
+                scale: `${PROJECT_STATUS.books.by_stage['BRONZE'] + PROJECT_STATUS.books.by_stage['DRAFT']} books · ${(PROJECT_STATUS.books.stage_verses['BRONZE'] + PROJECT_STATUS.books.stage_verses['DRAFT']).toLocaleString()} verses`,
+                status: 'Verifying text',
                 statusColor: 'bg-amber-600 text-white',
-                desc: 'Skanda Purāṇa (7 Khandas, 750 chapters) undergoing automated regular-expression sharding and schema validation.',
+                desc: 'Verse text is served but not yet traced to a source for every verse (DRAFT), or traced but without a translation (BRONZE).',
               },
               {
                 phase: 'Phase 4',
-                title: '18 Mahāpurāṇas Corpus',
-                scale: '~400,000 Verses',
-                effort: '250 pts',
-                status: 'Future Ingest',
+                title: 'Further texts',
+                scale: `${PROJECT_STATUS.books.by_stage['NOT STARTED']} books not started`,
+                status: 'Planned',
                 statusColor: 'bg-stone-500 text-white',
-                desc: 'Acquiring public-domain critical editions of Agni, Padma, Shiva, Vayu, Linga, Kurma, Matsya, and Bhavishya Puranas.',
+                desc: 'Scriptures listed in the backlog with no verse text served yet. They start when their first data item is picked up.',
               },
               {
                 phase: 'Phase 5',
-                title: 'Global AI & Offline Metal',
-                scale: '500,000+ Verses',
-                effort: '70 pts',
-                status: 'Future Scope',
+                title: 'Search and offline',
+                scale: 'Not scoped in numbers',
+                status: 'Planned',
                 statusColor: 'bg-indigo-600 text-white',
-                desc: '768-dim semantic vectors + Oracle Cloud Always-Free ARM (200GB NVMe storage, 0-cost edge infrastructure).',
+                desc: 'Full-text search with diacritic folding and offline use. Tracked as backlog items; no date is promised here.',
               },
             ].map(p => (
               <div
@@ -453,7 +359,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
               >
                 <div>
                   <div className="flex items-center justify-between mb-2">
-                    <span className="text-[10px] font-black uppercase tracking-widest text-orange-600 dark:text-orange-400">
+                    <span className="text-[10px] font-black uppercase tracking-widest text-orange-700 dark:text-orange-400">
                       {p.phase}
                     </span>
                     <span className={`px-2 py-0.5 rounded text-[8px] font-black uppercase tracking-widest ${p.statusColor}`}>
@@ -464,7 +370,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
                     {p.title}
                   </h3>
                   <div className="text-[10px] font-bold text-stone-500 mb-2">
-                    {p.scale} · <span className="text-orange-600 font-black">{p.effort}</span>
+                    {p.scale}
                   </div>
                   <p className="text-stone-600 dark:text-stone-400 text-[10px] leading-relaxed font-serif">
                     {p.desc}
@@ -476,7 +382,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
         </div>
 
         {/* OWASP Application Security & LLM Integrity Certification */}
-        <div className="mb-16 bg-gradient-to-r from-stone-900 to-stone-950 text-white rounded-3xl p-6 sm:p-8 shadow-xl border border-stone-800 relative overflow-hidden">
+        <div className="mb-16 text-white rounded-3xl p-6 sm:p-8 shadow-xl border border-stone-800 relative overflow-hidden bg-stone-900">
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 relative z-10">
             <div className="max-w-xl">
               <div className="inline-flex items-center gap-2 mb-3 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 text-[10px] font-black uppercase tracking-widest">
@@ -509,7 +415,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
               </div>
               <div className="bg-white/5 border border-white/10 rounded-2xl p-3 text-center">
                 <CheckCircle2 className="w-4 h-4 text-emerald-400 mx-auto mb-1" />
-                <div className="text-xs font-black text-white">Zero Hallucination</div>
+                <div className="text-xs font-black text-white">Sourced, not generated</div>
                 <div className="text-[9px] text-stone-400">Human Source Verified</div>
               </div>
             </div>
@@ -524,7 +430,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
             </span>
             {[
               { id: 'all', label: `All Catalog (${VEDIC_LIBRARY.length})` },
-              { id: 'completed', label: `100% Verified (${completedBooks.length})` },
+              { id: 'completed', label: `GOLD (${completedBooks.length})` },
               { id: 'pipeline', label: `Ingestion Pipeline (${pipelineBooks.length})` },
             ].map(pool => (
               <button
@@ -576,7 +482,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
               <div className="flex items-center justify-between mb-6">
                 <h2 className="text-2xl font-serif font-black text-stone-900 dark:text-stone-100 flex items-center gap-2">
                   <CheckCircle2 className="w-6 h-6 text-emerald-500" />
-                  Pool 1: 100% Completed & Verified ({completedBooks.length} Books · {(stats?.completedVerses || 0)} Shlokas)
+                  GOLD: complete and sourced ({completedBooks.length} Books · {(stats?.completedVerses || 0)} Shlokas)
                 </h2>
                 <span className="text-xs font-bold text-emerald-600 bg-emerald-50 dark:bg-emerald-950/40 px-3 py-1 rounded-full uppercase tracking-wider border border-emerald-200 dark:border-emerald-800">
                   Gold Certified
@@ -598,7 +504,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
                           </span>
                           <span className="flex items-center gap-1.5 px-2.5 py-0.5 bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 text-emerald-700 dark:text-emerald-400 text-[9px] font-black uppercase tracking-widest rounded-md">
                             <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                            100% Gold
+                            GOLD
                           </span>
                         </div>
 
@@ -624,7 +530,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
                         </div>
 
                         <Link
-                          href={`/${book.slug}/${book.hasPreface ? 'preface' : '1'}`}
+                          href={`/${book.slug}/${hasWrittenPreface(book.slug) ? 'preface' : '1'}`}
                           className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-stone-900 dark:bg-white hover:bg-orange-600 dark:hover:bg-orange-500 text-white dark:text-stone-900 hover:text-white font-black text-[10px] uppercase tracking-widest rounded-xl shadow-sm transition-all"
                         >
                           <BookOpen className="w-3.5 h-3.5" />
@@ -643,11 +549,11 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
             <div>
               <div className="flex items-center justify-between mb-6">
                 <h2 className="text-2xl font-serif font-black text-stone-900 dark:text-stone-100 flex items-center gap-2">
-                  <Clock className="w-6 h-6 text-orange-500" />
+                  <Clock className="w-6 h-6 text-orange-700" />
                   Pool 2: Ingestion & Pipeline ({pipelineBooks.length} Scriptures · ~{(stats?.pipelineVerses || 0).toLocaleString()} Target Shlokas)
                 </h2>
                 <span className="text-xs font-bold text-orange-700 bg-orange-50 dark:bg-orange-950/40 px-3 py-1 rounded-full uppercase tracking-wider border border-orange-200 dark:border-orange-800">
-                  {pipelineBooks.length === 0 ? '100% Milestone Achieved' : 'Community Upvote Driven'}
+                  {pipelineBooks.length === 0 ? 'All books GOLD' : 'Community Upvote Driven'}
                 </span>
               </div>
 
@@ -655,10 +561,10 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
                 <div className="bg-white/70 dark:bg-stone-900/60 backdrop-blur-xl border border-emerald-200 dark:border-emerald-800 rounded-3xl p-8 text-center shadow-lg space-y-3">
                   <span className="text-4xl">🎉</span>
                   <h3 className="text-xl font-bold text-stone-900 dark:text-stone-100">
-                    All 19 Canonical Scriptures Have Graduated to 100% Gold Tier!
+                    {completedBooks.length} of {VEDIC_LIBRARY.length} books are GOLD. The rest are shown with their real tier.
                   </h3>
                   <p className="text-sm text-stone-600 dark:text-stone-400 max-w-xl mx-auto">
-                    Every scripture in the canonical collection is fully verified with complete chapters, authentic Sanskrit verses, IAST transliteration, multilingual translations, and multi-scholar commentaries.
+                    Only books whose verse text and commentary pass every check are GOLD. The rest are shown with their real stage and next step.
                   </p>
                 </div>
               ) : (
@@ -729,11 +635,11 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
                           <div className="w-32 hidden sm:block">
                             <div className="flex items-center justify-between text-[9px] font-black uppercase tracking-widest text-stone-400 dark:text-stone-500 mb-1">
                               <span>Pipeline</span>
-                              <span className="text-orange-500 font-bold">{completeness}%</span>
+                              <span className="text-orange-700 font-bold">{completeness}%</span>
                             </div>
                             <div className="w-full h-1.5 bg-stone-200 dark:bg-stone-800 rounded-full overflow-hidden">
                               <div
-                                className="h-full bg-gradient-to-r from-orange-500 to-amber-400 rounded-full transition-all duration-700"
+                                className="h-full rounded-full transition-all duration-700 bg-orange-500"
                                 style={{ width: `${Math.max(4, completeness)}%` }}
                               />
                             </div>
@@ -744,7 +650,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
                             <div className="text-center min-w-[2.5rem]">
                               <div
                                 className={`text-sm font-serif font-black ${
-                                  currentVotes >= 500 ? 'text-orange-600' : 'text-stone-700 dark:text-stone-300'
+                                  currentVotes >= 500 ? 'text-orange-700' : 'text-stone-700 dark:text-stone-300'
                                 }`}
                               >
                                 {mounted ? currentVotes.toLocaleString() : '...'}

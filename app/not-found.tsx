@@ -4,7 +4,6 @@ export default function NotFound() {
   return (
     <div className="flex flex-col items-center justify-center min-h-screen text-center px-4 bg-[#FDFBF7] dark:bg-[#0C0B0A] relative overflow-hidden">
       {/* 🌌 AMBIENT GLOW */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-[500px] h-[500px] bg-orange-500/10 dark:bg-orange-900/10 rounded-full blur-[120px] pointer-events-none" />
 
       <div className="max-w-md w-full p-10 bg-white/70 dark:bg-stone-900/60 backdrop-blur-xl border border-stone-100 dark:border-stone-800 rounded-[3rem] shadow-2xl relative z-10">
         <div className="w-20 h-20 bg-stone-50 dark:bg-stone-800 rounded-3xl flex items-center justify-center text-4xl mx-auto mb-8 shadow-inner">

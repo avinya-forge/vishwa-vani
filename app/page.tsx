@@ -1,6 +1,9 @@
 import Link from 'next/link'
+import { hasWrittenPreface } from '@/lib/preface'
 import { getTranslations } from 'next-intl/server'
 import { getVedicHierarchy, isTextCompleted } from '@/lib/texts'
+import { tierLabel } from '@/lib/book-tiers'
+import { PROJECT_STATUS } from '@/lib/status'
 import { getDynamicLibraryStats } from '@/lib/server-lake'
 import { setRequestLocale } from 'next-intl/server'
 import BeginReadingButton from '@/components/ui/begin-reading-button'
@@ -27,8 +30,6 @@ export default async function Home() {
   return (
     <div className="min-h-screen bg-[#FDFBF7] selection:bg-orange-500/20 relative overflow-hidden">
       {/* 🌌 AMBIENT GLOWS & SACRED SANSKRIT WATERMARK */}
-      <div className="absolute top-0 right-0 w-[600px] h-[600px] sm:w-[900px] sm:h-[900px] bg-gradient-to-bl from-amber-200/40 via-orange-100/30 to-transparent rounded-full blur-[140px] -mr-64 -mt-64 pointer-events-none animate-pulse duration-1000" />
-      <div className="absolute top-[28%] left-0 w-[500px] h-[500px] sm:w-[700px] sm:h-[700px] bg-gradient-to-tr from-orange-200/30 via-amber-100/20 to-transparent rounded-full blur-[120px] -ml-64 pointer-events-none" />
 
       {/* Floating Sacred Devanagari Background Mantra Watermark */}
       <div className="absolute top-24 inset-x-0 flex justify-center pointer-events-none opacity-[0.03] select-none overflow-hidden -z-0">
@@ -48,7 +49,7 @@ export default async function Home() {
         {/* Hero Title with Subtle Gradient */}
         <h1 className="text-4xl sm:text-6xl md:text-7xl font-serif font-black text-stone-900 leading-[1.08] tracking-tight mb-6 max-w-4xl mx-auto">
           The Universal Voice of{' '}
-          <span className="bg-gradient-to-r from-orange-600 via-amber-600 to-yellow-600 bg-clip-text text-transparent">
+          <span className="text-orange-700">
             Vedic Wisdom
           </span>
         </h1>
@@ -197,7 +198,7 @@ export default async function Home() {
       </section>
 
       {/* ━━━━━ VEDIC LABS INTERACTIVE SANCTUM ━━━━━ */}
-      <section className="bg-gradient-to-b from-stone-50/80 to-[#FDFBF7] py-20 border-t border-stone-200">
+      <section className="to-[#FDFBF7] py-20 border-t border-stone-200 bg-stone-50/80">
         <div className="max-w-[1200px] mx-auto px-4 sm:px-6">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <span className="text-2xl mb-2 block">🧪</span>
@@ -214,7 +215,7 @@ export default async function Home() {
               href="/lab"
               className="p-6 rounded-3xl bg-white border border-stone-200/80 hover:border-orange-300 hover:shadow-lg transition-all group"
             >
-              <div className="w-10 h-10 rounded-2xl bg-orange-100 text-orange-600 flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition-transform">
+              <div className="w-10 h-10 rounded-2xl bg-orange-100 text-orange-700 flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition-transform">
                 🧬
               </div>
               <h4 className="text-base font-bold text-stone-900 mb-1 group-hover:text-orange-600 transition-colors">
@@ -276,7 +277,7 @@ export default async function Home() {
               href="/lab"
               className="inline-flex items-center gap-2 px-6 py-3 bg-stone-900 hover:bg-orange-600 text-white rounded-xl text-xs font-bold uppercase tracking-wider transition-all shadow-sm"
             >
-              <span>Explore All 20+ Vedic Labs</span>
+              <span>Explore all {PROJECT_STATUS.labs.count} Vedic Labs</span>
               <span aria-hidden="true">&rarr;</span>
             </Link>
           </div>
@@ -294,7 +295,7 @@ function BookCard({ book, locale }: { book: Record<string, unknown>, locale: str
   return (
     <div className="group relative bg-white rounded-2xl border border-stone-200/80 overflow-hidden transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] flex flex-col h-full hover:border-amber-400/80 hover:shadow-xl hover:-translate-y-1">
       {/* Top accent bar */}
-      <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-amber-500 to-orange-600 opacity-0 group-hover:opacity-100 transition-opacity" />
+      <div className="absolute top-0 left-0 right-0 h-1 opacity-0 group-hover:opacity-100 transition-opacity bg-amber-500" />
 
       <div className="p-6 flex flex-col flex-1">
         <div className="flex items-center justify-between mb-3">
@@ -303,16 +304,16 @@ function BookCard({ book, locale }: { book: Record<string, unknown>, locale: str
           </span>
           {isCompleted ? (
             <span className="text-[9px] font-bold text-amber-800 bg-amber-50 border border-amber-200 px-2.5 py-1 rounded-md">
-              ✨ 100% GOLD EDITION
+              ✨ GOLD EDITION
             </span>
           ) : (
             <span className="text-[9px] font-bold text-stone-600 bg-stone-100 px-2.5 py-1 rounded-md">
-              📜 CANONICAL INGESTION
+              📜 {tierLabel(String(book.slug))}
             </span>
           )}
         </div>
 
-        <Link href={`/${book.slug as string}/${book.hasPreface ? 'preface' : '1'}`} className="block mb-2 group/title">
+        <Link href={`/${book.slug as string}/${hasWrittenPreface(book.slug as string) ? 'preface' : '1'}`} className="block mb-2 group/title">
           <p className="text-xs font-serif font-bold text-amber-800 mb-1">{devanagariName}</p>
           <h4 className="text-lg font-serif font-black text-stone-900 leading-tight group-hover/title:text-orange-600 transition-colors line-clamp-2">
             {String(name)}
@@ -329,7 +330,7 @@ function BookCard({ book, locale }: { book: Record<string, unknown>, locale: str
             <div className="text-base font-serif font-black text-stone-800 leading-none mt-0.5">{String(book.totalChapters)}</div>
           </div>
           <Link
-            href={`/${book.slug as string}/${book.hasPreface ? 'preface' : '1'}`}
+            href={`/${book.slug as string}/${hasWrittenPreface(book.slug as string) ? 'preface' : '1'}`}
             className="flex items-center gap-1.5 px-4 py-2 bg-stone-900 group-hover:bg-orange-600 text-white text-[11px] uppercase tracking-wider font-bold rounded-xl transition-all shadow-sm"
           >
             {isCompleted ? 'Start Reading' : 'Explore'} <span aria-hidden="true">&rarr;</span>

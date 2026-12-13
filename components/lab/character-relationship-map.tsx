@@ -123,7 +123,7 @@ export default function CharacterRelationshipMap() {
                   fill="currentColor"
                   fontSize={isSelected ? '11' : '9'}
                   textAnchor="middle"
-                  className={`font-black uppercase tracking-tight transition-all duration-500 ${isSelected ? 'text-orange-600 dark:text-orange-400' : 'text-stone-500 dark:text-stone-400'}`}
+                  className={`font-black uppercase tracking-tight transition-all duration-500 ${isSelected ? 'text-orange-700 dark:text-orange-400' : 'text-stone-500 dark:text-stone-400'}`}
                 >
                   {char.name}
                 </text>

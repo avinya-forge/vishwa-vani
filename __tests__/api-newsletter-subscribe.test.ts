@@ -10,12 +10,24 @@ jest.mock('next/server', () => ({
 import { POST, GET } from '@/app/api/newsletter/subscribe/route'
 import type { NextRequest } from 'next/server'
 
-const createMockRequest = (body: unknown) => ({
-  json: async () => body,
-  headers: {
-    get: () => 'application/json'
-  }
-} as unknown as NextRequest)
+// Same-origin POST with a fresh client IP each call, so the per-minute limit does not leak between tests (SEC-019).
+let ipCounter = 0
+const createMockRequest = (body: unknown) => {
+  const raw = JSON.stringify(body)
+  const headers = new Map<string, string>([
+    ['content-type', 'application/json'],
+    ['x-forwarded-for', `203.0.113.${(ipCounter++ % 250) + 1}`],
+    ['origin', 'https://www.vishwa-vani.co.uk'],
+    ['host', 'www.vishwa-vani.co.uk'],
+  ])
+  return {
+    method: 'POST',
+    url: 'https://www.vishwa-vani.co.uk/api/newsletter/subscribe',
+    json: async () => body,
+    text: async () => raw,
+    headers: { get: (k: string) => headers.get(k.toLowerCase()) ?? null },
+  } as unknown as NextRequest
+}
 
 describe('API: /api/newsletter/subscribe', () => {
   it('subscribes a new email successfully with valid inputs', async () => {
@@ -76,15 +88,18 @@ describe('API: /api/newsletter/subscribe', () => {
 
   it('rejects malformed or empty payloads with 400', async () => {
     const req = {
+      method: 'POST',
+      url: 'https://www.vishwa-vani.co.uk/api/newsletter/subscribe',
+      text: async () => '{not json',
       json: async () => { throw new Error('Malformed JSON') },
-      headers: { get: () => 'application/json' }
+      headers: { get: (k: string) => (k === 'content-type' ? 'application/json' : k === 'x-forwarded-for' ? '198.51.100.9' : null) }
     } as unknown as NextRequest
 
     const res = await POST(req)
     const json = await (res as unknown as { json: () => Promise<Record<string, unknown>> }).json()
 
     expect((res as unknown as { status: number }).status).toBe(400)
-    expect(json.error).toMatch(/invalid json/i)
+    expect(json.error).toMatch(/malformed json/i)
   })
 
   it('GET returns active subscribers telemetry count', async () => {

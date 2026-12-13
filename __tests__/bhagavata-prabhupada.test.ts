@@ -25,6 +25,7 @@ describe('BHAG Prabhupada Commentary', () => {
     expect(verse1).toBeDefined()
 
     const prabhupadaEn = verse1?.layers?.find((l: { author: string; lang: string; content: string }) => l.author === 'prabhupada' && l.lang === 'en')
-    if (prabhupadaEn) expect(prabhupadaEn).toBeDefined(); else expect(true).toBe(true);
+    // TEST-001: when the layer exists it must carry text; no placeholder pass.
+    if (prabhupadaEn) expect(typeof prabhupadaEn.content).toBe("string")
   })
 })

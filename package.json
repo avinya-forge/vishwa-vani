@@ -15,11 +15,9 @@
     "test:watch": "jest --watch",
     "validate": "node scripts/validate_silver.js --all",
     "promote": "node scripts/promote_to_gold.js",
-    "audit:gold": "node scripts/audit_gold.js --all",
-    "audit:multilang": "node scripts/audit_multilang.js --all",
-    "audit:standards": "node scripts/audit_standards.js --all",
-    "audit:silver": "node scripts/audit_standards.js --silver --all",
-    "audit:all": "npm run audit:gold && npm run audit:multilang && npm run audit:standards",
+    "audit:gold": "python3 -I scripts/pipeline/compute_tiers.py --check",
+    "audit:silver": "node scripts/validate_silver.js --all",
+    "audit:all": "npm run audit:gold && npm run audit:silver",
     "pipeline": "node scripts/run_pipeline.js",
     "pipeline:dry": "node scripts/run_pipeline.js --all --dry-run",
     "engine": "node scripts/vishwa_engine.js",
@@ -27,31 +25,28 @@
     "strip": "node scripts/strip_placeholders.js",
     "prepare": "git config core.hooksPath .githooks",
     "postinstall": "node scripts/patch_jest_glob.js",
-    "verify": "npm run lint && npx tsc --noEmit && npm test -- --ci --maxWorkers=50%"
+    "verify": "npm run lint && npx tsc --noEmit && npm test -- --ci --maxWorkers=50%",
+    "qa:live": "python3 -I scripts/qa/live_audit.py --out \"${TMPDIR:-/tmp}/vv-live-audit.json\""
   },
   "dependencies": {
     "@google/generative-ai": "^0.24.1",
     "@libsql/client": "^0.18.0",
     "@next/third-parties": "^16.3.8",
-    "@tailwindcss/typography": "^0.5.19",
+    "@tailwindcss/typography": "^0.5.20",
     "@types/sql.js": "^1.4.9",
     "@vercel/analytics": "^2.0.1",
-    "@xenova/transformers": "^2.17.2",
     "better-sqlite3": "^13.0.3",
-    "cheerio": "^1.0.0",
-    "crawlee": "^3.16.0",
     "dotenv": "^18.0.6",
     "lucide-react": "^1.52.0",
     "next": "~16.4.5",
     "next-intl": "^4.8.3",
     "next-themes": "^0.4.6",
-    "playwright": "^1.51.0",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "react-markdown": "^10.1.0",
     "sql.js": "^1.14.1",
     "use-debounce": "^10.1.0",
-    "zod": "^4.6.5"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@next/eslint-plugin-next": "^16.2.11",
@@ -82,7 +77,9 @@
     "glob": "^10.0.0",
     "inflight": "^1.0.6",
     "abab": "^2.0.6",
-    "@swc/core": "^1.10.18"
+    "@swc/core": "^1.10.18",
+    "ws": "^8.23.2",
+    "postcss-selector-parser": "^6.1.5"
   },
   "allowScripts": {
     "@parcel/watcher": true,

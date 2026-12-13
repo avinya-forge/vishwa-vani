@@ -10,7 +10,7 @@ const path = require('path');
 const Database = require('better-sqlite3');
 const swc = require('@swc/core');
 
-const DB_PATH = path.join(__dirname, '..', 'public', 'vedic-lake.db');
+const DB_PATH = path.join(__dirname, '..', 'data', 'private', 'vedic-lake.db');
 const TS_FILE = path.join(__dirname, '..', 'lib', 'vedic-science.ts');
 const JSON_OUT = path.join(__dirname, '..', 'data', 'knowledge_tokens.json');
 

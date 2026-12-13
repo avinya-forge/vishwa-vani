@@ -42,18 +42,18 @@ describe('LibraryClient (LIB-002)', () => {
     expect(screen.queryByText('Rigveda Samhita')).not.toBeInTheDocument()
   })
 
-  it('filters scriptures by tier (100% Gold Editions vs All)', () => {
+  it('filters scriptures by tier: GOLD shows only books the manifest marks GOLD (owner rule, 13 Dec 2026)', () => {
     const hierarchy = getVedicHierarchy()
     render(<LibraryClient stats={mockStats} hierarchy={hierarchy} />)
 
-    const goldFilterBtn = screen.getByRole('button', { name: /100% Gold Editions/i })
+    const goldFilterBtn = screen.getByRole('button', { name: /GOLD editions/i })
     fireEvent.click(goldFilterBtn)
 
-    // Should display Bhagavad Gita, Isha Upanishad, Kena Upanishad, Yoga Sutras, and graduated scriptures like Dasbodh
-    expect(screen.getByText('Bhagavad Gita')).toBeInTheDocument()
-    expect(screen.getByText('Isha Upanishad')).toBeInTheDocument()
-    expect(screen.getByText('Yoga Sutras of Patanjali')).toBeInTheDocument()
-    expect(screen.getByText('Dasbodh')).toBeInTheDocument()
+    // No book is GOLD in data/manifest.json today (sign-off pending), so no GOLD book is listed.
+    expect(screen.queryByText('Kena Upanishad')).not.toBeInTheDocument()
+    expect(screen.queryByText('Bhagavad Gita')).not.toBeInTheDocument()
+    expect(screen.queryByText('Isha Upanishad')).not.toBeInTheDocument()
+    expect(screen.queryByText('Dasbodh')).not.toBeInTheDocument()
   })
 
   it('filters scriptures by category tab', () => {

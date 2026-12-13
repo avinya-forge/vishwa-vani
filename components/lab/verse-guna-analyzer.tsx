@@ -87,7 +87,7 @@ const PROFILES: ChapterProfile[] = [
 
 const GUNA_CONFIG: Record<Guna, { label: string; color: string; bar: string; dot: string }> = {
   sattva: { label: 'Sattva', color: 'text-teal-600 dark:text-teal-400', bar: 'bg-teal-400 dark:bg-teal-500', dot: 'bg-teal-400' },
-  rajas: { label: 'Rajas', color: 'text-orange-500 dark:text-orange-400', bar: 'bg-orange-400 dark:bg-orange-500', dot: 'bg-orange-400' },
+  rajas: { label: 'Rajas', color: 'text-orange-700 dark:text-orange-400', bar: 'bg-orange-400 dark:bg-orange-500', dot: 'bg-orange-400' },
   tamas: { label: 'Tamas', color: 'text-stone-500 dark:text-stone-400', bar: 'bg-stone-400 dark:bg-stone-500', dot: 'bg-stone-400' },
 }
 

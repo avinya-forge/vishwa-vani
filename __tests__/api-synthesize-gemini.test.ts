@@ -68,7 +68,7 @@ describe('/api/synthesize', () => {
   })
 
   describe('success (200)', () => {
-    it('returns synthesis with synthesisMode on valid input via fallback when gemini fails', async () => {
+    it('AI-001: returns 503 and no summary when gemini fails (no fallback join)', async () => {
       mockGenerateContent.mockRejectedValue(new Error('API Down'))
       const { POST } = require("@/app/api/synthesize/route"); const res = await POST(mockRequest({
         verseId: '1.1',
@@ -77,15 +77,10 @@ describe('/api/synthesize', () => {
       })) as unknown as MockResponse
       const data = await res.json()
 
-      expect(res.status).toBe(200)
-      expect(data.success).toBe(true)
-      expect(typeof data.synthesis).toBe('string')
-      expect((data.synthesis as string).length).toBeGreaterThan(0)
-      expect(data.synthesisMode).toBe('concatenation-fallback')
-      expect(data.metadata).toHaveProperty('verseId', '1.1')
-      expect(data.metadata).toHaveProperty('language', 'en')
+      expect(res.status).toBe(503)
+      expect(data.code).toBe('SYNTHESIS_UNAVAILABLE')
+      expect(data.synthesis).toBeUndefined()
     })
-
     it('returns gemini synthesis when successful', async () => {
       mockGenerateContent.mockResolvedValue({
         response: { text: () => 'Gemini synthetic response.' }
@@ -103,7 +98,7 @@ describe('/api/synthesize', () => {
       expect(data.metadata).toHaveProperty('language', 'hi')
     })
 
-    it('falls back if gemini times out', async () => {
+    it('AI-001: returns 503 when gemini times out', async () => {
       const originalSetTimeout = global.setTimeout
       // Immediately trigger the timeout callback
       global.setTimeout = ((cb: (...args: unknown[]) => void) => cb()) as unknown as typeof setTimeout
@@ -116,13 +111,12 @@ describe('/api/synthesize', () => {
       })) as unknown as MockResponse
       const data = await res.json()
 
-      expect(res.status).toBe(200)
-      expect(data.synthesisMode).toBe('concatenation-fallback')
-
       global.setTimeout = originalSetTimeout
+      expect(res.status).toBe(503)
+      expect(data.synthesis).toBeUndefined()
     })
-
     it('defaults language to en when omitted', async () => {
+      mockGenerateContent.mockResolvedValue({ response: { text: () => 'A short summary.' } })
       const { POST } = require("@/app/api/synthesize/route"); const res = await POST(mockRequest({
         verseId: 'gita.2.47',
         contextTexts: ['Meaning only']
@@ -132,8 +126,8 @@ describe('/api/synthesize', () => {
       expect(res.status).toBe(200)
       expect((data.metadata as Record<string, string>).language).toBe('en')
     })
-
-    it('includes meaning-only synthesis when no commentaries provided', async () => {
+    it('AI-001: a meaning with no commentary is not echoed back as a summary', async () => {
+      mockGenerateContent.mockRejectedValue(new Error('API Down'))
       const { POST } = require("@/app/api/synthesize/route"); const res = await POST(mockRequest({
         verseId: 'gita.1.1',
         contextTexts: ['Only meaning text here'],
@@ -141,25 +135,9 @@ describe('/api/synthesize', () => {
       })) as unknown as MockResponse
       const data = await res.json()
 
-      expect(res.status).toBe(200)
-      expect(data.synthesis).toBe('Only meaning text here')
+      expect(res.status).toBe(503)
+      expect(data.synthesis).toBeUndefined()
     })
-
-    it('caps synthesis at 2048 characters', async () => {
-      const longText = 'a'.repeat(3000)
-      const { POST } = require("@/app/api/synthesize/route"); const res = await POST(mockRequest({
-        verseId: 'x.1',
-        contextTexts: [longText],
-        language: 'en'
-      })) as unknown as MockResponse
-      const data = await res.json()
-
-      expect(res.status).toBe(200)
-      expect((data.synthesis as string).length).toBeLessThanOrEqual(2048)
-    })
-  })
-
-  describe('validation errors (400)', () => {
     it('rejects missing verseId', async () => {
       const { POST } = require("@/app/api/synthesize/route"); const res = await POST(mockRequest({ contextTexts: ['text'], language: 'en' })) as unknown as MockResponse
       const data = await res.json()

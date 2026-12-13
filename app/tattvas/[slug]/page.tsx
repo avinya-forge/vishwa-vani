@@ -40,7 +40,7 @@ export default async function TattvaPage({ params }: { params: Promise<{ slug: s
     <div className="max-w-4xl mx-auto px-6 py-12 md:py-20 min-h-screen">
       <header className="mb-12">
         <div className="flex items-center gap-4 mb-4">
-          <span className="text-sm font-bold uppercase tracking-widest text-orange-600 bg-orange-50 dark:bg-orange-900/30 px-3 py-1 rounded-full">
+          <span className="text-sm font-bold uppercase tracking-widest text-orange-700 bg-orange-50 dark:bg-orange-900/30 px-3 py-1 rounded-full">
             Tattva Entity
           </span>
           <span className="text-stone-400 capitalize">{tattva.category}</span>

@@ -255,6 +255,8 @@ export default function StudyClient({
   const defaultLanguage = 'en'
 
   const [scholarSelection, setScholarSelection] = useState<string[]>([])
+  // Commentaries are OFF by default (owner, 13 Dec 2026). The reader turns them on.
+  const [commentaryOn, setCommentaryOn] = useState(false)
   const [languageSelection, setLanguageSelection] = useState<string>('en')
   const [activeAdhyaya, setActiveAdhyaya] = useState<number>(currentAdhyaya || 1)
   const [bookmarks, setBookmarks] = useState<string[]>([])
@@ -347,24 +349,21 @@ export default function StudyClient({
   }, [chapter])
 
   useEffect(() => {
-    const savedScholars = localStorage.getItem('vishwa_scholar_pref')
     const savedLanguage = localStorage.getItem('vishwa_language_pref')
-
-    // Lean template: start with no commentaries selected (empty array)
-    if (savedScholars && savedScholars !== 'none') {
-      try {
-        const parsed = JSON.parse(savedScholars)
-        if (Array.isArray(parsed)) {
-          setScholarSelection(parsed.slice(0, 2)) // Limit to 2
-        } else {
-          setScholarSelection([])
-        }
-      } catch {
-        setScholarSelection([])
-      }
-    } else {
-      setScholarSelection([])
+    const realScholars = availableScholars.filter(s => s !== 'none')
+    let on = false
+    let saved: string[] = []
+    try {
+      on = localStorage.getItem('vishwa_commentary_on') === '1'
+      const raw = localStorage.getItem('vishwa_scholar_pref')
+      const parsed = raw ? JSON.parse(raw) : null
+      if (Array.isArray(parsed)) saved = parsed.filter((a: unknown) => typeof a === 'string' && realScholars.includes(a as string))
+    } catch {
+      // private mode or bad JSON: fall back to the defaults below
     }
+    setCommentaryOn(on)
+    // Several scholars can be shown together; with none saved, all of them are selected when commentaries are on.
+    setScholarSelection(saved.length > 0 ? saved : realScholars)
 
     if (savedLanguage && availableLanguages.includes(savedLanguage)) {
       setLanguageSelection(savedLanguage)
@@ -375,28 +374,23 @@ export default function StudyClient({
 
   const _updateScholar = (s: string[]) => {
     setScholarSelection(s)
-    localStorage.setItem('vishwa_scholar_pref', JSON.stringify(s))
+    try { localStorage.setItem('vishwa_scholar_pref', JSON.stringify(s)) } catch { /* ignore */ }
   }
 
+  // Chips: any number of scholars, each on or off.
   const _toggleScholar = (author: string) => {
-    let newSelection = [...scholarSelection].filter(s => s !== 'none')
-    if (newSelection.includes(author)) {
-      newSelection = newSelection.filter(a => a !== author)
-    } else {
-      // Max 2 authors (irrespective of language)
-      if (newSelection.length < 2) {
-        newSelection.push(author)
-      } else {
-        // Replace oldest valid selection
-        newSelection = [newSelection[1], author]
-      }
-    }
-    // Final check for 'none' fallback
-    if (newSelection.length === 0) newSelection = ['none']
-
-    setScholarSelection(newSelection)
-    localStorage.setItem('vishwa_scholar_pref', JSON.stringify(newSelection))
+    const next = scholarSelection.includes(author)
+      ? scholarSelection.filter(a => a !== author)
+      : [...scholarSelection, author]
+    _updateScholar(next)
     trackScholarSelection(textSlug, chapter, author)
+  }
+
+  const toggleCommentaryOn = () => {
+    const next = !commentaryOn
+    setCommentaryOn(next)
+    try { localStorage.setItem('vishwa_commentary_on', next ? '1' : '0') } catch { /* ignore */ }
+    if (next && scholarSelection.length === 0) _updateScholar(availableScholars.filter(s => s !== 'none'))
   }
 
   const updateLanguage = (lang: string) => {
@@ -468,10 +462,7 @@ export default function StudyClient({
            if (layer.type !== 'commentary') return false
            if (!layer.author) return false
            if (languageSelection !== 'all' && layer.lang && layer.lang !== languageSelection) return false
-           if (scholarSelection.length > 0) {
-             return scholarSelection.includes(normalizeScholarKey(layer.author as string))
-           }
-           return true
+           return commentaryOn && scholarSelection.includes(normalizeScholarKey(layer.author as string))
          }) || []
 
          // Score by overlap with meaning to avoid random misaligned entries
@@ -484,15 +475,8 @@ export default function StudyClient({
          })
          .sort((a: unknown, b: unknown) => (((b as Record<string, unknown>)._relevanceScore as number) || 0) - (((a as Record<string, unknown>)._relevanceScore as number) || 0))
 
-         let commentaries = scoredCommentaries
-
-         // If user-selected scholars exist, limit to top 2 among them
-         if (scholarSelection.length > 0) {
-           commentaries = scoredCommentaries.slice(0, 2)
-         } else {
-           // No selection means fallback to top 2 in any language/author
-           commentaries = scoredCommentaries.slice(0, 2)
-         }
+         // AI context: at most two commentaries, from the scholars the reader chose.
+         const commentaries = scoredCommentaries.slice(0, 2)
 
 
          const contextTexts = [meaning, ...commentaries.map((c: unknown) => (c as Record<string, unknown>).content)].filter((t: unknown) => t)
@@ -577,7 +561,7 @@ export default function StudyClient({
             <div className="flex items-center gap-2 lg:w-1/3">
               <Link
                 href="/"
-                className="hidden lg:flex text-[10px] font-bold uppercase tracking-[0.3em] text-orange-500 hover:text-orange-600 transition-colors items-center gap-1 whitespace-nowrap mr-4"
+                className="hidden lg:flex text-[10px] font-bold uppercase tracking-[0.3em] text-orange-700 hover:text-orange-600 transition-colors items-center gap-1 whitespace-nowrap mr-4"
               >
                 &larr; Library
               </Link>
@@ -644,18 +628,19 @@ export default function StudyClient({
             <div className="flex items-center gap-2 flex-shrink-0 bg-stone-50 dark:bg-stone-800/50 p-1 rounded-xl border border-stone-200 dark:border-stone-700">
               
               <button
-                onClick={() => setScholarSelection(scholarSelection.length > 0 ? [] : [availableScholars.filter(s => s !== 'none')[0] || 'none'])}
+                onClick={toggleCommentaryOn}
+                aria-pressed={commentaryOn}
                 className={`px-3 py-1.5 rounded-lg text-[11px] font-bold uppercase tracking-wide flex items-center gap-2 transition-all ${
-                  scholarSelection.length > 0 
+                  commentaryOn 
                   ? 'bg-orange-600 text-white shadow-sm' 
                   : 'bg-white dark:bg-stone-800 text-stone-500 hover:text-stone-700 dark:hover:text-stone-300'
                 }`}
               >
-                <div className={`w-1.5 h-1.5 rounded-full ${scholarSelection.length > 0 ? 'bg-white' : 'bg-stone-400'}`} />
+                <div className={`w-1.5 h-1.5 rounded-full ${commentaryOn ? 'bg-white' : 'bg-stone-400'}`} />
                 Commentary
               </button>
 
-              {scholarSelection.length > 0 && (
+              {commentaryOn && (
                 <>
                   <div className="w-px h-4 bg-stone-300 dark:bg-stone-600 mx-1" />
                   
@@ -667,7 +652,7 @@ export default function StudyClient({
                         onClick={() => updateLanguage(lang)}
                         className={`px-2 py-1 rounded-md text-[10px] font-black uppercase tracking-tight transition-all ${
                           languageSelection === lang
-                            ? 'bg-white dark:bg-stone-700 text-orange-600 dark:text-orange-400 shadow-sm'
+                            ? 'bg-white dark:bg-stone-700 text-orange-700 dark:text-orange-400 shadow-sm'
                             : 'text-stone-400 dark:text-stone-500 hover:text-stone-600 dark:hover:text-stone-300'
                         }`}
                       >
@@ -679,22 +664,27 @@ export default function StudyClient({
                   <div className="w-px h-4 bg-stone-300 dark:bg-stone-600 mx-1" />
 
                   {/* Scholar Selector */}
-                                    <div className="flex gap-2 items-center" role="group" aria-label="Scholar Selection">
-                    <select
-                      value={scholarSelection[0] || 'none'}
-                      onChange={(e) => _updateScholar(e.target.value === "none" ? [] : [e.target.value])}
-                      className="bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 text-stone-600 dark:text-stone-300 rounded-lg px-2 py-1 text-xs outline-none focus:border-orange-400"
-                    >
-                      <option value="none">Select Commentary</option>
-                      {availableScholars.filter(s => s !== 'none').map(author => {
-                        const meta = getScholarMeta(author)
-                        return (
-                          <option key={author} value={author}>
-                            {meta.label}
-                          </option>
-                        )
-                      })}
-                    </select>
+                                    <div className="flex gap-1.5 items-center flex-wrap" role="group" aria-label="Commentary scholars">
+                    {availableScholars.filter(s => s !== 'none').map(author => {
+                      const meta = getScholarMeta(author)
+                      const on = scholarSelection.includes(author)
+                      return (
+                        <button
+                          key={author}
+                          type="button"
+                          aria-pressed={on}
+                          title={meta.name}
+                          onClick={() => _toggleScholar(author)}
+                          className={`px-2.5 py-1 rounded-full text-[10px] font-bold tracking-wide border transition-all ${
+                            on
+                              ? 'bg-orange-600 text-white border-orange-600'
+                              : 'bg-white dark:bg-stone-800 text-stone-500 border-stone-200 dark:border-stone-700 hover:border-orange-400'
+                          }`}
+                        >
+                          {meta.label}
+                        </button>
+                      )
+                    })}
                   </div>
                 </>
               )}
@@ -719,7 +709,7 @@ export default function StudyClient({
               {bookmarks.length > 0 && (
                 <button
                   onClick={jumpToFirstBookmark}
-                  title={`Jump to first bookmark (${bookmarks.length})`}
+                  title={`Jump to first saved verse (${bookmarks.length} saved on this device)`}
                   className="p-1.5 rounded-lg border border-stone-200 dark:border-stone-700 hover:border-orange-400 hover:text-orange-600 dark:hover:border-orange-500 transition-all bg-white dark:bg-stone-800 text-stone-500 dark:text-stone-400 relative"
                 >
                   <svg className="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24">
@@ -791,7 +781,7 @@ export default function StudyClient({
           <VedicTimeline slug={textSlug} />
 
           {/* Single relevance warning banner — shown once if any commentary has low alignment */}
-          {scholarSelection.length > 0 && (() => {
+          {commentaryOn && (() => {
             const hasLowRelevance = verses.some((verse: unknown) => {
               const v = verse as Record<string, unknown>
               const layers = (v.layers as unknown[]) || []
@@ -831,9 +821,9 @@ export default function StudyClient({
                 if (!layer.lang) return false
                 if (layer.lang !== languageSelection) return false
               }
-              // UI-PROV-01: every sourced layer is shown, whatever the scholar filter says
-              if (layer.source) return true
-              if (scholarSelection.length === 0) return false // Lean template: hide unsourced commentaries if none selected
+              // Off by default (owner, 13 Dec 2026): nothing shows until the reader turns commentaries on.
+              // Sourced layers follow the same scholar choice as every other layer.
+              if (!commentaryOn) return false
               return scholarSelection.includes(normalizeScholarKey(layer.author as string))
             }) || []
 
@@ -859,7 +849,7 @@ export default function StudyClient({
                 }
                 return ((bl._relevanceScore as number) || 0) - ((al._relevanceScore as number) || 0)
               })
-              .slice(0, languageSelection === 'all' ? 6 : 2)
+              .slice(0, 12) // every selected scholar, up to a sane limit
 
             const synth = synthesisMap[v.id as string]
             const verseNum = Number(v.verse ?? (v.id as string).split('_')[2] ?? 0)
@@ -905,10 +895,10 @@ export default function StudyClient({
                     </button>
                     <button
                       onClick={() => toggleBookmark(v.id as string)}
-                      title={bookmarks.includes(v.id as string) ? 'Remove bookmark' : 'Add bookmark'}
+                      title={bookmarks.includes(v.id as string) ? 'Remove from saved verses (saved on this device only)' : 'Save this verse (saved on this device only)'}
                       className={`text-lg transition-colors ${
                         bookmarks.includes(v.id as string)
-                          ? 'text-orange-500 hover:text-orange-600'
+                          ? 'text-orange-700 hover:text-orange-600'
                           : 'text-stone-300 hover:text-orange-400'
                       }`}
                     >
@@ -950,7 +940,7 @@ export default function StudyClient({
                       <ShlokaMask text={String(v.original)} className="sm:w-full scale-[1.08] transform origin-center transition-transform drop-shadow-sm" />
                     </div>
                     {v.transliteration ? (
-                      <p className="mt-8 text-stone-600/90 dark:text-stone-300/90 font-serif italic text-[16px] sm:text-[20px] leading-[2] max-w-2xl mx-auto break-words tracking-wider text-pretty">
+                      <p lang="sa-Latn" className="mt-8 text-stone-600/90 dark:text-stone-300/90 font-serif italic text-[16px] sm:text-[20px] leading-[2] max-w-2xl mx-auto break-words tracking-wider text-pretty">
                         {String(v.transliteration)}
                       </p>
                     ) : null}
@@ -1018,13 +1008,14 @@ export default function StudyClient({
                       <VerseBaseTranslation
                         baseTranslation={regionalText}
                         cleanText={cleanText}
+                        lang={languageSelection === 'sa' ? 'sa' : languageSelection}
                       />
                     </div>
                   );
                 })()}
 
                 {/* Commentary */}
-                <VerseCommentarySection
+                {commentaryOn && <VerseCommentarySection
                   commentaries={commentaries}
                   languageSelection={languageSelection}
                   scholarSelection={scholarSelection}
@@ -1034,11 +1025,11 @@ export default function StudyClient({
                   cleanText={cleanText}
                   verseId={v.id as string}
                   hasAnyCommentary={layers.some((l: unknown) => (l as Record<string, unknown>).type === 'commentary' && !!(l as Record<string, unknown>).author)}
-                />
+                />}
 
                 {/* 💎 Universal Vedic Knowledge Graph (ADR-008) Empirical Science Callout */}
                 {verseKnowledgeTokens.length > 0 && (
-                  <div className="mx-4 sm:mx-6 my-4 p-4 sm:p-5 rounded-2xl bg-gradient-to-br from-sky-50/90 via-indigo-50/40 to-amber-50/60 dark:from-sky-950/30 dark:via-indigo-950/20 dark:to-stone-900/40 border border-sky-200 dark:border-sky-800/60 shadow-sm space-y-3">
+                  <div className="mx-4 sm:mx-6 my-4 p-4 sm:p-5 rounded-2xl border border-sky-200 dark:border-sky-800/60 shadow-sm space-y-3 bg-sky-50/90">
                     <div className="flex items-center justify-between">
                       <div className="flex items-center gap-2">
                         <span className="text-base">💎</span>
@@ -1076,12 +1067,15 @@ export default function StudyClient({
                   </div>
                 )}
 
-                {/* AI Synthesis result */}
+                {/* AI Synthesis result (AI-001: always labelled as AI and may be wrong) */}
                 {synth && ((synth as Record<string, unknown>)?.text || (synth as Record<string, unknown>)?.loading) ? (
+                  <div className="m-6 mt-0">
+                  <p className="mb-2 text-[10px] font-black uppercase tracking-widest text-stone-500 dark:text-stone-400">AI summary, may be wrong</p>
                   <VedicManuscriptCard
                     content={(synth as Record<string, unknown>).loading ? 'Synthesising wisdom...' : String((synth as Record<string, unknown>).text)}
-                    className="m-6 mt-0"
+                    className="m-0"
                   />
+                  </div>
                 ) : null}
 
                 {drawerOpenForVerse === v.id && (
@@ -1110,7 +1104,7 @@ export default function StudyClient({
 
             {/* ⚡ 1-Hour Speed Reader (Tattva Samgraha) banner */}
             {hasEssence && (
-            <div className="p-6 sm:p-7 rounded-3xl bg-gradient-to-r from-orange-500/10 via-amber-500/10 to-orange-500/10 border border-orange-200/80 dark:border-orange-800/60 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div className="p-6 sm:p-7 rounded-3xl border border-orange-200/80 dark:border-orange-800/60 flex flex-col sm:flex-row items-center justify-between gap-4 bg-orange-500/10">
               <div className="space-y-1 text-center sm:text-left">
                 <div className="flex items-center justify-center sm:justify-start gap-2">
                   <span className="text-base">⚡</span>
@@ -1157,7 +1151,7 @@ export default function StudyClient({
                   </div>
                 </div>
                 <div className="mt-5 pt-4 border-t border-stone-100 dark:border-stone-800 text-center">
-                  <Link href="/lab" className="text-xs font-bold text-orange-600 hover:text-orange-700 transition-colors">
+                  <Link href="/lab" className="text-xs font-bold text-orange-700 hover:text-orange-700 transition-colors">
                     Explore all Vedic Studio labs &rarr;
                   </Link>
                 </div>

@@ -1,0 +1,33 @@
+name: Live check (OPS-002)
+
+# Runs the HTTP gate against the live site every day and on demand. The job fails when a page
+# breaks a rule (sitemap host, status, nav links, titles, empty pages), so a broken deploy is seen.
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  gate:
+    name: Gate the live site
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run the live gate
+        run: python3 -I scripts/qa/live_audit.py --base https://www.vishwa-vani.co.uk --out live-audit.json
+      - name: Keep the report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: live-audit
+          path: live-audit.json
+          retention-days: 30

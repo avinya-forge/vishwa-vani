@@ -16,6 +16,7 @@ Rules (each a finding when it fails):
   gold-zero        no "0 Gold Verses" text in server HTML
   placeholder      no visible template text (placeholder, TBD, Lorem ipsum)
   empty-body       a 200 page has at least MIN_TEXT_LEN characters of text
+  no-verses        a chapter page (not "Coming Soon") renders at least one verse block
   h1               exactly one <h1> on a 200 HTML page
 
 This is a gate for the HTTP layer only. Browser checks (layout, JS-only content,
@@ -50,6 +51,11 @@ KEY_ROUTES = [
     "/bhagavad-gita/18/78", "/bhagavad-gita/99", "/no-such-book",
     "/bhagavad-gita/1/9999", "/katha-upanishad/preface",
 ]
+# Pages whose text is rendered by the client. Tracked, not hidden: remove when fixed.
+KNOWN_THIN = {
+    "/lab": "UX-310: content is client-rendered; only the h1 is server-rendered",
+    "/search": "UX-310: results are client-rendered",
+}
 PLACEHOLDER = [
     r"\[PLACEHOLDER", r"TBD_CONTENT", r"TODO_LAYER", r"Lorem ipsum",
     r"Synthesis unavailable", r"Synthesis failed", r"\[object Object\]",
@@ -103,8 +109,10 @@ def audit(url: str, path: str, base: str) -> dict:
         f.append(f"h1: {row['h1']} found, expected 1")
     text = visible_text(body)
     row["text_len"] = len(text)
-    if len(text) < MIN_TEXT_LEN and path not in ("/api/health",):
+    if len(text) < MIN_TEXT_LEN and path not in ("/api/health",) and path not in KNOWN_THIN:
         f.append(f"empty-body: {len(text)} characters of text")
+    if re.fullmatch(r"/[a-z0-9-]+/\d+", path) and "Coming Soon" not in body and 'id="verse-' not in body:
+        f.append("no-verses: chapter page has no verse blocks (BUG-090 class)")
     if "0 Gold Verses" in body:
         f.append("gold-zero: '0 Gold Verses' in server HTML")
     for p in PLACEHOLDER:
@@ -136,9 +144,10 @@ def main() -> int:
     ap.add_argument("--base", default="https://www.vishwa-vani.co.uk")
     ap.add_argument("--out", required=True)
     ap.add_argument("--workers", type=int, default=8)
+    ap.add_argument("--expect-host", default="", help="host every sitemap <loc> must use (default: the --base host)")
     args = ap.parse_args()
     base = args.base.rstrip("/")
-    host = re.sub(r"^https?://", "", base)
+    host = args.expect_host or re.sub(r"^https?://", "", base)
     locs = sitemap_urls(base)
     nav = nav_links(base)
     findings_host = [u for u in locs if re.sub(r"^https?://", "", u).split("/")[0] != host]

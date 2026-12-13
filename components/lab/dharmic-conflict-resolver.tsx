@@ -167,7 +167,7 @@ export default function DharmicConflictResolver() {
           )}
 
           <div className="rounded-xl border-2 border-orange-200 dark:border-orange-800 bg-orange-50 dark:bg-orange-950/20 p-4">
-            <p className="text-[10px] font-black uppercase tracking-widest text-orange-500 mb-2">Gita Resolution</p>
+            <p className="text-[10px] font-black uppercase tracking-widest text-orange-700 mb-2">Gita Resolution</p>
             <p className="text-sm text-stone-800 dark:text-stone-200 leading-relaxed">{conflict.resolution}</p>
           </div>
         </div>

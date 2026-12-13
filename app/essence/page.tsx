@@ -32,8 +32,6 @@ export default function EssenceHubPage() {
   return (
     <main className="min-h-screen bg-[#FDFBF7] text-stone-900 selection:bg-orange-500/30 pb-32 pt-20 relative overflow-hidden">
       {/* Ambient spiritual glow */}
-      <div className="absolute top-[-10%] left-[-10%] w-[50vw] h-[50vw] bg-amber-200/20 rounded-full blur-[100px] pointer-events-none mix-blend-multiply" />
-      <div className="absolute bottom-[-10%] right-[-10%] w-[40vw] h-[40vw] bg-orange-200/20 rounded-full blur-[120px] pointer-events-none mix-blend-multiply" />
 
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         {/* Hero Section */}
@@ -58,7 +56,7 @@ export default function EssenceHubPage() {
               <span>⚡</span> <span>Adaptive 4-Tier Granularity</span>
             </div>
             <div className="px-3.5 py-1.5 rounded-full bg-amber-50 border border-amber-200 text-amber-900 flex items-center gap-2">
-              <span>📜</span> <span>100% Authentic Sanskrit Shlokas</span>
+              <span>📜</span> <span>Sanskrit shlokas, with sources</span>
             </div>
             <div className="px-3.5 py-1.5 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-900 flex items-center gap-2">
               <span>🔬</span> <span>Diamond Tier Empirical Science</span>

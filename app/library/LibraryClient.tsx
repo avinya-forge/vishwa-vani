@@ -1,5 +1,6 @@
 'use client'
 
+import { hasWrittenPreface } from '@/lib/preface'
 import React, { useState, useEffect, useMemo } from 'react'
 import Link from 'next/link'
 import { 
@@ -17,6 +18,7 @@ import {
   ScrollText
 } from 'lucide-react'
 import { VEDIC_LIBRARY, isTextCompleted, BOOK_EFFORT_ESTIMATES, PIPELINE_BOOK_STATS } from '@/lib/texts'
+import { tierLabel } from '@/lib/book-tiers'
 import type { getVedicHierarchy } from '@/lib/texts'
 import { AnimatedStat } from '@/components/ui/animated-stat'
 
@@ -110,8 +112,6 @@ export default function LibraryClient({ stats, hierarchy: _hierarchy }: LibraryC
   return (
     <div className="min-h-screen bg-[#FDFBF7] selection:bg-orange-500/20 text-stone-900 pb-28">
       {/* 🌌 AMBIENT GLOWS & SACRED SANSKRIT WATERMARK */}
-      <div className="absolute top-0 right-0 w-[500px] h-[500px] sm:w-[800px] sm:h-[800px] bg-gradient-to-bl from-amber-200/40 via-orange-100/30 to-transparent rounded-full blur-[140px] -mr-48 -mt-48 pointer-events-none" />
-      <div className="absolute top-[35%] left-0 w-[450px] h-[450px] sm:w-[650px] sm:h-[650px] bg-gradient-to-tr from-orange-200/25 via-amber-100/20 to-transparent rounded-full blur-[120px] -ml-48 pointer-events-none" />
 
       {/* Floating Sacred Devanagari Background Mantra Watermark */}
       <div className="absolute top-16 inset-x-0 flex justify-center pointer-events-none opacity-[0.03] select-none overflow-hidden -z-0">
@@ -131,7 +131,7 @@ export default function LibraryClient({ stats, hierarchy: _hierarchy }: LibraryC
 
           <h1 className="text-3xl sm:text-5xl md:text-6xl font-serif font-black text-stone-900 tracking-tight leading-[1.12] mb-4">
             The Living Library of{' '}
-            <span className="bg-gradient-to-r from-orange-600 via-amber-600 to-yellow-600 bg-clip-text text-transparent">
+            <span className="text-orange-700">
               Vedic Scriptures
             </span>
           </h1>
@@ -145,7 +145,7 @@ export default function LibraryClient({ stats, hierarchy: _hierarchy }: LibraryC
         {/* ━━━━━ CONTINUE READING BANNER (IF ACTIVE) ━━━━━ */}
         {continueReading && (
           <div className="max-w-4xl mx-auto mb-10">
-            <div className="bg-gradient-to-r from-amber-500/10 via-orange-500/10 to-yellow-500/10 border border-orange-200/80 rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row items-center justify-between gap-4 backdrop-blur-sm shadow-sm">
+            <div className="border border-orange-200/80 rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row items-center justify-between gap-4 backdrop-blur-sm shadow-sm bg-amber-500/10">
               <div className="flex items-center gap-3.5">
                 <div className="w-11 h-11 rounded-xl bg-orange-600 text-white flex items-center justify-center text-xl shadow-md">
                   📖
@@ -186,7 +186,7 @@ export default function LibraryClient({ stats, hierarchy: _hierarchy }: LibraryC
 
           <div className="bg-white/80 backdrop-blur-md border border-amber-200/60 rounded-2xl p-4 text-center shadow-sm">
             <div className="text-xl mb-1">✨</div>
-            <div className="text-2xl font-serif font-black text-orange-600">
+            <div className="text-2xl font-serif font-black text-orange-700">
               <AnimatedStat targetCount={stats.completedVerses} />
             </div>
             <div className="text-[10px] font-bold text-stone-400 uppercase tracking-widest">
@@ -260,7 +260,7 @@ export default function LibraryClient({ stats, hierarchy: _hierarchy }: LibraryC
                 }`}
               >
                 <Sparkles className="w-3 h-3" />
-                <span>100% Gold Editions ({goldCount})</span>
+                <span>GOLD editions ({goldCount})</span>
               </button>
               <button
                 onClick={() => setTierFilter('pipeline')}
@@ -311,7 +311,7 @@ export default function LibraryClient({ stats, hierarchy: _hierarchy }: LibraryC
           <p className="text-xs font-serif text-stone-500">
             Showing <strong className="text-stone-900">{filteredBooks.length}</strong> of {totalCatalogCount} sacred scriptures
             {selectedCategory !== 'all' ? ` in ${CATEGORY_MAP[selectedCategory]?.label}` : ''}
-            {tierFilter !== 'all' ? ` (${tierFilter === 'gold' ? '100% Gold Editions' : 'In Ingestion Pipeline'})` : ''}
+            {tierFilter !== 'all' ? ` (${tierFilter === 'gold' ? 'GOLD editions' : 'In Ingestion Pipeline'})` : ''}
           </p>
 
           <Link
@@ -360,10 +360,10 @@ export default function LibraryClient({ stats, hierarchy: _hierarchy }: LibraryC
                   }`}
                 >
                   {/* Top Header Accent */}
-                  <div className={`h-1.5 w-full bg-gradient-to-r ${
+                  <div className={`h-1.5 w-full ${
                     isCompleted 
-                      ? 'from-amber-500 via-orange-500 to-yellow-500' 
-                      : 'from-stone-300 via-stone-400 to-stone-300'
+                      ? 'bg-amber-500' 
+                      : 'bg-stone-300'
                   }`} />
 
                   <div className="p-6 flex flex-col flex-1">
@@ -376,12 +376,12 @@ export default function LibraryClient({ stats, hierarchy: _hierarchy }: LibraryC
                       {isCompleted ? (
                         <span className="text-[9px] font-black text-amber-800 bg-amber-50 border border-amber-200 px-2.5 py-1 rounded-md flex items-center gap-1">
                           <CheckCircle2 className="w-3 h-3 text-emerald-600" />
-                          <span>100% GOLD EDITION</span>
+                          <span>GOLD · complete and sourced</span>
                         </span>
                       ) : (
-                        <span className="text-[9px] font-bold text-stone-500 bg-stone-100 px-2.5 py-1 rounded-md flex items-center gap-1">
+                        <span className="text-[9px] font-bold text-stone-500 bg-stone-100 px-2.5 py-1 rounded-md flex items-center gap-1" title="Tier from data/manifest.json">
                           <Clock className="w-3 h-3 text-stone-400" />
-                          <span>{effort?.size || 'M'} · {effort?.storyPoints || 20} PTS</span>
+                          <span>{tierLabel(book.slug)}{!pStats && effort ? ` · ${effort.size}` : ''}</span>
                         </span>
                       )}
                     </div>
@@ -435,7 +435,7 @@ export default function LibraryClient({ stats, hierarchy: _hierarchy }: LibraryC
                     {/* Primary Actions */}
                     <div className="pt-4 border-t border-stone-100 flex items-center gap-2">
                       <Link
-                        href={`/${book.slug}/${book.hasPreface ? 'preface' : '1'}`}
+                        href={`/${book.slug}/${hasWrittenPreface(book.slug) ? 'preface' : '1'}`}
                         className={`flex-1 flex items-center justify-center gap-1.5 py-2.5 px-4 rounded-xl text-xs font-bold uppercase tracking-wider transition-all shadow-sm ${
                           isCompleted
                             ? 'bg-stone-900 hover:bg-orange-600 text-white'

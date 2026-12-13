@@ -26,8 +26,6 @@ export default function DeveloperPage() {
   return (
     <div className="min-h-screen bg-[#FDFBF7] dark:bg-[#1C1917] py-16 selection:bg-orange-500/20">
       {/* Ambient background glows */}
-      <div className="absolute top-0 left-0 w-[600px] h-[600px] bg-orange-100/30 dark:bg-orange-950/5 rounded-full blur-[100px] pointer-events-none" />
-      <div className="absolute top-[40%] right-0 w-[500px] h-[500px] bg-emerald-100/20 dark:bg-emerald-900/10 rounded-full blur-[120px] pointer-events-none" />
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 relative z-10">
         
@@ -37,7 +35,7 @@ export default function DeveloperPage() {
             <Terminal className="w-8 h-8 text-stone-700 dark:text-stone-300" />
           </div>
           <h1 className="text-4xl sm:text-5xl font-serif font-black text-stone-900 dark:text-stone-100 mb-6 tracking-tight">
-            Developer <span className="text-orange-600 dark:text-orange-500">Info</span> & Feedback
+            Developer <span className="text-orange-700 dark:text-orange-500">Info</span> & Feedback
           </h1>
           <p className="text-lg text-stone-600 dark:text-stone-400 font-serif max-w-2xl mx-auto leading-relaxed">
             Vishwa-Vani is an open-source initiative powered by advanced AI architecture and built to digitize and preserve ancient Vedic knowledge for the modern world.
@@ -69,7 +67,7 @@ export default function DeveloperPage() {
           {/* Mission Card */}
           <div className="bg-white dark:bg-stone-900 border border-stone-200/60 dark:border-stone-800 rounded-3xl p-8 shadow-sm">
             <h2 className="flex items-center gap-3 text-xl font-black text-stone-900 dark:text-stone-100 mb-4">
-              <Cpu className="w-5 h-5 text-orange-500" />
+              <Cpu className="w-5 h-5 text-orange-700" />
               The Architecture
             </h2>
             <p className="text-stone-600 dark:text-stone-400 text-sm leading-relaxed mb-4 font-serif">
@@ -109,7 +107,7 @@ export default function DeveloperPage() {
         <div className="bg-white dark:bg-stone-900 border border-stone-200/60 dark:border-stone-800 rounded-3xl p-8 sm:p-12 shadow-md">
           <div className="max-w-2xl mx-auto">
             <h2 className="text-2xl font-black text-stone-900 dark:text-stone-100 mb-2 flex items-center justify-center gap-3">
-              <HeartHandshake className="w-6 h-6 text-orange-500" />
+              <HeartHandshake className="w-6 h-6 text-orange-700" />
               Leave Your Feedback
             </h2>
             <p className="text-center text-stone-500 dark:text-stone-400 text-sm font-serif mb-8">
@@ -133,7 +131,7 @@ export default function DeveloperPage() {
               
               <div>
                 <label htmlFor="feedback" className="block text-xs font-black uppercase tracking-widest text-stone-500 dark:text-stone-400 mb-2">
-                  Your Message <span className="text-orange-500">*</span>
+                  Your Message <span className="text-orange-700">*</span>
                 </label>
                 <textarea
                   id="feedback"

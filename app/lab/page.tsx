@@ -468,8 +468,6 @@ function VedicLabContent() {
   return (
     <main className="min-h-screen bg-[#FDFBF7] text-stone-900 selection:bg-orange-500/30 pb-32 pt-20 relative overflow-hidden transition-colors duration-500">
       {/* Ambient spiritual glow */}
-      <div className="absolute top-[-10%] left-[-10%] w-[55vw] h-[55vw] bg-amber-200/20 rounded-full blur-[100px] pointer-events-none mix-blend-multiply" />
-      <div className="absolute bottom-[-15%] right-[-10%] w-[50vw] h-[50vw] bg-orange-200/20 rounded-full blur-[120px] pointer-events-none mix-blend-multiply" />
 
       <div className="max-w-7xl mx-auto px-5 sm:px-8 relative z-10">
 
@@ -656,8 +654,11 @@ function VedicLabContent() {
 
 export default function VedicLabPage() {
   return (
-    <Suspense fallback={<LabSkeleton />}>
-      <VedicLabContent />
-    </Suspense>
+    <>
+      <h1 className="sr-only">Vedic Labs: experimental tools for the scriptures</h1>
+      <Suspense fallback={<LabSkeleton />}>
+        <VedicLabContent />
+      </Suspense>
+    </>
   )
 }

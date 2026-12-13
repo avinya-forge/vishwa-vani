@@ -176,7 +176,7 @@ export default function CommentaryComparisonTool() {
 
           {axisMeta && (
             <div className="rounded-xl border-2 border-orange-200 dark:border-orange-800 bg-orange-50 dark:bg-orange-950/20 p-3">
-              <p className="text-[10px] font-black uppercase tracking-widest text-orange-500 mb-1">{axisMeta.label}</p>
+              <p className="text-[10px] font-black uppercase tracking-widest text-orange-700 mb-1">{axisMeta.label}</p>
               <div className="grid grid-cols-2 gap-2 text-[10px] text-stone-600 dark:text-stone-400 mb-2">
                 <div><span className="font-bold text-indigo-600 dark:text-indigo-400">ISKCON pole:</span> {axisMeta.iskconPole}</div>
                 <div><span className="font-bold text-amber-600 dark:text-amber-400">Dnyāneshwar pole:</span> {axisMeta.dnyaneshwarPole}</div>

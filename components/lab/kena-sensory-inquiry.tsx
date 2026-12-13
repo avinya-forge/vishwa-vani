@@ -125,7 +125,7 @@ export default function KenaSensoryInquiry() {
 
           <h3 className="text-3xl font-bold text-stone-900 dark:text-white">{sense.name}</h3>
 
-          <p className="text-xl font-medium text-orange-600 dark:text-orange-400">
+          <p className="text-xl font-medium text-orange-700 dark:text-orange-400">
             {sense.question}
           </p>
         </div>
@@ -162,7 +162,7 @@ export default function KenaSensoryInquiry() {
 
   const renderRevelation = () => (
     <div className="space-y-8 text-center animate-in fade-in zoom-in-95 duration-1000">
-      <div className="w-24 h-24 bg-gradient-to-br from-orange-400 to-amber-600 rounded-full flex items-center justify-center mx-auto shadow-lg shadow-orange-500/30 mb-6">
+      <div className="w-24 h-24 rounded-full flex items-center justify-center mx-auto shadow-lg shadow-orange-500/30 mb-6 bg-orange-400">
         <Sparkles size={40} className="text-white" />
       </div>
 

@@ -3,7 +3,8 @@
 import Link from 'next/link'
 import { useTranslations, useLocale } from 'next-intl'
 import { usePathname } from 'next/navigation'
-import { VEDIC_LIBRARY, isTextCompleted, COMPLETED_BOOK_STATS, COMPLETED_BOOKS_SLUGS, PIPELINE_BOOK_STATS } from '@/lib/texts'
+import { VEDIC_LIBRARY, isTextCompleted, isTextVerified, COMPLETED_BOOK_STATS, COMPLETED_BOOKS_SLUGS, PIPELINE_BOOK_STATS } from '@/lib/texts'
+import { BOOK_TIERS } from '@/lib/book-tiers'
 import { useState, useEffect, useRef } from 'react'
 import { createPortal } from 'react-dom'
 import { AnimatedStat } from '@/components/ui/animated-stat'
@@ -27,6 +28,9 @@ function useOnClickOutside(ref: React.RefObject<HTMLDivElement | null>, handler:
   }, [ref, handler])
 }
 
+// BUG-092: the admin console is not linked to visitors; set NEXT_PUBLIC_SHOW_ADMIN=1 to show it.
+const SHOW_ADMIN = process.env.NEXT_PUBLIC_SHOW_ADMIN === '1'
+
 export interface HeaderStatsProp {
   completedBooks?: number
   pipelineBooks?: number
@@ -36,6 +40,8 @@ export interface HeaderStatsProp {
 }
 
 export default function Header({ stats }: { stats?: HeaderStatsProp }) {
+  // Verified = verse text checked against a source (BRONZE or better). GOLD-only read as "0" (UX-307 follow-up).
+  const verifiedVerses = VEDIC_LIBRARY.filter(b => isTextVerified(b.slug)).reduce((acc, b) => acc + (BOOK_TIERS[b.slug]?.served ?? 0), 0)
   const defaultVerses = Object.values(COMPLETED_BOOK_STATS).reduce((acc, b) => acc + b.verses, 0)
   const defaultChapters = Object.values(COMPLETED_BOOK_STATS).reduce((acc, b) => acc + b.chapters, 0)
   const defaultBooks = COMPLETED_BOOKS_SLUGS.length
@@ -126,7 +132,7 @@ export default function Header({ stats }: { stats?: HeaderStatsProp }) {
             <span className="font-serif font-black text-base text-stone-900 dark:text-stone-100 group-hover:text-orange-600 transition-colors hidden sm:block">Vishwa-Vani</span>
             <div className="hidden md:flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-orange-100/50 dark:bg-orange-900/30 border border-orange-200 dark:border-orange-800 text-[10px] font-bold text-orange-700 dark:text-orange-400 uppercase tracking-wider ml-3">
               <span className="w-1.5 h-1.5 rounded-full bg-orange-500 animate-pulse" />
-              <span><AnimatedStat targetCount={safeStats.completedVerses} /> Gold Verses</span>
+              <span><AnimatedStat targetCount={verifiedVerses} /> Verified Verses</span>
             </div>
           </Link>
 
@@ -137,7 +143,7 @@ export default function Header({ stats }: { stats?: HeaderStatsProp }) {
             <div ref={dropdownRef} className="relative flex items-center">
               <Link
                 href="/library"
-                className={`flex items-center gap-1 pl-3 pr-1 py-1.5 rounded-l-md text-xs font-bold transition-all focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:outline-none ${pathname === '/library' || isOnTextPage ? 'text-orange-600 bg-orange-50 dark:bg-orange-950/40' : 'text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200 hover:bg-stone-50 dark:hover:bg-stone-800'}`}
+                className={`flex items-center gap-1 pl-3 pr-1 py-1.5 rounded-l-md text-xs font-bold transition-all focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:outline-none ${pathname === '/library' || isOnTextPage ? 'text-orange-700 bg-orange-50 dark:bg-orange-950/40' : 'text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200 hover:bg-stone-50 dark:hover:bg-stone-800'}`}
               >
                 Library
               </Link>
@@ -145,7 +151,7 @@ export default function Header({ stats }: { stats?: HeaderStatsProp }) {
                 onClick={() => setShowLibrary(v => !v)}
                 aria-expanded={showLibrary}
                 aria-label="Toggle Quick Library Menu"
-                className={`pr-2 pl-1 py-1.5 rounded-r-md text-xs font-bold transition-all focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:outline-none ${showLibrary ? 'text-orange-600 bg-orange-50 dark:bg-orange-950/40' : 'text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200 hover:bg-stone-50 dark:hover:bg-stone-800'}`}
+                className={`pr-2 pl-1 py-1.5 rounded-r-md text-xs font-bold transition-all focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:outline-none ${showLibrary ? 'text-orange-700 bg-orange-50 dark:bg-orange-950/40' : 'text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200 hover:bg-stone-50 dark:hover:bg-stone-800'}`}
               >
                 <svg className={`w-3 h-3 transition-transform duration-200 ${showLibrary ? 'rotate-180' : ''}`} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}><path d="M19 9l-7 7-7-7" /></svg>
               </button>
@@ -155,7 +161,7 @@ export default function Header({ stats }: { stats?: HeaderStatsProp }) {
                   {/* Continue Reading */}
                   {continueReading && (
                     <div className="px-4 py-3 border-b border-stone-50 dark:border-stone-800 bg-orange-50/30 dark:bg-orange-950/20">
-                      <p className="text-[9px] font-black uppercase tracking-widest text-orange-600 dark:text-orange-500 mb-2.5">Continue Reading</p>
+                      <p className="text-[9px] font-black uppercase tracking-widest text-orange-700 dark:text-orange-500 mb-2.5">Continue Reading</p>
                       <Link
                         href={`/${continueReading.text}/${continueReading.chapter}/${continueReading.verse}`}
                         onClick={() => setShowLibrary(false)}
@@ -166,7 +172,7 @@ export default function Header({ stats }: { stats?: HeaderStatsProp }) {
                           <div className="text-xs font-bold leading-tight">
                             {VEDIC_LIBRARY.find(b => b.slug === continueReading.text)?.name || continueReading.text}
                           </div>
-                          <div className="text-[9px] text-orange-600/70 font-medium">Chapter {continueReading.chapter}, Verse {continueReading.verse}</div>
+                          <div className="text-[9px] text-orange-700/70 font-medium">Chapter {continueReading.chapter}, Verse {continueReading.verse}</div>
                         </div>
                       </Link>
                     </div>
@@ -199,7 +205,7 @@ export default function Header({ stats }: { stats?: HeaderStatsProp }) {
                   {/* Browse all */}
                   <div className="px-4 py-2.5 flex items-center justify-between">
                     <span className="text-[10px] text-stone-400 dark:text-stone-500 font-medium">{safeStats.totalBooks} Canonical Scriptures</span>
-                    <Link href="/library" onClick={() => setShowLibrary(false)} className="text-[11px] font-bold text-orange-600 hover:text-orange-700 transition-colors inline-flex items-center gap-1">
+                    <Link href="/library" onClick={() => setShowLibrary(false)} className="text-[11px] font-bold text-orange-700 hover:text-orange-700 transition-colors inline-flex items-center gap-1">
                       Full Library <span aria-hidden="true">&rarr;</span>
                     </Link>
                   </div>
@@ -207,35 +213,35 @@ export default function Header({ stats }: { stats?: HeaderStatsProp }) {
               )}
             </div>
 
-            <Link href="/essence" className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-bold transition-all focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:outline-none ${pathname.startsWith('/essence') ? 'text-orange-600 bg-orange-50 dark:bg-orange-950/40' : 'text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200 hover:bg-stone-50 dark:hover:bg-stone-800'}`}>
+            <Link href="/essence" className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-bold transition-all focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:outline-none ${pathname.startsWith('/essence') ? 'text-orange-700 bg-orange-50 dark:bg-orange-950/40' : 'text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200 hover:bg-stone-50 dark:hover:bg-stone-800'}`}>
               <span>⚡</span>
               <span>Essence</span>
             </Link>
 
-            <Link href="/knowledge" className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-bold transition-all focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:outline-none ${pathname.startsWith('/knowledge') ? 'text-orange-600 bg-orange-50 dark:bg-orange-950/40' : 'text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200 hover:bg-stone-50 dark:hover:bg-stone-800'}`}>
+            <Link href="/knowledge" className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-bold transition-all focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:outline-none ${pathname.startsWith('/knowledge') ? 'text-orange-700 bg-orange-50 dark:bg-orange-950/40' : 'text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200 hover:bg-stone-50 dark:hover:bg-stone-800'}`}>
               <span>🔬</span>
               <span>Science</span>
             </Link>
 
-            <Link href="/search" className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-bold transition-all focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:outline-none ${pathname === '/search' ? 'text-orange-600 bg-orange-50 dark:bg-orange-950/40' : 'text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200 hover:bg-stone-50 dark:hover:bg-stone-800'}`}>
+            <Link href="/search" className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-bold transition-all focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:outline-none ${pathname === '/search' ? 'text-orange-700 bg-orange-50 dark:bg-orange-950/40' : 'text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200 hover:bg-stone-50 dark:hover:bg-stone-800'}`}>
               <span>🔍</span>
               <span>Search</span>
             </Link>
 
-            <Link href="/lab" className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-bold transition-all focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:outline-none ${pathname === '/lab' ? 'text-orange-600 bg-orange-50 dark:bg-orange-950/40' : 'text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200 hover:bg-stone-50 dark:hover:bg-stone-800'}`}>
+            <Link href="/lab" className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-bold transition-all focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:outline-none ${pathname === '/lab' ? 'text-orange-700 bg-orange-50 dark:bg-orange-950/40' : 'text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200 hover:bg-stone-50 dark:hover:bg-stone-800'}`}>
               <span>🧪</span>
               <span>Vedic Labs</span>
             </Link>
 
-            <Link href="/roadmap" className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-bold transition-all focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:outline-none ${pathname === '/roadmap' ? 'text-orange-600 bg-orange-50 dark:bg-orange-950/40' : 'text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200 hover:bg-stone-50 dark:hover:bg-stone-800'}`}>
+            <Link href="/roadmap" className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-bold transition-all focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:outline-none ${pathname === '/roadmap' ? 'text-orange-700 bg-orange-50 dark:bg-orange-950/40' : 'text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200 hover:bg-stone-50 dark:hover:bg-stone-800'}`}>
               <span>📊</span>
               <span>Roadmap</span>
             </Link>
 
-            <Link href="/admin" className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-bold transition-all focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:outline-none ${pathname === '/admin' ? 'text-orange-600 bg-orange-50 dark:bg-orange-950/40' : 'text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200 hover:bg-stone-50 dark:hover:bg-stone-800'}`}>
+            {SHOW_ADMIN && <Link href="/admin" className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-bold transition-all focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:outline-none ${pathname === '/admin' ? 'text-orange-700 bg-orange-50 dark:bg-orange-950/40' : 'text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200 hover:bg-stone-50 dark:hover:bg-stone-800'}`}>
               <span>⚡</span>
               <span>Admin</span>
-            </Link>
+            </Link>}
           </div>
         </div>
 
@@ -298,14 +304,14 @@ export default function Header({ stats }: { stats?: HeaderStatsProp }) {
               {/* Continue Reading Card if available */}
               {continueReading && (
                 <div className="p-3.5 rounded-xl bg-orange-50 dark:bg-orange-950/30 border border-orange-200 dark:border-orange-800/50">
-                  <p className="text-[10px] font-black uppercase tracking-wider text-orange-600 dark:text-orange-400 mb-1.5">Resume Reading</p>
+                  <p className="text-[10px] font-black uppercase tracking-wider text-orange-700 dark:text-orange-400 mb-1.5">Resume Reading</p>
                   <Link
                     href={`/${continueReading.text}/${continueReading.chapter}/${continueReading.verse}`}
                     onClick={() => setShowMobileMenu(false)}
                     className="flex items-center justify-between text-sm font-bold text-stone-800 dark:text-stone-200 hover:text-orange-600 transition-colors"
                   >
                     <span>{VEDIC_LIBRARY.find(b => b.slug === continueReading.text)?.name || continueReading.text}</span>
-                    <span className="text-xs text-orange-600 font-semibold">Ch {continueReading.chapter}, V {continueReading.verse} &rarr;</span>
+                    <span className="text-xs text-orange-700 font-semibold">Ch {continueReading.chapter}, V {continueReading.verse} &rarr;</span>
                   </Link>
                 </div>
               )}
@@ -317,7 +323,7 @@ export default function Header({ stats }: { stats?: HeaderStatsProp }) {
                   <Link
                     href="/library"
                     onClick={() => setShowMobileMenu(false)}
-                    className="text-[11px] font-bold text-orange-600 dark:text-orange-400 hover:underline"
+                    className="text-[11px] font-bold text-orange-700 dark:text-orange-400 hover:underline"
                   >
                     All {safeStats.completedBooks} Books &rarr;
                   </Link>
@@ -343,7 +349,7 @@ export default function Header({ stats }: { stats?: HeaderStatsProp }) {
                 <Link
                   href="/essence"
                   onClick={() => setShowMobileMenu(false)}
-                  className={`flex items-center gap-3 px-4 py-3 rounded-xl transition-all text-sm font-bold border ${pathname.startsWith('/essence') ? 'text-orange-600 bg-orange-50 dark:bg-orange-950/30 border-orange-200 dark:border-orange-900' : 'text-stone-700 dark:text-stone-300 bg-white dark:bg-stone-900 border-stone-200 dark:border-stone-800 hover:bg-stone-100 dark:hover:bg-stone-800'}`}
+                  className={`flex items-center gap-3 px-4 py-3 rounded-xl transition-all text-sm font-bold border ${pathname.startsWith('/essence') ? 'text-orange-700 bg-orange-50 dark:bg-orange-950/30 border-orange-200 dark:border-orange-900' : 'text-stone-700 dark:text-stone-300 bg-white dark:bg-stone-900 border-stone-200 dark:border-stone-800 hover:bg-stone-100 dark:hover:bg-stone-800'}`}
                 >
                   <span>⚡</span>
                   <span>Essence (Quick Wisdom)</span>
@@ -352,7 +358,7 @@ export default function Header({ stats }: { stats?: HeaderStatsProp }) {
                 <Link
                   href="/knowledge"
                   onClick={() => setShowMobileMenu(false)}
-                  className={`flex items-center gap-3 px-4 py-3 rounded-xl transition-all text-sm font-bold border ${pathname.startsWith('/knowledge') ? 'text-orange-600 bg-orange-50 dark:bg-orange-950/30 border-orange-200 dark:border-orange-900' : 'text-stone-700 dark:text-stone-300 bg-white dark:bg-stone-900 border-stone-200 dark:border-stone-800 hover:bg-stone-100 dark:hover:bg-stone-800'}`}
+                  className={`flex items-center gap-3 px-4 py-3 rounded-xl transition-all text-sm font-bold border ${pathname.startsWith('/knowledge') ? 'text-orange-700 bg-orange-50 dark:bg-orange-950/30 border-orange-200 dark:border-orange-900' : 'text-stone-700 dark:text-stone-300 bg-white dark:bg-stone-900 border-stone-200 dark:border-stone-800 hover:bg-stone-100 dark:hover:bg-stone-800'}`}
                 >
                   <span>🔬</span>
                   <span>Vedic Science &amp; Ontologies</span>
@@ -361,7 +367,7 @@ export default function Header({ stats }: { stats?: HeaderStatsProp }) {
                 <Link
                   href="/search"
                   onClick={() => setShowMobileMenu(false)}
-                  className={`flex items-center gap-3 px-4 py-3 rounded-xl transition-all text-sm font-bold border ${pathname === '/search' ? 'text-orange-600 bg-orange-50 dark:bg-orange-950/30 border-orange-200 dark:border-orange-900' : 'text-stone-700 dark:text-stone-300 bg-white dark:bg-stone-900 border-stone-200 dark:border-stone-800 hover:bg-stone-100 dark:hover:bg-stone-800'}`}
+                  className={`flex items-center gap-3 px-4 py-3 rounded-xl transition-all text-sm font-bold border ${pathname === '/search' ? 'text-orange-700 bg-orange-50 dark:bg-orange-950/30 border-orange-200 dark:border-orange-900' : 'text-stone-700 dark:text-stone-300 bg-white dark:bg-stone-900 border-stone-200 dark:border-stone-800 hover:bg-stone-100 dark:hover:bg-stone-800'}`}
                 >
                   <span>🔍</span>
                   <span>Deep Multi-Lingual Search</span>
@@ -370,7 +376,7 @@ export default function Header({ stats }: { stats?: HeaderStatsProp }) {
                 <Link
                   href="/lab"
                   onClick={() => setShowMobileMenu(false)}
-                  className={`flex items-center gap-3 px-4 py-3 rounded-xl transition-all text-sm font-bold border ${pathname === '/lab' ? 'text-orange-600 bg-orange-50 dark:bg-orange-950/30 border-orange-200 dark:border-orange-900' : 'text-stone-700 dark:text-stone-300 bg-white dark:bg-stone-900 border-stone-200 dark:border-stone-800 hover:bg-stone-100 dark:hover:bg-stone-800'}`}
+                  className={`flex items-center gap-3 px-4 py-3 rounded-xl transition-all text-sm font-bold border ${pathname === '/lab' ? 'text-orange-700 bg-orange-50 dark:bg-orange-950/30 border-orange-200 dark:border-orange-900' : 'text-stone-700 dark:text-stone-300 bg-white dark:bg-stone-900 border-stone-200 dark:border-stone-800 hover:bg-stone-100 dark:hover:bg-stone-800'}`}
                 >
                   <span>🧪</span>
                   <span>Vedic Labs &amp; Simulators</span>
@@ -379,20 +385,20 @@ export default function Header({ stats }: { stats?: HeaderStatsProp }) {
                 <Link
                   href="/roadmap"
                   onClick={() => setShowMobileMenu(false)}
-                  className={`flex items-center gap-3 px-4 py-3 rounded-xl transition-all text-sm font-bold border ${pathname === '/roadmap' ? 'text-orange-600 bg-orange-50 dark:bg-orange-950/30 border-orange-200 dark:border-orange-900' : 'text-stone-700 dark:text-stone-300 bg-white dark:bg-stone-900 border-stone-200 dark:border-stone-800 hover:bg-stone-100 dark:hover:bg-stone-800'}`}
+                  className={`flex items-center gap-3 px-4 py-3 rounded-xl transition-all text-sm font-bold border ${pathname === '/roadmap' ? 'text-orange-700 bg-orange-50 dark:bg-orange-950/30 border-orange-200 dark:border-orange-900' : 'text-stone-700 dark:text-stone-300 bg-white dark:bg-stone-900 border-stone-200 dark:border-stone-800 hover:bg-stone-100 dark:hover:bg-stone-800'}`}
                 >
                   <span>📊</span>
                   <span>Roadmap &amp; Metrics</span>
                 </Link>
 
-                <Link
+                {SHOW_ADMIN && <Link
                   href="/admin"
                   onClick={() => setShowMobileMenu(false)}
-                  className={`flex items-center gap-3 px-4 py-3 rounded-xl transition-all text-sm font-bold border ${pathname === '/admin' ? 'text-orange-600 bg-orange-50 dark:bg-orange-950/30 border-orange-200 dark:border-orange-900' : 'text-stone-700 dark:text-stone-300 bg-white dark:bg-stone-900 border-stone-200 dark:border-stone-800 hover:bg-stone-100 dark:hover:bg-stone-800'}`}
+                  className={`flex items-center gap-3 px-4 py-3 rounded-xl transition-all text-sm font-bold border ${pathname === '/admin' ? 'text-orange-700 bg-orange-50 dark:bg-orange-950/30 border-orange-200 dark:border-orange-900' : 'text-stone-700 dark:text-stone-300 bg-white dark:bg-stone-900 border-stone-200 dark:border-stone-800 hover:bg-stone-100 dark:hover:bg-stone-800'}`}
                 >
                   <span>⚡</span>
                   <span>Admin Terminal Console</span>
-                </Link>
+                </Link>}
 
                 <Link
                   href="/library"

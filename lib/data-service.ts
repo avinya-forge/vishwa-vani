@@ -5,6 +5,7 @@
  * It abstracts data loading complexity and adds contextual intelligence.
  */
 
+import { hasWrittenPostface } from './preface'
 import fs from 'fs';
 import path from 'path';
 import type { VedicText } from './texts';
@@ -12,6 +13,9 @@ import { VEDIC_LIBRARY } from './texts';
 import { getVersesFromLakeServer } from './server-lake';
 import type { NVFLayer, NVFVerse } from '../types/nvf';
 import { filterOriginalLayers, cleanMeaning } from './commentary-guard';
+
+/** SEC-021: a book slug is a file-path segment. Plain lowercase words and dashes only. */
+const SAFE_SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
 const BRACKET_LABEL = /^\[([^\]]+)\]\s*/;
 
@@ -100,7 +104,9 @@ export class VedicDataService {
       const manifest = JSON.parse(await fs.promises.readFile(manifestPath, 'utf8'));
       const bookManifest = manifest.books.find((b: Record<string, unknown>) => b.book_id === textSlug || b.slug === textSlug);
 
-      return !!bookManifest && bookManifest.status === "GOLD";
+      // Owner rule (13 Dec 2026): tier is a label, not a hiding gate. A book is served
+      // when verse text exists; GOLD vs SILVER is shown on the page, never inferred here.
+      return !!bookManifest && (Number(bookManifest.served_verses) || 0) > 0;
     } catch {
       return false;
     }
@@ -189,6 +195,10 @@ export class VedicDataService {
   }
 
   private async loadFromJson(textSlug: string, chapterNumber: number, adhyaya?: number): Promise<unknown[]> {
+    // SEC-021: the slug becomes a path segment; accept only plain slugs and whole chapter numbers.
+    if (!SAFE_SLUG.test(textSlug) || !Number.isInteger(chapterNumber) || chapterNumber < 1) {
+      return [];
+    }
     try {
       const manifestPath = path.join(process.cwd(), 'data', 'manifest.json');
       const manifest = JSON.parse(await fs.promises.readFile(manifestPath, 'utf8'));
@@ -289,7 +299,7 @@ export class VedicDataService {
       nextChapter: currentChapter < textMetadata.totalChapters ? {
         slug: `/${textMetadata.slug}/${currentChapter + 1}`,
         title: textMetadata.chapterNames?.[String(currentChapter + 1)] || `Chapter ${currentChapter + 1}`
-      } : textMetadata.hasPostface ? { slug: `/${textMetadata.slug}/postface`, title: 'Post-Context & Impact' } : undefined,
+      } : hasWrittenPostface(textMetadata.slug) ? { slug: `/${textMetadata.slug}/postface`, title: 'Post-Context & Impact' } : undefined,
       totalChapters: textMetadata.totalChapters,
       currentChapter
     };

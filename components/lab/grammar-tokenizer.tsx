@@ -82,7 +82,7 @@ export default function GrammarTokenizer() {
           <div className="space-y-2">
             <div className="flex justify-between items-center text-[10px] font-black uppercase tracking-widest text-stone-500 ml-1">
               <span>Sanskrit Line</span>
-              <span className="text-orange-600">Grammar Engine</span>
+              <span className="text-orange-700">Grammar Engine</span>
             </div>
             <textarea
               placeholder="Paste a Sanskrit Shloka here (Devanagari or Transliteration)..."
@@ -109,8 +109,8 @@ export default function GrammarTokenizer() {
                   <span className="font-serif italic font-black text-stone-900 dark:text-stone-200 text-xs">{item.word}</span>
                 </div>
                 <div className="flex-1">
-                  <div className="text-[9px] uppercase tracking-widest text-orange-600 font-black mb-1">{item.pos}</div>
-                  <div className="text-[10px] text-stone-500 dark:text-stone-400 font-medium leading-relaxed italic font-serif ">{item.meaning}</div>
+                  <div className="text-[9px] uppercase tracking-widest text-orange-700 font-black mb-1">{item.pos}</div>
+                  <div className="text-[10px] text-stone-500 dark:text-stone-400 font-medium leading-relaxed italic font-serif">{item.meaning}</div>
                 </div>
               </div>
             ))}

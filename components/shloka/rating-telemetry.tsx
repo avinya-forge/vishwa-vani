@@ -61,7 +61,7 @@ export default function RatingTelemetry({ verseId, scholarId, language }: Rating
             onMouseLeave={() => setRating(null)}
             className={`transition-colors duration-200 ${
               (rating !== null && star <= rating)
-                ? 'text-orange-500 dark:text-orange-400'
+                ? 'text-orange-700 dark:text-orange-400'
                 : 'text-stone-300 dark:text-stone-600 hover:text-orange-400 dark:hover:text-orange-300'
             }`}
             aria-label={`Rate ${star} stars`}

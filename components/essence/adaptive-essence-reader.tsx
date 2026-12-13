@@ -78,6 +78,11 @@ export default function AdaptiveEssenceReader({ digest, chapterSummaries, knowle
         </p>
       </header>
 
+      {/* ESS-01: these summaries are written for reading. They are not quotations from a source text.
+          Verse text and commentary are shown separately, with their sources. */}
+      <p className="mb-6 text-xs text-stone-500 leading-relaxed max-w-3xl">
+        Summaries on this page are editorial, written to help reading. They are not quotations from the scriptures or from any commentator. The verses and commentaries are sourced separately on each verse page.
+      </p>
       {/* ━━━━━━━━━━━━━━━━━ ADAPTIVE GRANULARITY SWITCHER ━━━━━━━━━━━━━━━━━ */}
       <div className="sticky top-16 z-30 mb-12 p-3 sm:p-4 rounded-2xl bg-white/95 backdrop-blur-md border border-stone-200/90 shadow-lg space-y-3">
         <div className="flex items-center justify-between text-xs font-black uppercase tracking-wider text-stone-400">
@@ -239,7 +244,7 @@ export default function AdaptiveEssenceReader({ digest, chapterSummaries, knowle
                   <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-stone-700">
                     {ch.short.topics.map((t, idx) => (
                       <li key={idx} className="flex items-start gap-2 bg-stone-50 p-2.5 rounded-xl border border-stone-100">
-                        <span className="text-orange-600 font-bold">•</span>
+                        <span className="text-orange-700 font-bold">•</span>
                         <span>{t}</span>
                       </li>
                     ))}
@@ -248,11 +253,11 @@ export default function AdaptiveEssenceReader({ digest, chapterSummaries, knowle
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs pt-1">
                   <div className="p-4 rounded-2xl bg-rose-50/60 border border-rose-100">
-                    <strong className="text-rose-900 font-bold block mb-1">⚖️ Core Dilemma</strong>
+                    <strong className="text-rose-900 font-bold block mb-1">⚖️ Core dilemma (editorial)</strong>
                     <p className="text-rose-900/90 leading-relaxed">{ch.short.coreDilemma}</p>
                   </div>
                   <div className="p-4 rounded-2xl bg-emerald-50/60 border border-emerald-100">
-                    <strong className="text-emerald-900 font-bold block mb-1">✨ Philosophical Resolution</strong>
+                    <strong className="text-emerald-900 font-bold block mb-1">✨ Resolution (editorial)</strong>
                     <p className="text-emerald-900/90 leading-relaxed">{ch.short.philosophicalResolution}</p>
                   </div>
                 </div>
@@ -427,7 +432,7 @@ export default function AdaptiveEssenceReader({ digest, chapterSummaries, knowle
                 <ul className="space-y-2 text-amber-900">
                   {ch.veryLong.sadhanaInstructions.map((inst, idx) => (
                     <li key={idx} className="flex items-start gap-2">
-                      <span className="font-bold text-orange-600">•</span>
+                      <span className="font-bold text-orange-700">•</span>
                       <span>{inst}</span>
                     </li>
                   ))}
@@ -504,7 +509,7 @@ export default function AdaptiveEssenceReader({ digest, chapterSummaries, knowle
           Enter The Full Interactive Reading Canvas
         </h3>
         <p className="text-xs sm:text-sm text-stone-400 max-w-lg mx-auto leading-relaxed">
-          Read every word with authentic Sanskrit typography, IAST phonetics, and comparative scholar commentaries.
+          Read the Sanskrit with its transliteration, and compare the sourced commentaries on each verse page.
         </p>
         <div className="pt-2">
           <Link

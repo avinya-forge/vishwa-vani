@@ -166,7 +166,7 @@ export class VishwaVaniEngine {
         this.registerInDynamicUI(spec, shards, extractedSummaries, extractedTokens);
       }
 
-      options.onProgress?.(`[COMPLETE] Successfully onboarded ${spec.name} to 100% Gold & Diamond tiers!`, 'published');
+      options.onProgress?.(`[COMPLETE] Onboarded ${spec.name}. Tier is computed from the data (run compute_tiers.py).`, 'published');
 
       return {
         bookSlug: slug,
@@ -445,8 +445,8 @@ export class VishwaVaniEngine {
           verse_count: s.verses.length,
         })),
         total_verses: totalVerses,
-        completeness_score: 100,
-        status: 'GOLD',
+        // Owner rule (13 Dec 2026): onboarding never grants GOLD. scripts/pipeline/compute_tiers.py decides it.
+        status: 'SILVER',
         last_promoted: new Date().toISOString().split('T')[0],
       };
 

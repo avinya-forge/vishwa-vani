@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { lakeDbPath } from '@/lib/lake-path';
 import path from 'path';
 import fs from 'fs';
 import { VishwaVaniEngine } from '@/lib/engine/orchestrator';
@@ -36,7 +37,7 @@ export async function GET(request: Request) {
     }
 
     // Check lake database
-    const lakePath = path.join(process.cwd(), 'public', 'vedic-lake.db');
+    const lakePath = lakeDbPath();
     const lakeExists = fs.existsSync(lakePath);
     let lakeSizeMb = 0;
     if (lakeExists) {

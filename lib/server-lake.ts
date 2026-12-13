@@ -1,6 +1,7 @@
 import type { Client } from '@libsql/client';
 import { createClient } from '@libsql/client';
-import path from 'path';
+import path from 'path'
+import { lakeDbPath } from './lake-path';
 import crypto from 'crypto';
 import fs from 'fs';
 import type { NVFFragment } from './nvf';
@@ -69,13 +70,14 @@ function getClient(lakeFile: string): Client {
   }
 
   // Fallback to local SQLite file for local dev / unmigrated states
-  let dbPath = path.join(process.cwd(), 'public', lakeFile);
-  
+  // SEC-017a: the database is read from data/private/ (see lib/lake-path.ts), never from public/.
+  let dbPath = lakeDbPath(lakeFile);
+
   if (!fs.existsSync(/*turbopackIgnore: true*/ dbPath)) {
     const fallbacks = [
-      path.join(process.cwd(), '..', 'public', lakeFile),
-      path.join(process.cwd(), '..', '..', 'public', lakeFile),
-      path.join('/vercel/path0/public', lakeFile)
+      path.join(process.cwd(), '..', 'data', 'private', path.basename(lakeFile)),
+      path.join(process.cwd(), '..', '..', 'data', 'private', path.basename(lakeFile)),
+      path.join('/vercel/path0/data/private', path.basename(lakeFile))
     ];
     for (const fb of fallbacks) {
       if (fs.existsSync(/*turbopackIgnore: true*/ fb)) {
@@ -86,7 +88,7 @@ function getClient(lakeFile: string): Client {
   }
 
   if (!fs.existsSync(/*turbopackIgnore: true*/ dbPath)) {
-    console.error('[ServerLake] FATAL: vedic-lake.db NOT FOUND locally and TURSO_DATABASE_URL is missing.');
+    console.error('[ServerLake] FATAL: vedic-lake.db NOT FOUND in data/private/ and TURSO_DATABASE_URL is not set.');
     throw new Error('SQLITE_CANTOPEN: DB missing and no Turso URL provided.');
   }
 
@@ -309,16 +311,12 @@ export async function addSubscriber(
     const errMsg = err instanceof Error ? err.message : String(err);
     console.warn('SERVER LAKE: LibSQL write fallback triggered for subscriber:', errMsg);
 
-    // Resilient fallback: preserve in-memory for serverless read-only filesystems
-    const isExisting = inMemorySubscribers.has(email);
-    inMemorySubscribers.set(email, record);
-
+    // BUG-089: a write that did not reach the database is not a subscription. Reporting success
+    // here told visitors they were subscribed while the signup was lost on the next cold start.
     return {
-      success: true,
-      isNew: !isExisting,
-      message: isExisting
-        ? 'Preferences updated successfully.'
-        : 'Subscribed successfully.',
+      success: false,
+      isNew: false,
+      message: 'Signups are temporarily unavailable. Please try again later.',
     };
   }
 }
