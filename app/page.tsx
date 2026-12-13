@@ -3,6 +3,7 @@ import { hasWrittenPreface } from '@/lib/preface'
 import { getTranslations } from 'next-intl/server'
 import { getVedicHierarchy, isTextCompleted } from '@/lib/texts'
 import { tierLabel } from '@/lib/book-tiers'
+import { PROJECT_STATUS } from '@/lib/status'
 import { getDynamicLibraryStats } from '@/lib/server-lake'
 import { setRequestLocale } from 'next-intl/server'
 import BeginReadingButton from '@/components/ui/begin-reading-button'
@@ -278,7 +279,7 @@ export default async function Home() {
               href="/lab"
               className="inline-flex items-center gap-2 px-6 py-3 bg-stone-900 hover:bg-orange-600 text-white rounded-xl text-xs font-bold uppercase tracking-wider transition-all shadow-sm"
             >
-              <span>Explore All 20+ Vedic Labs</span>
+              <span>Explore all {PROJECT_STATUS.labs.count} Vedic Labs</span>
               <span aria-hidden="true">&rarr;</span>
             </Link>
           </div>

@@ -123,3 +123,33 @@ describe('copy sweep: no unsupported claims in the UI', () => {
       for (const re of banned) expect(src).not.toMatch(re)
     })
 })
+
+describe('STATUS-001: the roadmap reads its numbers from the status file, not from invented figures', () => {
+  const road = () => read('app/roadmap/RoadmapClient.tsx')
+  it('no invented upvote tallies', () => {
+    expect(road()).not.toMatch(/'mahabharata': 1485/)
+    expect(road()).toMatch(/MOCK_BASE_VOTES: Record<string, number> = \{\}/)
+  })
+  it('no hard-coded scale claims or effort points', () => {
+    for (const bad of [/~400,000/, /500,000\+/, /Oracle Cloud/, /200GB/, /\{p\.effort\}/, /Turso \/ LibSQL Edge/, /Three-Tier Data Certification/]) {
+      expect(road()).not.toMatch(bad)
+    }
+  })
+  it('the phases and stage cards read PROJECT_STATUS', () => {
+    expect(road()).toMatch(/PROJECT_STATUS\.books\.by_stage/)
+    expect(road()).toMatch(/PROJECT_STATUS\.books\.gold_verses/)
+  })
+  it('the home and library read the status file', () => {
+    expect(read('app/page.tsx')).toMatch(/PROJECT_STATUS\.labs\.count/)
+    expect(read('app/library/page.tsx')).toMatch(/PROJECT_STATUS\.books\.total/)
+  })
+})
+
+describe('STATUS-001: the README does not repeat figures that belong in the status file', () => {
+  it('no percentages, book counts or dated status claims in the README', () => {
+    const readme = read('README.md')
+    expect(readme).not.toMatch(/\d+ ?% /)
+    expect(readme).not.toMatch(/4 are complete|29 are excerpts|Status \(10 Dec 2026\)/)
+    expect(readme).toMatch(/docs\/PROJECT_STATUS\.md/)
+  })
+})

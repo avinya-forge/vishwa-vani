@@ -1,6 +1,7 @@
 import type { Client } from '@libsql/client';
 import { createClient } from '@libsql/client';
-import path from 'path';
+import path from 'path'
+import { lakeDbPath } from './lake-path';
 import crypto from 'crypto';
 import fs from 'fs';
 import type { NVFFragment } from './nvf';
@@ -69,15 +70,14 @@ function getClient(lakeFile: string): Client {
   }
 
   // Fallback to local SQLite file for local dev / unmigrated states
-  let dbPath = path.join(process.cwd(), 'public', lakeFile);
-  // BUG-002 / BUG-088: tests point this at a copy, so no test writes into the shipped database.
-  if (process.env.VEDIC_LAKE_PATH) dbPath = process.env.VEDIC_LAKE_PATH;
-  
+  // SEC-017a: the database is read from data/private/ (see lib/lake-path.ts), never from public/.
+  let dbPath = lakeDbPath(lakeFile);
+
   if (!fs.existsSync(/*turbopackIgnore: true*/ dbPath)) {
     const fallbacks = [
-      path.join(process.cwd(), '..', 'public', lakeFile),
-      path.join(process.cwd(), '..', '..', 'public', lakeFile),
-      path.join('/vercel/path0/public', lakeFile)
+      path.join(process.cwd(), '..', 'data', 'private', path.basename(lakeFile)),
+      path.join(process.cwd(), '..', '..', 'data', 'private', path.basename(lakeFile)),
+      path.join('/vercel/path0/data/private', path.basename(lakeFile))
     ];
     for (const fb of fallbacks) {
       if (fs.existsSync(/*turbopackIgnore: true*/ fb)) {
@@ -88,7 +88,7 @@ function getClient(lakeFile: string): Client {
   }
 
   if (!fs.existsSync(/*turbopackIgnore: true*/ dbPath)) {
-    console.error('[ServerLake] FATAL: vedic-lake.db NOT FOUND locally and TURSO_DATABASE_URL is missing.');
+    console.error('[ServerLake] FATAL: vedic-lake.db NOT FOUND in data/private/ and TURSO_DATABASE_URL is missing and TURSO_DATABASE_URL is missing.');
     throw new Error('SQLITE_CANTOPEN: DB missing and no Turso URL provided.');
   }
 

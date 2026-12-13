@@ -150,7 +150,7 @@ def test_manifest_drops_completeness_score_and_sets_fields(tmp_path):
 
 def test_check_mode(tmp_path, capsys):
     root = make_root(tmp_path, {"a": {"verses": 3, "expected": 3, "layers_unsourced": True}})
-    assert ct.main(["--root", str(root), "--check"]) == 1  # manifest still says GOLD, no PROJECT_STATUS
+    assert ct.main(["--root", str(root), "--check"]) == 1  # manifest still says GOLDTUS
     assert ct.main(["--root", str(root)]) == 0
     assert ct.main(["--root", str(root), "--check"]) == 0
     m = json.loads((root / "data" / "manifest.json").read_text(encoding="utf-8"))
@@ -160,7 +160,7 @@ def test_check_mode(tmp_path, capsys):
 
 
 def test_repository_manifest_is_current():
-    """The committed manifest and PROJECT_STATUS.md match the data (same check as CI)."""
+    """The committed manifest and backlog-books.md match the data (same check as CI)."""
     assert ct.main(["--check"]) == 0
 
 

@@ -50,6 +50,8 @@ jobs:
           python-version: '3.12'
       - name: Tiers match the data (TIER-001, owner rule 13 Dec 2026)
         run: python3 -I scripts/pipeline/compute_tiers.py --check
+      - name: Project status file is well formed and matches its rendering (STATUS-001; changes only at milestones)
+        run: python3 -I scripts/pipeline/project_status.py --check
       - name: Pipeline tests (tier rules, validator, promotion)
         run: python3 -m pip install pytest && python3 -m pytest -q scripts/pipeline/tests
       - run: npm test -- --ci

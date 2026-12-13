@@ -8,6 +8,7 @@
  * - Establishes composite indexing for sub-millisecond retrieval
  */
 
+import { lakeDbPath } from '../lake-path';
 import path from 'path';
 import fs from 'fs';
 import Database from 'better-sqlite3';
@@ -40,7 +41,7 @@ export class UniversalLakeSyncer {
   private defaultDbPath: string;
 
   constructor(options?: LakeSyncOptions) {
-    this.defaultDbPath = options?.dbPath || path.join(process.cwd(), 'public', 'vedic-lake.db');
+    this.defaultDbPath = options?.dbPath || lakeDbPath();
   }
 
   /**

@@ -7,10 +7,11 @@ const nextConfig: NextConfig = {
   // output: 'export', // Disabled for API functionality
   devIndicators: false,
   serverExternalPackages: ['better-sqlite3', 'sqlite3', 'onnxruntime-node'],
+  // The lake database lives in data/private/ (never served from public/); these routes bundle it.
   outputFileTracingIncludes: {
-    '/api/**/*': ['./public/**/*.db'],
-    '/[text]/[chapter]': ['./public/**/*.db'],
-    '/[text]/[chapter]/[verse]': ['./public/**/*.db'],
+    '/api/**/*': ['./data/private/*.db'],
+    '/[text]/[chapter]': ['./data/private/*.db'],
+    '/[text]/[chapter]/[verse]': ['./data/private/*.db'],
   },
   images: {
     unoptimized: true,

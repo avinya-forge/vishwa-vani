@@ -1960,7 +1960,7 @@ const fs      = require('fs');
 const path    = require('path');
 const sqlite3 = require(path.join(__dirname, '..', 'node_modules', 'sqlite3'));
 
-const DB_PATH  = path.join(__dirname, '..', 'public', 'vedic-lake.db');
+const DB_PATH  = path.join(__dirname, '..', 'data', 'private', 'vedic-lake.db');
 const GOLD_DIR = path.join(__dirname, '..', 'data', '3-gold', 'bhagavad-gita');
 
 const db = new sqlite3.Database(DB_PATH, err => {

@@ -11,8 +11,8 @@ async function sync() {
     process.exit(1);
   }
 
-  console.log('Connecting to Local SQLite DB (public/vedic-lake.db)...');
-  const localDb = new Database('public/vedic-lake.db');
+  console.log('Connecting to Local SQLite DB (data/private/vedic-lake.db)...');
+  const localDb = new Database('data/private/vedic-lake.db');
 
   console.log('Connecting to Remote Turso DB...');
   const tursoClient = createClient({

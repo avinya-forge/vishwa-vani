@@ -46,13 +46,13 @@ describe('RoadmapClient Component', () => {
     expect(screen.getByText(/Pool 2: Ingestion & Pipeline/i)).toBeInTheDocument()
   })
 
-  it('renders the Three-Tier Data Certification Standards and AppSec cards', () => {
+  it('renders the five data stages from the status file, and the AppSec card', () => {
     render(<RoadmapClient stats={mockRoadmapStats} />)
 
-    expect(screen.getByText(/Three-Tier Data Certification Standards/i)).toBeInTheDocument()
-    expect(screen.getByText('Gold Tier')).toBeInTheDocument()
-    expect(screen.getAllByText('Silver Tier').length).toBeGreaterThan(0)
-    expect(screen.getAllByText('Bronze Tier').length).toBeGreaterThan(0)
+    expect(screen.getByText(/^Data stages$/)).toBeInTheDocument()
+    for (const stage of ['GOLD', 'SILVER', 'BRONZE', 'DRAFT', 'NOT STARTED']) {
+      expect(screen.getAllByText(stage).length).toBeGreaterThan(0)
+    }
     expect(screen.getByText(/Application Security & Authentic Data Integrity/i)).toBeInTheDocument()
   })
 })

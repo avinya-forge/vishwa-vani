@@ -4,6 +4,7 @@ import { validateApiRequest } from '@/lib/api-guard';
 import { z } from 'zod';
 import type { Client } from '@libsql/client';
 import { createClient } from '@libsql/client';
+import { lakeDbPath } from '@/lib/lake-path';
 import path from 'path';
 
 // Schema for search request
@@ -30,7 +31,7 @@ function getDb(lakeFile: string): Client {
 
   // Prevent path traversal by strictly resolving filename inside public directory
   const safeFilename = path.basename(lakeFile);
-  const dbPath = path.join(process.cwd(), 'public', safeFilename);
+  const dbPath = lakeDbPath(safeFilename);
   cachedClient = createClient({
     url: `file:${dbPath}`
   });

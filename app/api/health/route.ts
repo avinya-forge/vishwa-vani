@@ -1,9 +1,9 @@
 ﻿import { NextResponse } from 'next/server'
-import path from 'path'
+import { lakeDbPath } from '@/lib/lake-path';
 import fs from 'fs'
 
 export async function GET() {
-  const lakeReady = process.env.TURSO_DATABASE_URL ? true : fs.existsSync(path.join(process.cwd(), 'public', 'vedic-lake.db'));
+  const lakeReady = process.env.TURSO_DATABASE_URL ? true : fs.existsSync(lakeDbPath());
 
   if (!lakeReady) {
     return NextResponse.json({
