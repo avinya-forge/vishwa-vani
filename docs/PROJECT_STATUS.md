@@ -3,7 +3,7 @@
 > Generated from `data/project-status.json` by `scripts/pipeline/project_status.py`. Do not edit by hand.
 > **Updated only at milestones**, never on every commit. Run with `--milestone "<name>"` when a milestone is reached.
 
-- Milestone: **Register and status re-baselined after the 13 Dec 2026 fix stream**
+- Milestone: **13 Dec 2026: fix stream ready on PR #199 (not deployed yet)**
 - As of: **2026-12-13**
 - Version: **1.1.0**
 

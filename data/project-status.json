@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "as_of": "2026-12-13",
-  "milestone": "Register and status re-baselined after the 13 Dec 2026 fix stream",
+  "milestone": "13 Dec 2026: fix stream ready on PR #199 (not deployed yet)",
   "version": "1.1.0",
   "books": {
     "total": 33,
