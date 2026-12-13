@@ -5,6 +5,7 @@
  * It abstracts data loading complexity and adds contextual intelligence.
  */
 
+import { hasWrittenPostface } from './preface'
 import fs from 'fs';
 import path from 'path';
 import type { VedicText } from './texts';
@@ -289,7 +290,7 @@ export class VedicDataService {
       nextChapter: currentChapter < textMetadata.totalChapters ? {
         slug: `/${textMetadata.slug}/${currentChapter + 1}`,
         title: textMetadata.chapterNames?.[String(currentChapter + 1)] || `Chapter ${currentChapter + 1}`
-      } : textMetadata.hasPostface ? { slug: `/${textMetadata.slug}/postface`, title: 'Post-Context & Impact' } : undefined,
+      } : hasWrittenPostface(textMetadata.slug) ? { slug: `/${textMetadata.slug}/postface`, title: 'Post-Context & Impact' } : undefined,
       totalChapters: textMetadata.totalChapters,
       currentChapter
     };

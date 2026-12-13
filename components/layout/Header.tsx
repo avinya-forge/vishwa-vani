@@ -27,6 +27,9 @@ function useOnClickOutside(ref: React.RefObject<HTMLDivElement | null>, handler:
   }, [ref, handler])
 }
 
+// BUG-092: the admin console is not linked to visitors; set NEXT_PUBLIC_SHOW_ADMIN=1 to show it.
+const SHOW_ADMIN = process.env.NEXT_PUBLIC_SHOW_ADMIN === '1'
+
 export interface HeaderStatsProp {
   completedBooks?: number
   pipelineBooks?: number
@@ -232,10 +235,10 @@ export default function Header({ stats }: { stats?: HeaderStatsProp }) {
               <span>Roadmap</span>
             </Link>
 
-            <Link href="/admin" className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-bold transition-all focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:outline-none ${pathname === '/admin' ? 'text-orange-600 bg-orange-50 dark:bg-orange-950/40' : 'text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200 hover:bg-stone-50 dark:hover:bg-stone-800'}`}>
+            {SHOW_ADMIN && <Link href="/admin" className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-bold transition-all focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:outline-none ${pathname === '/admin' ? 'text-orange-600 bg-orange-50 dark:bg-orange-950/40' : 'text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200 hover:bg-stone-50 dark:hover:bg-stone-800'}`}>
               <span>⚡</span>
               <span>Admin</span>
-            </Link>
+            </Link>}
           </div>
         </div>
 
@@ -385,14 +388,14 @@ export default function Header({ stats }: { stats?: HeaderStatsProp }) {
                   <span>Roadmap &amp; Metrics</span>
                 </Link>
 
-                <Link
+                {SHOW_ADMIN && <Link
                   href="/admin"
                   onClick={() => setShowMobileMenu(false)}
                   className={`flex items-center gap-3 px-4 py-3 rounded-xl transition-all text-sm font-bold border ${pathname === '/admin' ? 'text-orange-600 bg-orange-50 dark:bg-orange-950/30 border-orange-200 dark:border-orange-900' : 'text-stone-700 dark:text-stone-300 bg-white dark:bg-stone-900 border-stone-200 dark:border-stone-800 hover:bg-stone-100 dark:hover:bg-stone-800'}`}
                 >
                   <span>⚡</span>
                   <span>Admin Terminal Console</span>
-                </Link>
+                </Link>}
 
                 <Link
                   href="/library"

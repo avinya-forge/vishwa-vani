@@ -27,7 +27,8 @@
     "strip": "node scripts/strip_placeholders.js",
     "prepare": "git config core.hooksPath .githooks",
     "postinstall": "node scripts/patch_jest_glob.js",
-    "verify": "npm run lint && npx tsc --noEmit && npm test -- --ci --maxWorkers=50%"
+    "verify": "npm run lint && npx tsc --noEmit && npm test -- --ci --maxWorkers=50%",
+    "qa:live": "python3 -I scripts/qa/live_audit.py --out \"${TMPDIR:-/tmp}/vv-live-audit.json\""
   },
   "dependencies": {
     "@google/generative-ai": "^0.24.1",

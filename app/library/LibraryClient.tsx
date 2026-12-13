@@ -1,5 +1,6 @@
 'use client'
 
+import { hasWrittenPreface } from '@/lib/preface'
 import React, { useState, useEffect, useMemo } from 'react'
 import Link from 'next/link'
 import { 
@@ -435,7 +436,7 @@ export default function LibraryClient({ stats, hierarchy: _hierarchy }: LibraryC
                     {/* Primary Actions */}
                     <div className="pt-4 border-t border-stone-100 flex items-center gap-2">
                       <Link
-                        href={`/${book.slug}/${book.hasPreface ? 'preface' : '1'}`}
+                        href={`/${book.slug}/${hasWrittenPreface(book.slug) ? 'preface' : '1'}`}
                         className={`flex-1 flex items-center justify-center gap-1.5 py-2.5 px-4 rounded-xl text-xs font-bold uppercase tracking-wider transition-all shadow-sm ${
                           isCompleted
                             ? 'bg-stone-900 hover:bg-orange-600 text-white'

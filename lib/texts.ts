@@ -111,7 +111,6 @@ export const VEDIC_LIBRARY: VedicText[] = [
       lineage: 'Kurukshetra Battlefield / Vyasa parampara',
       historicalEra: '3102 BCE (Dvapara Yuga Ending)',
       documentationEra: '400 BCE - 400 CE (Classic Shloka Form)',
-      archaeologicalEvidence: 'Archaeoastronomy (Solar Eclipses in MS)',
       geographicalContext: 'Kurukshetra (Brahmaverta)',
       keyThemes: ['Dharma (Duty)', 'Karma (Action)', 'Bhakti (Devotion)', 'Jnana (Knowledge)', 'Yoga (Union)'],
       availableEditions: ['Swami Sivananda', 'Swami Ramsukhdas', 'Adi Shankaracharya', 'Srila Prabhupada']

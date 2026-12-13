@@ -1,3 +1,4 @@
+import type { Metadata } from 'next'
 ﻿import React from 'react';
 
 export default function EnginePage() {
@@ -56,4 +57,9 @@ export default function EnginePage() {
       </div>
     </div>
   );
+}
+
+export const metadata: Metadata = {
+  title: "Data Engine | Vishwa-Vani",
+  description: "Status of the Vishwa-Vani data pipeline.",
 }

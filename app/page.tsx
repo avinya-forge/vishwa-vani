@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { hasWrittenPreface } from '@/lib/preface'
 import { getTranslations } from 'next-intl/server'
 import { getVedicHierarchy, isTextCompleted } from '@/lib/texts'
 import { getDynamicLibraryStats } from '@/lib/server-lake'
@@ -312,7 +313,7 @@ function BookCard({ book, locale }: { book: Record<string, unknown>, locale: str
           )}
         </div>
 
-        <Link href={`/${book.slug as string}/${book.hasPreface ? 'preface' : '1'}`} className="block mb-2 group/title">
+        <Link href={`/${book.slug as string}/${hasWrittenPreface(book.slug as string) ? 'preface' : '1'}`} className="block mb-2 group/title">
           <p className="text-xs font-serif font-bold text-amber-800 mb-1">{devanagariName}</p>
           <h4 className="text-lg font-serif font-black text-stone-900 leading-tight group-hover/title:text-orange-600 transition-colors line-clamp-2">
             {String(name)}
@@ -329,7 +330,7 @@ function BookCard({ book, locale }: { book: Record<string, unknown>, locale: str
             <div className="text-base font-serif font-black text-stone-800 leading-none mt-0.5">{String(book.totalChapters)}</div>
           </div>
           <Link
-            href={`/${book.slug as string}/${book.hasPreface ? 'preface' : '1'}`}
+            href={`/${book.slug as string}/${hasWrittenPreface(book.slug as string) ? 'preface' : '1'}`}
             className="flex items-center gap-1.5 px-4 py-2 bg-stone-900 group-hover:bg-orange-600 text-white text-[11px] uppercase tracking-wider font-bold rounded-xl transition-all shadow-sm"
           >
             {isCompleted ? 'Start Reading' : 'Explore'} <span aria-hidden="true">&rarr;</span>

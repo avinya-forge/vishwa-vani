@@ -1,5 +1,6 @@
 'use client'
 
+import { hasWrittenPreface } from '@/lib/preface'
 import React, { useState, useEffect } from 'react'
 import Link from 'next/link'
 import {
@@ -624,7 +625,7 @@ export default function RoadmapClient({ stats }: { stats: RoadmapStatsProps }) {
                         </div>
 
                         <Link
-                          href={`/${book.slug}/${book.hasPreface ? 'preface' : '1'}`}
+                          href={`/${book.slug}/${hasWrittenPreface(book.slug) ? 'preface' : '1'}`}
                           className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-stone-900 dark:bg-white hover:bg-orange-600 dark:hover:bg-orange-500 text-white dark:text-stone-900 hover:text-white font-black text-[10px] uppercase tracking-widest rounded-xl shadow-sm transition-all"
                         >
                           <BookOpen className="w-3.5 h-3.5" />

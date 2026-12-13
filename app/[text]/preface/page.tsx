@@ -1,7 +1,9 @@
+import type { Metadata } from 'next'
 import { getTextBySlug } from '@/lib/texts'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import { setRequestLocale } from 'next-intl/server'
+import { hasWrittenPreface } from '@/lib/preface'
 
 type Props = {
   params: Promise<{ text: string }>
@@ -14,7 +16,7 @@ export default async function PrefacePage(props: Props) {
   const textSlug = params.text
   const textMetadata = getTextBySlug(textSlug)
   
-  if (!textMetadata || !textMetadata.hasPreface) {
+  if (!textMetadata || !textMetadata.hasPreface || !hasWrittenPreface(textSlug)) {
     notFound()
   }
 
@@ -79,4 +81,11 @@ export default async function PrefacePage(props: Props) {
       </div>
     </div>
   )
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ text: string }> }): Promise<Metadata> {
+  const { text } = await params
+  const book = getTextBySlug(text)
+  const name = book?.name ?? 'Vishwa-Vani'
+  return { title: `${name} Preface | Vishwa-Vani`, description: `Preface to ${name} on Vishwa-Vani.` }
 }

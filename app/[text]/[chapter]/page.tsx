@@ -110,7 +110,8 @@ export default async function StudyChapterPage(props: Props) {
     language: 'en'
   });
 
-  if (!chapterData) {
+  // BUG-090: an out-of-range chapter returned an empty page with HTTP 200.
+  if (!chapterData || !Array.isArray(chapterData.verses) || chapterData.verses.length === 0) {
     notFound()
   }
 

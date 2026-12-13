@@ -1,5 +1,7 @@
+import type { Metadata } from 'next'
 import { getTextBySlug } from '@/lib/texts'
 import { notFound } from 'next/navigation'
+import { hasWrittenPostface } from '@/lib/preface'
 import Link from 'next/link'
 import { setRequestLocale } from 'next-intl/server'
 
@@ -14,7 +16,7 @@ export default async function PostfacePage(props: Props) {
   const textSlug = params.text
   const textMetadata = getTextBySlug(textSlug)
   
-  if (!textMetadata || !textMetadata.hasPostface) {
+  if (!textMetadata || !textMetadata.hasPostface || !hasWrittenPostface(textSlug)) {
     notFound()
   }
 
@@ -79,4 +81,11 @@ export default async function PostfacePage(props: Props) {
       </div>
     </div>
   )
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ text: string }> }): Promise<Metadata> {
+  const { text } = await params
+  const book = getTextBySlug(text)
+  const name = book?.name ?? 'Vishwa-Vani'
+  return { title: `${name} Postface | Vishwa-Vani`, description: `Postface to ${name} on Vishwa-Vani.` }
 }

@@ -656,8 +656,11 @@ function VedicLabContent() {
 
 export default function VedicLabPage() {
   return (
-    <Suspense fallback={<LabSkeleton />}>
-      <VedicLabContent />
-    </Suspense>
+    <>
+      <h1 className="sr-only">Vedic Labs: experimental tools for the scriptures</h1>
+      <Suspense fallback={<LabSkeleton />}>
+        <VedicLabContent />
+      </Suspense>
+    </>
   )
 }
