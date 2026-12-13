@@ -182,13 +182,15 @@ export function buildChapterPodcastManifest(options: BuildPodcastOptions): Chapt
     const meaningText = resolveVernacularMeaning(v, language);
     const cleanMeaning = cleanForSpeech(meaningText);
     if (cleanMeaning) {
+      // UX-BED-01: a short lead-in says what comes next (English only until hi and mr lead-ins are written).
+      const lead = language === 'en' ? `Verse ${chapter}.${verseNum}. In plain words: ` : '';
       segments.push({
         id: `meaning-${bookSlug}-${chapter}-${verseNum}`,
         type: 'verse_meaning',
         verseNumber: verseNum,
         speaker: 'Narrator',
         language,
-        text: cleanMeaning,
+        text: lead + cleanMeaning,
         pauseAfterMs: includeCommentary ? 1400 : pauseBetweenVerses,
       });
     }
@@ -210,6 +212,9 @@ export function buildChapterPodcastManifest(options: BuildPodcastOptions): Chapt
           // Take first 2 sentences max to keep it peaceful and concise
           const sentences = cleanCommentary.split(/[.!?।]+/).filter(Boolean);
           const conciseInsight = sentences.slice(0, 2).join('. ') + '.';
+          // UX-BED-01: name the scholar before the insight (English only).
+          const author = String(firstScholar.author_name || firstScholar.author || '').trim();
+          const spoken = language === 'en' && author ? `A scholar, ${author}, adds: ${conciseInsight}` : conciseInsight;
 
           segments.push({
             id: `commentary-${bookSlug}-${chapter}-${verseNum}`,
@@ -217,7 +222,7 @@ export function buildChapterPodcastManifest(options: BuildPodcastOptions): Chapt
             verseNumber: verseNum,
             speaker: 'Scholar',
             language,
-            text: conciseInsight,
+            text: spoken,
             pauseAfterMs: pauseBetweenVerses,
           });
         }

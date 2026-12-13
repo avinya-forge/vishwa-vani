@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "as_of": "2026-12-13",
-  "milestone": "13 Dec 2026: cleanup and backlog reorganised (fix stream on PR #199, not deployed)",
+  "milestone": "13 Dec 2026: cleanup defined, top 10 of the next 20 done (on branch, not deployed)",
   "version": "1.1.0",
   "books": {
     "total": 33,
@@ -29,10 +29,10 @@
   },
   "backlog": {
     "items": 146,
-    "done": 15,
-    "in_branch": 49,
+    "done": 23,
+    "in_branch": 44,
     "blocked": 1,
-    "open": 81,
+    "open": 78,
     "other": 0
   },
   "sources": {

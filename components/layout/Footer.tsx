@@ -35,6 +35,7 @@ export default function Footer() {
              <Link href="/bhagavad-gita/1" className="text-stone-400 hover:text-white transition-colors text-sm font-bold">Gita Research</Link>
              <Link href="/roadmap" className="text-stone-400 hover:text-white transition-colors text-sm font-bold">Roadmap</Link>
              <Link href="/search" className="text-stone-400 hover:text-white transition-colors text-sm font-bold">Shastra Search</Link>
+             <Link href="/saved" className="text-stone-400 hover:text-white transition-colors text-sm font-bold">Saved verses</Link>
           </div>
         </div>
 

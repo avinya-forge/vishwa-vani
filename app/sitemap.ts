@@ -3,6 +3,8 @@ import { SITE_URL } from '@/lib/site'
 import { getAllTextChapterPaths } from '@/lib/texts'
 import { hasWrittenPreface, hasWrittenPostface } from '@/lib/preface'
 import { vedicDataService } from '@/lib/data-service'
+import { getAllTattvaDigests } from '@/lib/speed-reader'
+import tattvasData from '@/data/ontology/tattvas.json'
 
 /**
  * Sitemap lists only URLs that answer 200 (SEO-001, BUG-090, BUG-091).
@@ -35,7 +37,21 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const chapterPaths = numeric.filter((_, i) => hasVerses[i])
   const written = candidates.filter(p => !/^\d+$/.test(p.chapter))
 
-  return [...routes, ...[...chapterPaths, ...written].map(path => ({
+  // SEO-002 / BUG-087: the essence pages and the tattva pages are live, so they are listed too.
+  const essence = getAllTattvaDigests().map(d => ({
+    url: `${baseUrl}/essence/${d.slug}`,
+    lastModified: new Date(),
+    changeFrequency: 'monthly' as const,
+    priority: 0.7,
+  }))
+  const tattvas = Object.keys(tattvasData.tattvas as Record<string, unknown>).map(slug => ({
+    url: `${baseUrl}/tattvas/${slug}`,
+    lastModified: new Date(),
+    changeFrequency: 'monthly' as const,
+    priority: 0.5,
+  }))
+
+  return [...routes, ...essence, ...tattvas, ...[...chapterPaths, ...written].map(path => ({
     url: `${baseUrl}/${path.text}/${path.chapter}`,
     lastModified: new Date(),
     changeFrequency: 'monthly' as const,

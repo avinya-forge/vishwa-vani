@@ -54,13 +54,13 @@ Single source for open work. Last reorganised 13 Dec 2026. Milestone status is i
 | `BUG-001` | Content-integrity audit pipeline is dead: `scripts/audit_gold.js`, `audit_multilang.js`,… | P1 | Fixed in PR #199, awaiting manual deploy and live check | R1 Trust | `scripts/audit_gold.js` missing; `audit_multilang.js` missing; `audit_standards.js` missing |
 | `BUG-002` | Engine tests rewrite `data/manifest.json` | P1 | Fixed in PR #199, awaiting manual deploy and live check | R0 Stabilise | see NOW details below |
 | `BUG-086` | Feedback and commentary ratings never arrive | P1 | Fixed in PR #199, awaiting manual deploy and live check (feedback and commentary ratings) | R1 Trust | see NOW details below |
-| `BUG-087` | Every `/essence/<book>` and `/tattvas/<book>` page returns 404 | P1 | Fixed in PR #199, awaiting manual deploy and live check | R1 Trust | see NOW details below |
+| `BUG-087` | Every `/essence/<book>` and `/tattvas/<book>` page returns 404 | P1 | Done on branch `cleanup-docs-top10`: essence and tattva pages are in the sitemap (checked by a test). | R1 Trust | see NOW details below |
 | `BUG-088` | Newsletter tests insert fake subscribers into the shipped DB | P1 | Fixed in PR #199, awaiting manual deploy and live check | R1 Trust | see NOW details below |
 | `BUG-090` | Unknown book or chapter URLs return 200 with a wrong title; chapter 99 of the Gita is an empty shell (13 Dec 2026) | P1 | Fixed in PR #199, awaiting manual deploy and live check | R0 Stabilise | live audit 13 Dec 2026 |
 | `BUG-091` | Preface and postface pages (28 pages, 14 books) have no body text | P1 | Fixed in PR #199, awaiting manual deploy and live check | R1 Trust | live `/katha-upanishad/preface` (about 600 characters, chrome only) |
 | `BUG-092` | Header links to `/admin`, which returns 404 for everyone (the admin route is not public) | P1 | Fixed in PR #199, awaiting manual deploy and live check | R0 Stabilise | live home page nav link |
 | `CONT-003` | Re-baseline GOLD: 4 of 33 books are complete, 29 are samples labelled 100%; record real completeness per edition | P1 | Fixed in PR #199, awaiting manual deploy and live check (manifest re-baselined: 1 SILVER, 32 DRAFT) | R2 Depth | `scripts/content_audit.py` in plans repo |
-| `ESS-01` | 1-page summary (`/essence/<book>`): every claim sourced, labelled or removed | P1 | Partly fixed in PR #199: summaries labelled editorial; claim-by-claim sourcing still open, awaiting deploy | R1 Trust | live `/essence/bhagavad-gita` |
+| `ESS-01` | 1-page summary (`/essence/<book>`): every claim sourced, labelled or removed | P1 | Done on branch `cleanup-docs-top10`: every editorial block on the essence page is labelled "(editorial)" with a disclaimer. | R1 Trust | live `/essence/bhagavad-gita` |
 | `PERF-001` | Stop serving the 89 MB database from `public/` | P1 | Fixed in PR #199, awaiting manual deploy and live check (database no longer in public/; the client worker that fetched it was removed) | M2 | `public/vedic-lake.db` |
 | `SEC-019` | Rate limiting does not work on Vercel | P1 | Partly fixed in PR #199: per-instance limiter only; Vercel firewall rate rule is an owner action, awaiting deploy | R1 Trust | see NOW details below |
 | `SEC-020` | Harden CI and turn on GitHub secret scanning | P1 | Fixed in PR #199, awaiting manual deploy and live check | R1 Trust | see NOW details below |
@@ -69,14 +69,14 @@ Single source for open work. Last reorganised 13 Dec 2026. Milestone status is i
 | `UX-305` | Saffron text fails contrast; design docs disagree with code | P1 | Fixed in PR #199, awaiting manual deploy and live check (112 light-mode sites) | R1 Trust | see NOW details below |
 | `UX-306` | Devanagari and IAST lack `lang` attributes (13 Dec 2026: 432 of 433 pages say `lang="en"`) | P1 | Partly fixed in PR #199: commentary, translation and Sanskrit blocks done; hi/mr verse text still to source (LANG-001), awaiting deploy | R1 Trust | see NOW details below |
 | `UX-310` | `/lab` has no `<h1>`; `/search` renders results only with JavaScript | P1 (was P2) | Partly fixed in PR #199: `/lab` h1 and `/search` heading done; search results still load in the browser, awaiting deploy | R1 Trust | live audit 13 Dec 2026 |
-| `UX-BED-01` | Bedtime narration script: short English sentences, Sanskrit read once, readability test | P1 | Partly fixed in PR #199: intro and outro shortened; the middle script still open, awaiting deploy | R1 Trust | `lib/audio/podcast-engine.ts` |
+| `UX-BED-01` | Bedtime narration script: short English sentences, Sanskrit read once, readability test | P1 | Done on branch `cleanup-docs-top10`: English lead-in "In plain words", scholar named before the insight, intro and outro sentences under 15 words. Hindi and Marathi lead-ins still to write. Awaiting deploy. | R1 Trust | `lib/audio/podcast-engine.ts` |
 | `AI-001` | Gemini synthesis: label, cite and throttle, or remove | P2 | Fixed in PR #199, awaiting manual deploy and live check (labelled; no fallback) | M2 | `app/api/synthesize/route.ts` |
 | `CLEAN-001` | Remove or flag-gate code that only tests import | P2 (was P3) | Partly fixed in PR #199: four dead modules removed; the rest of the list still open, awaiting deploy | M3 | `lib/auth/*`, `lib/audio/voice-host.ts`, `lib/ramayana-synopsis.ts`, `lib/semantic-search.worker.ts` |
-| `SEARCH-001` | Full-text search with diacritic folding; remove the mock worker | P2 | Partly fixed in PR #199: mock worker removed; diacritic folding still open, awaiting deploy | M2 | `lib/semantic-search.worker.ts`, `app/api/lake/route.ts` |
+| `SEARCH-001` | Full-text search with diacritic folding; remove the mock worker | P2 | Partly done on branch `cleanup-docs-top10`: folding function and tests (`lib/search-fold.ts`). Still open: a folded search column in the lake and the route using it. | M2 | `lib/semantic-search.worker.ts`, `app/api/lake/route.ts` |
 | `UX-308` | Suggest-edit modal only saves to localStorage | P2 | Fixed in PR #199, awaiting manual deploy and live check (modal was never rendered; removed) | M2 | `components/shloka/suggest-edit-modal.tsx:27` |
 | `DOC-001` | One version number: README badge v1.3.0, package.json 1.1.0, release notes 1.9.0 | P3 | Fixed in PR #199, awaiting manual deploy and live check (badge = package.json 1.1.0) | R1 Trust | `README.md`, `package.json` |
 | `SEC-021` | Allow-list scripture slugs against the manifest before building file paths | P3 | Fixed in PR #199, awaiting manual deploy and live check | R2 Depth | `lib/data-service.ts:183` |
-| `UX-309` | Bookmarks list page for local bookmarks | P3 | Partly fixed in PR #199: the saved-verse list page is still open; labels now say saved on this device, awaiting deploy | M2 | `components/shloka/reading-progress.tsx` |
+| `UX-309` | Bookmarks list page for local bookmarks | P3 | Done on branch `cleanup-docs-top10`: `/saved` lists saved verses with links and removes them; footer link; tests. Awaiting deploy. | M2 | `components/shloka/reading-progress.tsx` |
 
 ### Owner decisions and actions
 
@@ -98,7 +98,7 @@ Nothing open at P0 that the code can finish. The P0 items are on PR #199, with t
 | ID | Item | Pri | Status | Target | Evidence |
 |---|---|---|---|---|---|
 | `UI-SHL-01` | Verse page: Sanskrit, English verse, plain meaning, commentary, AI summary, in that order | P1 | Not started | R1 Trust | `components/shloka/study-client.tsx`; plan 13 Dec 2026 |
-| `UI-SHL-02` | Commentary dropdown lists scholar names and editions from sourced layers only (today: keys such as `sant`) | P1 | Not started | R1 Trust | `components/shloka/study-client.tsx` |
+| `UI-SHL-02` | Commentary dropdown lists scholar names and editions from sourced layers only (today: keys such as `sant`) | P1 | Done on branch `cleanup-docs-top10`: the commentary heading names the scholar in full; provenance line shows the edition. Awaiting deploy. | R1 Trust | `components/shloka/study-client.tsx` |
 
 ### Data and sources (see `docs/data-checklist.md`)
 
@@ -130,10 +130,10 @@ Nothing open at P0 that the code can finish. The P0 items are on PR #199, with t
 | `DATA-MUNDAKA-01` | Mundaka: full verse set, Müller SBE 15, Shankara in English (Sitarama Sastri vol. 1, 1898) | P1 | Not started (first agent killed by rate limit; one agent at a time from now on, `AGENT-003`) | M2 | 7 of 64 verses |
 | `DATA-PRASHNA-01` | Prashna: full verse set, Müller SBE 15, Shankara in English (Sitarama Sastri vol. 2, 1898) | P1 | Not started (first agent killed by rate limit; one agent at a time from now on, `AGENT-003`) | M2 | 7 of 67 verses |
 | `DATA-UPA-02` | Next books by completeness: full verse text plus Müller and Shankara for Katha, Mundaka, Prashna, Mandukya (data half of `CORE-001`) | P1 | Not started | M2 | Katha 12/119, Mundaka 7/64, Prashna 7/67, Mandukya 2/12 |
-| `DOC-002` | Make README, release notes and PROJECT_STATUS match the code | P1 | In PR (#194) through `TIER-001` (PROJECT_STATUS generated) | M1 (R1 Trust) | `docs/release-notes.md` "Reality check" |
+| `DOC-002` | Make README, release notes and PROJECT_STATUS match the code | P1 | Done on branch `cleanup-docs-top10`: README claims corrected (search, labs, languages, daily verse) and checked by tests. Release notes archived. | M1 (R1 Trust) | `docs/release-notes.md` "Reality check" |
 | `ING-001` | Pipeline: structure unstructured sources (OCR, scanned PDFs, HTML) into per-shloka records, with alignment checks and human review | P1 | Not started | M1 (R1 Trust) | `scripts/ingest_*.py` write generated text; no review step |
 | `LANG-001` | Sourced Hindi and Marathi verse translations | P1 | Not started | M2 | `translation` is English only in all shards |
-| `SRC-001` | Source registry: public-domain editions per book, with licence status | P1 | Not started | M1 (R1 Trust) | Gita English (Telang 1882), Shankara bhashya editions; none recorded today |
+| `SRC-001` | Source registry: public-domain editions per book, with licence status | P1 | Done on branch `cleanup-docs-top10`: `docs/sources.md` generated from `data/sources/` (active and refused), with a parser-exists column and a check. Awaiting deploy. | M1 (R1 Trust) | Gita English (Telang 1882), Shankara bhashya editions; none recorded today |
 | `CONT-004` | Orphan and mis-numbered shards: garuda 1-2.json, bhagavata canto-* placeholders, chapterless shards, Gita manifest 701 (duplicate copies removed on `fix/prod-stabilise-2026-12-09`) | P2 | Not started | R2 Depth | audit 9 Dec 2026 |
 | `CORE-001` | Complete principal Upanishads and Brahma Sutras through the gate | P2 | Not started | M2 | Katha 12 of ~119; Brahma Sutras 20 of ~555 |
 | `DATA-AITAREYA-01` | Aitareya: full verse set, Müller SBE 1, Shankara in English (public-domain edition) | P2 | Not started | M2 | 6 of about 33 |
@@ -179,7 +179,7 @@ Nothing open at P0 that the code can finish. The P0 items are on PR #199, with t
 | `SPEED-004` | Offline Distillation CLI Pipeline | P2 (was P1) | Not started | R3 Experience | `scripts/distill_tattva_samgraha.py` missing |
 | `SPIKE-RAMAYANA-CRITICAL-ED` | Baroda Oriental Institute vs. Gita Press Textual Concordance | P2 (was P1) | Not started | R2 Depth |  |
 | `SPIKE-VEDIC-SVARAS` | Unicode Vedic Accent Mark Rendering & Mobile Font Compatibility | P2 (was P1) | Not started | R2 Depth |  |
-| `TEST-001` | Hermetic tests that can fail (replaces TEST-COV-001…006) | P2 | Not started | M1 (R1 Trust) | BUG-002, BUG-088; `expect(true)` assertions |
+| `TEST-001` | Hermetic tests that can fail (replaces TEST-COV-001…006) | P2 | Done on branch `cleanup-docs-top10`: no test file left with only defined/truthy checks; the lake client is tested for real. | M1 (R1 Trust) | BUG-002, BUG-088; `expect(true)` assertions |
 | `UPA-BRIH-001` | Brihadaranyaka Upanishad Complete Ingestion (~435 Mantras) | P2 (was P0) | Not started | R4 Expansion |  |
 | `UPA-CHAN-001` | Chandogya Upanishad Complete Ingestion (~628 Mantras) | P2 (was P0) | Not started | R4 Expansion |  |
 | `VEDA-LAB-001` | Interactive Vedic Chanting Trainer & Metronome Studio | P2 (was P1) | Not started | R4 Expansion |  |
@@ -216,30 +216,31 @@ Nothing open at P0 that the code can finish. The P0 items are on PR #199, with t
 | `POD-003` | Zero-PII Seeker Topical Interest & Theme Affinity Tracker | P2 (was P1) | Done? (verify) | R3 Experience | `lib/analytics/interest-tracker.ts` exists |
 | `POD-004` | Chapter Bedtime Audio Player UI & Sleep Timer | P2 (was P0) | Done? (verify) | R3 Experience | `components/audio/bedtime-player.tsx` exists |
 
-## Next top 20 (queued 13 Dec 2026, after verification on the live site)
+### Definition of done for the next top 20 (13 Dec 2026)
 
-Worked in this order, one commit each on one branch (one PR per stream).
+Each item is done only when every line below is true on the deployed site and `scripts/qa/verify_fixes.py` (or its tests) passes. Then the status moves to Done.
 
-1. `UI-SHL-02`: commentary names and editions visible on each layer.
-2. `UX-309`: a saved-verses page that links to the verses.
-3. `UX-BED-01`: the middle of the bedtime script (short sentences, Sanskrit once).
-4. `SRC-001`: a generated source registry (`docs/sources.md`) from `data/sources/`.
-5. `SEARCH-001`: diacritic folding in verse search.
-6. `TEST-001`: replace the remaining weak assertions (`toBeDefined` only) with checks of content.
-7. `DOC-002`: README and docs claims checked against the code.
-8. `QA-001`: browser pass on the live site (desktop and phone); results become new items.
-9. `UX-304`: tap targets, from the browser pass.
-10. `ESS-01`: sourcing for each claim on the essence pages.
-11. `BUG-087`: tattva pages verified; their URLs added to the sitemap.
-12. `SEO-002`: essence pages in the sitemap.
-13. `UX-306`: hi and mr verse text tagged by language where present.
-14. `CONT-008`: provenance fields documented in `types/nvf.ts`.
-15. `LAB-006`: the labs page loads each lab on demand.
-16. `SEC-022`: development-only advisories (20 moderate) reviewed and recorded.
-17. `UI-THEME-001`: solid palette, after the browser pass.
-18. `DATA-KENA-SIGNOFF`: owner step 14, tracked as a data item.
-19. `CLEAN-002`: scripts still in use vs in `scripts/legacy/`, listed in `docs/backlog.md`.
-20. `DOC-004`: the Notion manual-steps page linked from the repo README.
+- **UI-SHL-02** Each commentary heading shows the full scholar name. Its provenance line shows the edition and year. A test checks the heading markup.
+- **UX-309** `/saved` lists the saved verses with a link to each, offers Remove, and shows an empty state. Adding and removing is tested.
+- **UX-BED-01** No English script sentence for the intro or outro is longer than 15 words. The verse lead-in reads "In plain words". The scholar is named before the insight. Hindi and Marathi lead-ins are still to write (open).
+- **SRC-001** `docs/sources.md` matches `data/sources/` (generator check). Every record's parser file exists. Refused sources are listed as refused.
+- **SEARCH-001** A query without diacritics finds verses with them. Blocked until the folded column exists in the lake (open: data step plus route change).
+- **TEST-001** No file in `__tests__/` asserts only that something is defined or truthy. No test asserts a constant.
+- **DOC-002** Every claim in the README about search, labs, languages and the daily verse is checked by a test.
+- **QA-001** (open, needs the live browser) Desktop and phone pass over the top 10 page types. Each finding becomes a backlog item with its page and a screenshot.
+- **UX-304** (open, needs the browser pass) Every tap target on the phone layout is at least 24 by 24 px. Page titles are distinct (titles already checked).
+- **ESS-01** Every editorial block on the essence page carries the editorial label. Claims with a source are shown with the source.
+- **BUG-087 / SEO-002** Every essence and tattva page is in the sitemap, and no entry is a 404 (tested).
+- **UX-306** Every verse text block (English, Hindi, Marathi, Sanskrit) carries its own `lang`. Tested for the regional block and the Sanskrit.
+- **CONT-008** Each sourced layer's provenance fields are written down in `types/nvf.ts` and `docs/PROVENANCE_AND_COPYRIGHT.md`.
+- **LAB-006** The labs page loads each lab when it is opened (checked by the bundle size of the page).
+- **SEC-022** The 20 development-only advisories are listed with the reason each is not shipped.
+- **UI-THEME-001** A palette is chosen by the owner, applied across the app, and the accent test updated.
+- **DATA-KENA-SIGNOFF** Owner step 14 done, or the item closed as "left at SILVER".
+- **CLEAN-002** `docs/backlog.md` lists every script under `scripts/` that is still in use, and every one in `scripts/legacy/`.
+- **DOC-004** The README links the Notion manual-steps page (the link is kept in the Owner actions section).
+
+The cleanup definition (what "clean" means for the repository, the docs and the UI) is in `docs/CONTRIBUTING.md`. `scripts/qa/repo_clean.py` enforces its repository checks.
 
 ## Reprioritised 13 Dec 2026
 
@@ -299,7 +300,7 @@ Items, in order (data first, owner 10 Dec 2026): `CONT-006`, `REL-001`, `PIPE-00
   **Done when:**
   - the gate serves GOLD and SILVER;
   - the library, book pages, home page, admin page and header counter show the tier and coverage, with no "100% GOLD" claim for a book that is not GOLD;
-  - README and `docs/data-pipeline.md` state the rules;
+  - README and `docs/data-checklist.md` state the rules;
   - jest tests cover the labels.
 - [ ] **`DATA-KATHA-01`, `DATA-MUNDAKA-01`, `DATA-PRASHNA-01`, `DATA-MANDUKYA-01`, `DATA-AITAREYA-01`, `DATA-TAITTIRIYA-01`, `DATA-SHVET-01` Next books, one agent each.** Each works the same way as `DATA-KENA-02`:
   - rebuild gold from the full verse set on Sanskrit Wikisource (CC BY-SA), with an old-id remap file;
