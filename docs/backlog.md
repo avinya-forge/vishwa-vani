@@ -256,9 +256,9 @@ The cleanup definition (what "clean" means for the repository, the docs and the 
 
 ## Archive
 
-- Legacy tier sections and epics from the 8 Dec 2026 bug hunt: [`archive/backlog-legacy-tiers-2026-12-08.md`](./archive/backlog-legacy-tiers-2026-12-08.md).
-- The 189 templated book epics and the 12-month plan: [`archive/backlog-archive.md`](./archive/backlog-archive.md).
-- Playbook that the data checklist replaces: [`archive/CANONICAL_BOOK_PLAYBOOK.md`](./archive/CANONICAL_BOOK_PLAYBOOK.md).
+- Legacy tier sections and epics from the 8 Dec 2026 bug hunt: `archive/backlog-legacy-tiers-2026-12-08.md` (removed; see git history).
+- The 189 templated book epics and the 12-month plan: `archive/backlog-archive.md` (removed; see git history).
+- Playbook that the data checklist replaces: `archive/CANONICAL_BOOK_PLAYBOOK.md` (removed; see git history).
 
 # Item details
 

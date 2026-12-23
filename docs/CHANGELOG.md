@@ -1,6 +1,6 @@
 # Changelog
 
-Short record of milestones. Milestones are added only when a milestone is reached (see `docs/PROJECT_STATUS.md`). The full history of release notes from 2026-06 to 2026-12-10 is in [`archive/release-notes-history.md`](./archive/release-notes-history.md).
+Short record of milestones. Milestones are added only when a milestone is reached (see `docs/PROJECT_STATUS.md`). The full history of release notes from 2026-06 to 2026-12-10 is in `archive/release-notes-history.md` (removed; see git history).
 
 ## 13 Dec 2026: fix stream and clean-up
 
