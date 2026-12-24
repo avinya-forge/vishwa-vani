@@ -6,6 +6,8 @@ import fs from 'fs'
 import path from 'path'
 import { absoluteUrl } from '../lib/site'
 import { hasWrittenPreface, hasWrittenPostface } from '../lib/preface'
+import { getAllTattvaDigests } from '../lib/speed-reader'
+import { generateMetadata } from '../app/essence/[slug]/page'
 
 describe('SITE_URL host (OPS-001, SEO-001)', () => {
   const original = process.env.NEXT_PUBLIC_SITE_URL
@@ -30,6 +32,17 @@ describe('SITE_URL host (OPS-001, SEO-001)', () => {
       expect(site.SITE_URL).toBe('https://staging.example.test')
     })
   })
+
+  it.each(['https://vishwa-vani.co.uk', 'https://vishwa-vani.co.uk/', 'http://vishwa-vani.co.uk'])(
+    'maps the bare domain %s to the www host, so an environment value cannot bring it back',
+    (value) => {
+      process.env.NEXT_PUBLIC_SITE_URL = value
+      jest.isolateModules(() => {
+        const site = require('../lib/site') as typeof import('../lib/site')
+        expect(site.SITE_URL).toBe('https://www.vishwa-vani.co.uk')
+      })
+    },
+  )
 
   it('the sitemap and robots use SITE_URL (no hard-coded bare domain)', () => {
     const root = path.join(__dirname, '..')
@@ -81,5 +94,17 @@ describe('page titles are per page (UX-304)', () => {
   ])('%s exports its own title', (file) => {
     const src = fs.readFileSync(path.join(__dirname, '..', file), 'utf8')
     expect(src).toMatch(/title: |generateMetadata/)
+  })
+})
+
+describe('essence page titles (UX-304)', () => {
+  it('each essence page has its own title and description', async () => {
+    const digests = getAllTattvaDigests()
+    const metas = await Promise.all(
+      digests.map(d => generateMetadata({ params: Promise.resolve({ slug: d.slug }) })),
+    )
+    digests.forEach((d, i) => expect(metas[i].title).toContain(d.title))
+    expect(new Set(metas.map(m => m.title)).size).toBe(digests.length)
+    expect(new Set(metas.map(m => m.description)).size).toBe(digests.length)
   })
 })

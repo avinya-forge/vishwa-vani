@@ -55,6 +55,7 @@ KEY_ROUTES = [
 KNOWN_THIN = {
     "/lab": "UX-310: content is client-rendered; only the h1 is server-rendered",
     "/search": "UX-310: results are client-rendered",
+    "/saved": "UX-309: the list is read from the visitor's own browser storage, so the server cannot render it",
 }
 PLACEHOLDER = [
     r"\[PLACEHOLDER", r"TBD_CONTENT", r"TODO_LAYER", r"Lorem ipsum",
