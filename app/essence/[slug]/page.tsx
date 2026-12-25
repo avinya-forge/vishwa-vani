@@ -1,3 +1,4 @@
+import type { Metadata } from 'next'
 import React from 'react'
 import { notFound } from 'next/navigation'
 import { getTattvaDigestBySlug, getAllTattvaDigests } from '@/lib/speed-reader'
@@ -8,6 +9,17 @@ import AdaptiveEssenceReader from '@/components/essence/adaptive-essence-reader'
 export async function generateStaticParams() {
   const digests = getAllTattvaDigests()
   return digests.map(d => ({ slug: d.slug }))
+}
+
+// UX-304: without this, every essence page inherits the hub title from app/essence/layout.tsx.
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params
+  const digest = getTattvaDigestBySlug(slug)
+  if (!digest) return { title: 'Essence not found' }
+  return {
+    title: `${digest.title}: Essence | Vishwa-Vani`,
+    description: `A short summary of the ${digest.title}. Central question: ${digest.crisisAndContext.centralQuestion}`,
+  }
 }
 
 export default async function TattvaDetailPage({ params }: { params: Promise<{ slug: string }> }) {
