@@ -169,7 +169,8 @@ describe('BUG-086: feedback is delivered or honestly refused', () => {
 
 describe('RATE-01/02: commentary ratings are delivered (BUG-086 class)', () => {
   const { POST: ratingPost } = jest.requireActual('@/app/api/commentary-rating/route') as typeof import('@/app/api/commentary-rating/route')
-  const body = { scriptureId: 'bhagavad-gita', chapter: 2, verse: 47, scholarId: 'shankara', rating: 4 }
+  // The exact body components/shloka/rating-telemetry.tsx sends.
+  const body = { verseId: 'isha-upanishad_1_18', scholarId: 'shankara', language: 'en', rating: 4 }
   const ratingReq = (ip: string) => {
     const raw = JSON.stringify(body)
     return {
