@@ -4,8 +4,7 @@ import { validateApiRequest } from '@/lib/api-guard'
 
 const feedbackSchema = z.object({
   type: z.enum(['Bug', 'Suggestion', 'Content Error', 'Other']),
-  message: z.string().trim().min(50, 'Message must be at least 50 characters long').max(2000, 'Message too long'),
-  email: z.string().email('Invalid email address').optional().or(z.literal(''))
+  message: z.string().trim().min(50, 'Message must be at least 50 characters long').max(2000, 'Message too long')
 })
 
 function escapeMarkdown(text: string) {
@@ -32,10 +31,8 @@ export async function POST(request: Request) {
     }
 
     const issueTitle = `[${type}] Production Feedback`
-    // Store email securely, remove from public body (SEC-013)
     const issueBody = `
 **Type**: ${type}
-**Email**: [Redacted for privacy]
 
 **Message**:
 ${escapeMarkdown(message)}

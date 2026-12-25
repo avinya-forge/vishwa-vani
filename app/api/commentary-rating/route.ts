@@ -3,10 +3,9 @@ import { z } from 'zod'
 import { validateApiRequest } from '@/lib/api-guard'
 
 const ratingSchema = z.object({
-  scriptureId: z.string().trim().min(1).max(50),
-  chapter: z.number().int().min(0).max(1000),
-  verse: z.number().int().min(0).max(1000),
+  verseId: z.string().trim().min(1).max(100),
   scholarId: z.string().trim().min(1).max(50),
+  language: z.string().trim().min(1).max(20),
   rating: z.number().int().min(1).max(5),
   feedbackText: z.string().trim().max(1000).optional()
 })
@@ -20,7 +19,7 @@ export async function POST(request: Request) {
     const guardResult = await validateApiRequest(request, ratingSchema)
     if (guardResult.error || !guardResult.data) return guardResult.error || NextResponse.json({error: 'Invalid'}, {status: 400})
     
-    const { scriptureId, chapter, verse, scholarId, rating, feedbackText } = guardResult.data
+    const { verseId, scholarId, language, rating, feedbackText } = guardResult.data
 
     const githubToken = process.env.GITHUB_TOKEN
 
@@ -35,10 +34,11 @@ export async function POST(request: Request) {
     }
 
     // 3. Formulating GitHub Issue title and body for structured DB logging
-    const issueTitle = `[Commentary Rating] ${escapeMarkdown(scholarId)} scored ${rating}/5 on /${escapeMarkdown(scriptureId)}/${chapter}/${verse}`
+    const issueTitle = `[Commentary Rating] ${escapeMarkdown(scholarId)} scored ${rating}/5 on ${escapeMarkdown(verseId)}`
     const issueBody = `
 **Scholar**: ${escapeMarkdown(scholarId)}
-**Scripture Path**: /${escapeMarkdown(scriptureId)}/${chapter}/${verse}
+**Verse**: ${escapeMarkdown(verseId)}
+**Language**: ${escapeMarkdown(language)}
 **Rating**: ${rating} / 5 stars
 
 **Qualitative Feedback**:

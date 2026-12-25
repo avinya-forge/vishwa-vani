@@ -1,28 +1,9 @@
 'use client'
 
-import React, { useState } from 'react'
+import React from 'react'
 import { Code, Mail, Send, Terminal, Cpu, Users, HeartHandshake, User } from 'lucide-react'
 
 export default function DeveloperPage() {
-  const [feedback, setFeedback] = useState('')
-  const [email, setEmail] = useState('')
-  const [status, setStatus] = useState<'idle' | 'submitting' | 'success'>('idle')
-
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault()
-    if (!feedback.trim()) return
-
-    setStatus('submitting')
-    
-    // Simulate API call for now. In reality, this will hit a Next.js API route.
-    setTimeout(() => {
-      setStatus('success')
-      setFeedback('')
-      setEmail('')
-      setTimeout(() => setStatus('idle'), 3000)
-    }, 1000)
-  }
-
   return (
     <div className="min-h-screen bg-[#FDFBF7] dark:bg-[#1C1917] py-16 selection:bg-orange-500/20">
       {/* Ambient background glows */}
@@ -111,60 +92,18 @@ export default function DeveloperPage() {
               Leave Your Feedback
             </h2>
             <p className="text-center text-stone-500 dark:text-stone-400 text-sm font-serif mb-8">
-              Spotted a translation error? Have an idea for a feature? Let us know below.
+              Spotted a translation error? Have an idea for a feature? Let us know.
             </p>
 
-            <form onSubmit={handleSubmit} className="space-y-6">
-              <div>
-                <label htmlFor="email" className="block text-xs font-black uppercase tracking-widest text-stone-500 dark:text-stone-400 mb-2">
-                  Email Address (Optional)
-                </label>
-                <input
-                  type="email"
-                  id="email"
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                  placeholder="For follow-up questions..."
-                  className="w-full bg-stone-50 dark:bg-stone-800/50 border border-stone-200 dark:border-stone-700 rounded-xl px-4 py-3 text-stone-800 dark:text-stone-200 focus:outline-none focus:ring-2 focus:ring-orange-500/50 transition-all font-sans"
-                />
-              </div>
-              
-              <div>
-                <label htmlFor="feedback" className="block text-xs font-black uppercase tracking-widest text-stone-500 dark:text-stone-400 mb-2">
-                  Your Message <span className="text-orange-700">*</span>
-                </label>
-                <textarea
-                  id="feedback"
-                  required
-                  value={feedback}
-                  onChange={(e) => setFeedback(e.target.value)}
-                  placeholder="I loved reading the Gita, but I noticed a typo in Chapter 2..."
-                  rows={5}
-                  className="w-full bg-stone-50 dark:bg-stone-800/50 border border-stone-200 dark:border-stone-700 rounded-xl px-4 py-3 text-stone-800 dark:text-stone-200 focus:outline-none focus:ring-2 focus:ring-orange-500/50 transition-all font-sans resize-none"
-                />
-              </div>
-
-              <button
-                type="submit"
-                disabled={status === 'submitting' || !feedback.trim()}
-                className={`w-full flex items-center justify-center gap-2 py-4 rounded-xl font-black text-sm uppercase tracking-widest transition-all ${
-                  status === 'success'
-                    ? 'bg-emerald-500 text-white shadow-emerald-500/20'
-                    : 'bg-orange-600 hover:bg-orange-500 text-white shadow-orange-500/20 shadow-lg disabled:opacity-50 disabled:cursor-not-allowed'
-                }`}
-              >
-                {status === 'submitting' ? (
-                  <div className="w-5 h-5 border-2 border-white/30 border-t-white rounded-full animate-spin" />
-                ) : status === 'success' ? (
-                  'Message Sent!'
-                ) : (
-                  <>
-                    <Send className="w-4 h-4" />
-                    Submit Feedback
-                  </>
-                )}
-              </button>
-            </form>
+            {/* The site-wide FeedbackWidget owns the form and the sending. */}
+            <button
+              type="button"
+              onClick={() => window.dispatchEvent(new CustomEvent('open-feedback'))}
+              className="w-full flex items-center justify-center gap-2 py-4 rounded-xl font-black text-sm uppercase tracking-widest transition-all bg-orange-600 hover:bg-orange-500 text-white shadow-orange-500/20 shadow-lg"
+            >
+              <Send className="w-4 h-4" />
+              Leave Feedback
+            </button>
           </div>
         </div>
 

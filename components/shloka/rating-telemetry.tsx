@@ -12,10 +12,12 @@ export default function RatingTelemetry({ verseId, scholarId, language }: Rating
   const [rating, setRating] = useState<number | null>(null)
   const [submitted, setSubmitted] = useState(false)
   const [isSubmitting, setIsSubmitting] = useState(false)
+  const [failed, setFailed] = useState(false)
 
   const handleRating = async (value: number) => {
     setRating(value)
     setIsSubmitting(true)
+    setFailed(false)
 
     try {
       const response = await fetch('/api/commentary-rating', {
@@ -33,9 +35,12 @@ export default function RatingTelemetry({ verseId, scholarId, language }: Rating
 
       if (response.ok) {
         setSubmitted(true)
+      } else {
+        setFailed(true)
       }
     } catch (error) {
       console.error('Failed to submit rating:', error)
+      setFailed(true)
     } finally {
       setIsSubmitting(false)
     }
@@ -71,6 +76,7 @@ export default function RatingTelemetry({ verseId, scholarId, language }: Rating
           </button>
         ))}
       </div>
+      {failed && <span role="alert" className="text-red-600 dark:text-red-400">Your rating could not be sent. Please try again later.</span>}
     </div>
   )
 }
